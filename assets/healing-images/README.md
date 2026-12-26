@@ -1,5 +1,5 @@
 # Healing Images
-The growing OpenHealthcare.org campaign art collection. Updated November 8, 2026.
+The growing OpenHealthcare.org campaign art collection. Updated December 26, 2026.
 
 ## Canonical import source
 Replit should read this catalog:
@@ -10,7 +10,7 @@ https://github.com/healcare/openhealthcare-data/tree/main/assets/healing-images
 
 Resolve each sourcePath from the repository root at the SAME COMMIT used to read the catalog. Pin that commit for an import, verify SHA-256 hashes, and bring approved enabled entries into the app's local optimized asset collection. This is an authoring/import source, not a visitor-time GitHub dependency. The ChatGPT Library originals are the creative archive, not an app API.
 
-The catalog currently contains fifty-one approved illustrations, including the five-piece Map your mood line and the four-piece Always Open line. The October 28 additions are Luminous rainbow fractal convergence, Love in iridescent fractal tides and Emerald fractal embrace, all carrying the message from your thoughts to your toes — love is all around. Also added October 28: Your very own brain (the revised headline) and Lungs and knees, team you. The three-piece You are all Right Now time set adds Luminous rhythms meet in one moment, Ripples of the Present, and Sundial of light, converging rhythms. The earlier You Own a Brain wording is not part of this approved set. The earlier photorealistic campaign image remains outside this set. Existing dated campaign paths remain available for compatibility.
+The catalog currently contains 80 approved illustrations, including the five-piece Map your mood line and the four-piece Always Open line. The October 28 additions are Luminous rainbow fractal convergence, Love in iridescent fractal tides and Emerald fractal embrace, all carrying the message from your thoughts to your toes — love is all around. Also added October 28: Your very own brain (the revised headline) and Lungs and knees, team you. The three-piece You are all Right Now time set adds Luminous rhythms meet in one moment, Ripples of the Present, and Sundial of light, converging rhythms. The earlier You Own a Brain wording is not part of this approved set. The earlier photorealistic campaign image remains outside this set. Existing dated campaign paths remain available for compatibility.
 
 ## Requested site behavior
 On every directory page, including custom and pilot directory layouts, show exactly one randomly selected enabled artwork after the provider listings and before supporting/footer content. Reuse any existing directory Healing Images placement to avoid duplicates. Keep directory headings, access information, controls, provider listings and disclosures primary. Retain the existing approved placements on other pages. Each Care Note retains its specific matching illustration. For directory pages, make a fresh random draw on each new opening, reload or return after leaving, including in-app navigation and browser back/forward. Keep that choice fixed while the directory remains open, across ordinary rerenders, theme changes, filters, disclosures and hydration, with no flash from a fallback artwork to another. A random draw can repeat the prior image; do not promise a different result every time. Preserve the separately approved homepage Care Note selection and each article's fixed artwork. Do not add timed rotation or a carousel. Where multiple placements are warranted on one page, avoid duplicates.
@@ -180,3 +180,11 @@ At the next authorized Replit refresh, pin one source commit and import all 51 e
 Inspect all three additions on phone and desktop, preserving the complete sign, site signature, airy shapes and fine mist. Use each entry's alt description when the visible message is conveyed only by the image. Empty alt is appropriate for purely decorative use with equivalent accessible nearby text. Retain reserved dimensions, lazy loading, one selected local image per directory visit, and the existing selection and Care Note behavior.
 
 This batch completes the creative archive and GitHub source collection stages. App import, focused accessibility/performance checks, verified app backup and publication are subsequent stages. Record the consumed source commit and complete enabled-ID/hash comparison when importing. The images become available to visitors after that updated app is published.
+
+## December 26 reconciliation
+
+The [80-artwork source catalog](https://github.com/healcare/openhealthcare-data/blob/5a1453a4f9907659a3cb05f3800bf29c5c17e1b7/assets/healing-images/manifest.json) combines the 51 earlier entries, six Hearts, twenty previously packaged illustrations and three Accessibility artworks. The selected varsity patch is O. The H version is excluded.
+
+The preceding 54-artwork app release already included all six Hearts. The 26 additions to that release are three Take a Breath images, four Smile and Heal images, three Do You Nose images, five What State Are You In images, five Imagine images, one Gel a Sea selection, two Teeth Tell Stories images and the three Accessibility images. Breathe in Awe (three) and Map Your Mood (five) remain in the collection.
+
+At five widths per artwork, the app builds 400 WebP files. Count unique artwork IDs separately from responsive files. Check the application release receipt for publication status.
