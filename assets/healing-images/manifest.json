@@ -1081,6 +1081,48 @@
       "message": "Teeth tell stories",
       "alt": "Teeth tell stories — OpenHealthcare.org. Jewel-like teeth float at varied angles in a midnight constellation, containing gardens and imagined worlds.",
       "provenance": "AI-generated campaign illustration"
+    },
+    {
+      "id": "accessibility-is-easy",
+      "title": "Accessibility is easy",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/accessibility-is-easy.webp",
+      "width": 1536,
+      "height": 1024,
+      "mimeType": "image/webp",
+      "bytes": 156440,
+      "sha256": "f3b116dd93d2c4be2167f2f27052f53d6def0d466165b8e1f9bf930f0189233c",
+      "message": "Accessibility is easy.",
+      "alt": "Accessibility is easy. A purple check mark crosses a lime heart on a bright pink first-aid kit. OpenHealthcare.org",
+      "provenance": "AI-generated campaign illustration; Accessibility series"
+    },
+    {
+      "id": "accessibility-is-beautiful",
+      "title": "Accessibility is beautiful",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/accessibility-is-beautiful.webp",
+      "width": 1536,
+      "height": 1024,
+      "mimeType": "image/webp",
+      "bytes": 152228,
+      "sha256": "69650a9083a84e7fcef13fd400a07a3c1ed45c8affda58d5cf75a68709e5dc93",
+      "message": "Accessibility is beautiful.",
+      "alt": "Accessibility is beautiful. Six colorful hearts sit beside the headline above a pink first-aid kit with a lime heart and purple check mark. OpenHealthcare.org",
+      "provenance": "AI-generated campaign illustration; Accessibility series"
+    },
+    {
+      "id": "accessibility-is-kindness",
+      "title": "Accessibility is kindness",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/accessibility-is-kindness.webp",
+      "width": 1536,
+      "height": 1024,
+      "mimeType": "image/webp",
+      "bytes": 157238,
+      "sha256": "a2e36035d61b67d126d841d94de98a866dfd887b60869d5ce120f8a20b8a64ee",
+      "message": "Accessibility is kindness.",
+      "alt": "Accessibility is kindness. Two gold stars sparkle beside a turquoise first-aid kit with a pink heart and an indigo check mark. OpenHealthcare.org",
+      "provenance": "AI-generated campaign illustration; Accessibility series"
     }
   ]
 }
