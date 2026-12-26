@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "collectionId": "healing-images",
   "title": "Healing Images",
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-25",
   "assets": [
     {
       "id": "i-feel-better-modern-art",
@@ -717,6 +717,90 @@
       "message": "take a breath",
       "alt": "Take a breath — OpenHealthcare.org. An icy blue platter holds six airy shapes and delicate wisps of steam before snowy mountain peaks at dawn.",
       "provenance": "AI-generated campaign illustration; Take a breath series; imaginative samples of air"
+    },
+    {
+      "id": "still-heart-light",
+      "title": "The Still Heart — Light",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/still-heart-light.webp",
+      "width": 1536,
+      "height": 1024,
+      "mimeType": "image/webp",
+      "bytes": 312322,
+      "sha256": "716d52780f8a3b340f38d3ceb8a46af474a06770110162a03f573bb86e4b4aab",
+      "message": "The still heart",
+      "alt": "The still heart — OpenHealthcare.org. Waves pass through a luminous heart and open onto a forest, a sunset shore and a meadow.",
+      "provenance": "AI-generated campaign illustration; Hearts series"
+    },
+    {
+      "id": "still-heart-gold",
+      "title": "The Still Heart — Gold",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/still-heart-gold.webp",
+      "width": 1672,
+      "height": 941,
+      "mimeType": "image/webp",
+      "bytes": 234984,
+      "sha256": "8bf1fe60cd30d98c2afe08511a4c9f63fca9e7c1dc0b8a1cc6955b27a9a13265",
+      "message": "The Still Heart",
+      "alt": "The Still Heart — OpenHealthcare.org. A ribbon of light crosses the strings of a golden heart between two mountain lakes.",
+      "provenance": "AI-generated campaign illustration; Hearts series"
+    },
+    {
+      "id": "happy-heart-paper",
+      "title": "Happy Heart — Paper",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/happy-heart-paper.webp",
+      "width": 1536,
+      "height": 1024,
+      "mimeType": "image/webp",
+      "bytes": 352286,
+      "sha256": "24e6d16f3048cd71f84bf3be1bc4a508ad73c524cdb7c786bb5c35479c365b24",
+      "message": "Happy Heart",
+      "alt": "Happy Heart — OpenHealthcare.org. Cut-paper ribbons cross a smiling golden heart and unfold into hills and a blue river.",
+      "provenance": "AI-generated campaign illustration; Hearts series"
+    },
+    {
+      "id": "happy-heart-stride",
+      "title": "Happy Heart — On the Run",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/happy-heart-stride.webp",
+      "width": 1536,
+      "height": 1024,
+      "mimeType": "image/webp",
+      "bytes": 613030,
+      "sha256": "c7c8959b3129129ac23779a6703c2d6f4fec0a534428197095e0ea1f681e13bf",
+      "message": "Happy Heart",
+      "alt": "Happy Heart — OpenHealthcare.org. A runner in red strides beside a golden heart as track lanes wind toward the sun.",
+      "provenance": "AI-generated campaign illustration; Hearts series"
+    },
+    {
+      "id": "happy-hearts-ensemble",
+      "title": "Happy Hearts — Ensemble",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/happy-hearts-ensemble.webp",
+      "width": 1536,
+      "height": 1024,
+      "mimeType": "image/webp",
+      "bytes": 732130,
+      "sha256": "2a0c6fc0bbab0ed3392ee4f1a32a4ff22fad6591a75ad324dc20ce19e983971e",
+      "message": "Happy Hearts",
+      "alt": "Happy Hearts — OpenHealthcare.org. Five golden heart instruments send winding lines into a shared running track beneath a blue sky.",
+      "provenance": "AI-generated campaign illustration; Hearts series"
+    },
+    {
+      "id": "happy-heart-varsity-o",
+      "title": "Happy Heart — Varsity O",
+      "enabled": true,
+      "sourcePath": "assets/healing-images/images/happy-heart-varsity-o.webp",
+      "width": 1536,
+      "height": 1024,
+      "mimeType": "image/webp",
+      "bytes": 643766,
+      "sha256": "a9b5738aadcd9044613931b08b53a1fcb34d3f6cdb3d6352d3396cff78238c1c",
+      "message": "Happy Heart",
+      "alt": "Happy Heart — OpenHealthcare.org. A runner wears a burgundy O as track lines rise through a golden heart above the quad.",
+      "provenance": "AI-generated campaign illustration; Hearts series"
     }
   ]
 }
