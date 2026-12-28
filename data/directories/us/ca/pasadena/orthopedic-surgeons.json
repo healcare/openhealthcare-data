@@ -1,0 +1,770 @@
+{
+  "schemaVersion": "1.2.0",
+  "directory": {
+    "slug": "orthopedic-surgeons-pasadena",
+    "title": "Orthopedic Surgeons in Pasadena, California",
+    "description": "A small, source-linked selection of orthopedic clinicians at Pasadena city offices. It is not a complete roster or a ranking.",
+    "geography": {
+      "city": "Pasadena",
+      "state": "CA",
+      "country": "US",
+      "postalCodes": ["91105", "91106"]
+    },
+    "scopeNote": "Four source-stated clinicians are included because named professional profiles identify orthopedic practice and current source pages list Pasadena offices whose Census-geocoded points intersect the City GIS boundary polygon. This is a bounded city-limits cohort, not a complete roster, ranking, endorsement, license confirmation, or claim of current appointment availability. Nearby-city offices are excluded.",
+    "socialSignalPolicy": "Ratings, reviews, advertising, popularity and other social signals were not used for selection or ranking.",
+    "reviewStatus": "pending-human-review",
+    "status": "published",
+    "indexable": false,
+    "claimStatus": "unclaimed",
+    "lastVerified": "2026-12-26",
+    "lastVerifiedMeaning": "Source research and address-boundary check date only; not individual license or appointment verification.",
+    "pilotNote": "Four source-stated profiles, all unclaimed, pending human review and California license checks, and non-indexable. The directory is neither complete nor ranked."
+  },
+  "importContract": {
+    "mode": "create-new-directory",
+    "scope": "Four source-stated Pasadena orthopedic profiles; one new directory and four new provider records. The public bundle IDs remain stable import keys; the private application assigns permanent UUIDs after identity and canonical-path collision checks.",
+    "implementationTarget": "preview-only",
+    "deploymentAuthorized": false,
+    "indexingAuthorized": false,
+    "preserveExistingDirectories": true
+  },
+  "selectionMethod": {
+    "includedWhen": [
+      "A named first-party or institutional provider profile states an orthopedic specialty.",
+      "An official profile or practice page links the clinician to a Pasadena office.",
+      "The source-listed street address geocodes to a point intersecting the City of Pasadena GIS boundary layer."
+    ],
+    "notUsedAsRankingFactors": [
+      "Patient ratings or reviews",
+      "Advertising or sponsored placement",
+      "Popularity or social signals",
+      "Unverified appointment availability",
+      "Unverified insurance participation",
+      "Pending license or human-review status"
+    ],
+    "licenseMethod": "No individual California Medical Board license record was checked. All license lookups remain pending; NPPES taxonomy and provider-directory claims are not license verification."
+  },
+  "boundaryEvidence": {
+    "sourceId": "pasadena-city-boundary-layer",
+    "geocoderSourceId": "census-geocoder-method",
+    "evidenceFile": "research/sources/pasadena-city-boundary-check-2026-12-26.json",
+    "method": "Census Public_AR_Current address-range geocoding followed by an ArcGIS point-intersects query against the City of Pasadena City_Boundary polygon layer.",
+    "includedAddresses": [
+      "959 E Walnut St, Pasadena, CA 91106 — intersects boundary feature FID 2.",
+      "800 S Raymond Ave, Pasadena, CA 91105 — intersects boundary feature FID 2."
+    ],
+    "limitations": [
+      "Census coordinates are interpolated and approximate.",
+      "The City GIS catalog and service do not publish positional accuracy or a legally operative boundary vintage.",
+      "A mailing city or ZIP alone was not treated as proof of city-limit membership."
+    ]
+  },
+  "locations": [
+    {
+      "id": "pasadena-orthopedics-walnut",
+      "name": "Pasadena Orthopedics — Walnut Street",
+      "address": {
+        "line1": "959 E Walnut St",
+        "line2": "Suite 150",
+        "city": "Pasadena",
+        "state": "CA",
+        "postalCode": "91106",
+        "country": "US"
+      },
+      "phone": "+1-626-517-0022",
+      "contactScope": "Practice-wide contact listed by Pasadena Orthopedics; not assigned to an individual clinician.",
+      "contactStatus": "source-published-not-called",
+      "website": "https://www.pasadenaorthopedics.com/faq",
+      "sourceIds": [
+        "pasadena-practice-location",
+        "pasadena-city-boundary-layer",
+        "census-geocoder-method"
+      ]
+    },
+    {
+      "id": "congress-orthopaedics-raymond",
+      "name": "Congress Orthopaedics Associates",
+      "address": {
+        "line1": "800 S Raymond Ave",
+        "line2": "2nd Floor",
+        "city": "Pasadena",
+        "state": "CA",
+        "postalCode": "91105",
+        "country": "US"
+      },
+      "website": "https://www.cedars-sinai.org/provider/john-itamura-429119.html",
+      "sourceIds": [
+        "john-itamura-cedars-profile",
+        "pasadena-city-boundary-layer",
+        "census-geocoder-method"
+      ]
+    }
+  ],
+  "providers": [
+    {
+      "id": "annette-billings-pasadena",
+      "name": {
+        "display": "Annette Billings, MD",
+        "given": "Annette",
+        "family": "Billings"
+      },
+      "credentials": ["MD"],
+      "clinicianType": "physician",
+      "specialties": ["Orthopaedic Surgery", "Hand Surgery"],
+      "specializations": ["Hand, wrist, elbow, and upper-extremity care"],
+      "description": "Annette Billings is listed in orthopedic surgery and hand and upper-extremity care. Her practice biography traces a path from teaching nuclear engineering for the Navy to medical school and specialty training.",
+      "story": "Before medical school, Billings's practice biography says she taught nuclear engineering for the Navy at the Naval Nuclear Power School. It then traces her training through the University of Pennsylvania, the University of Utah, orthopedic residency at Loma Linda, and a hand and upper-extremity fellowship at LAC/USC. The same biography lists music and yoga among her personal interests.",
+      "locationIds": ["pasadena-orthopedics-walnut"],
+      "profileUrl": "https://www.pasadenaorthopedics.com/dr-annette-billings",
+      "portrait": {
+        "sourceUrl": "https://d14tal8bchn59o.cloudfront.net/WHDFASrIlkK9BFyyKofkIZ156937q4v3MZkewVxI_h4/w:960/fn:dr_annette_billings_pasadena_ca/plain/s3://multisiteadmin-production/9t20imdaia36rnmvx03bl8esfuir",
+        "clickThroughUrl": "https://www.pasadenaorthopedics.com/dr-annette-billings",
+        "alt": "Dr. Annette Billings smiling in glasses and a dark top against a light background.",
+        "usage": "remote-reference-only",
+        "sourceId": "annette-pasadena-portrait-asset-2026-12-28"
+      },
+      "sourceIds": [
+        "annette-pasadena-profile",
+        "annette-pasadena-profile-2026-12-28",
+        "annette-pasadena-portrait-asset-2026-12-28",
+        "annette-pih-profile",
+        "annette-nppes",
+        "pasadena-practice-location",
+        "pasadena-city-boundary-layer",
+        "census-geocoder-method",
+        "california-license-lookup"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-orthopedic-role",
+          "sourceIds": ["annette-pasadena-profile", "annette-pih-profile", "annette-nppes"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "professional-background",
+          "sourceIds": ["annette-pasadena-profile-2026-12-28"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "portrait-source-observation",
+          "sourceIds": ["annette-pasadena-profile-2026-12-28", "annette-pasadena-portrait-asset-2026-12-28"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Pasadena-office-listing-and-city-boundary-point",
+          "sourceIds": ["annette-pasadena-profile", "annette-pih-profile", "pasadena-practice-location", "pasadena-city-boundary-layer", "census-geocoder-method"],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "reviewNotes": [
+        {
+          "topic": "California license and board status",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-26",
+          "sourceIds": ["california-license-lookup"],
+          "text": "No individual California Medical Board lookup was completed. NPPES and practice descriptions do not establish current licensure or board status."
+        },
+        {
+          "topic": "Older NPPES practice address",
+          "status": "conflict",
+          "observedOn": "2026-12-26",
+          "sourceIds": ["annette-nppes", "annette-pasadena-profile", "annette-pih-profile"],
+          "text": "The NPPES record was last updated 2010-02-19 and lists a Los Angeles practice address. The current retrieved Pasadena practice and PIH Health pages list 959 E Walnut St, Suite 150. This bundle uses the Pasadena source-listed office and does not treat the older NPPES address as current or exclusive."
+        },
+        {
+          "topic": "Portrait reuse and delivery",
+          "status": "unresolved",
+          "observedOn": "2026-12-28",
+          "sourceIds": ["annette-pasadena-profile-2026-12-28", "annette-pasadena-portrait-asset-2026-12-28"],
+          "text": "The named-page portrait was visually inspected; this research record remains remote-reference-only. The app review candidate loads the image only after an explicit visitor action. Ownership, reuse rights, and permission for derivative or share images are not established."
+        }
+      ],
+      "mediaReview": {
+        "status": "source-stated",
+        "note": "The named Pasadena Orthopedics profile visibly displays this portrait beside Annette Billings's name. Exact source bytes were inspected and are served locally without resizing: PNG, 591 × 586 px, 95,500 bytes, SHA-256 9ff3a7129d255eb13a6ab4d23b05667678bc8d6efa8b55635e611269e94351de. The direct image response had no Set-Cookie header. The app renders the local copy and offers the source page separately on user activation. Display and attribution do not establish ownership, reuse rights, or permission for derivatives.",
+        "checkedOn": "2026-12-28",
+        "sourceIds": ["annette-pasadena-profile-2026-12-28", "annette-pasadena-portrait-asset-2026-12-28"],
+        "structuredDataImage": "withheld",
+        "displayPermission": "not-established",
+        "sourceDimensions": "591 × 586 px",
+        "byteLength": 95500,
+        "sha256": "9ff3a7129d255eb13a6ab4d23b05667678bc8d6efa8b55635e611269e94351de"
+      },
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-26",
+        "licenseLookupStatus": "pending"
+      }
+    },
+    {
+      "id": "aaron-gipsman-pasadena",
+      "name": {
+        "display": "Aaron Gipsman, MD",
+        "given": "Aaron",
+        "middle": "Michael",
+        "family": "Gipsman"
+      },
+      "credentials": ["MD"],
+      "clinicianType": "physician",
+      "specialties": ["Orthopaedic Surgery", "Sports Medicine"],
+      "specializations": ["Sports medicine"],
+      "description": "Aaron Gipsman is listed in orthopedic surgery and sports medicine. His practice biography connects his NYU sports-medicine fellowship with service as an assistant team physician for the New Jersey Devils.",
+      "story": "The practice biography traces Gipsman's training from Chicago Medical School to orthopedic residency with Los Angeles County + USC and a sports-medicine fellowship at NYU. It says that during the fellowship he also served as an assistant team physician for the New Jersey Devils. The same profile reports graduate degrees in biomedical sciences and healthcare administration and management.",
+      "locationIds": ["pasadena-orthopedics-walnut"],
+      "profileUrl": "https://www.pasadenaorthopedics.com/dr-aaron-gipsman",
+      "portrait": {
+        "sourceUrl": "https://d14tal8bchn59o.cloudfront.net/C5KuWlXPp1fyshINnrj7cQZque6WfGrm93B0K3Q-0Rk/w:960/fn:dr_gipsum/plain/s3://multisiteadmin-production/njzhv91unsega9zhsu8pcl7imu42",
+        "clickThroughUrl": "https://www.pasadenaorthopedics.com/dr-aaron-gipsman",
+        "alt": "Dr. Aaron Gipsman in a navy suit and tie against a light background.",
+        "usage": "remote-reference-only",
+        "sourceId": "aaron-pasadena-portrait-asset-2026-12-28"
+      },
+      "sourceIds": [
+        "aaron-pasadena-profile",
+        "aaron-pasadena-profile-2026-12-28",
+        "aaron-pasadena-portrait-asset-2026-12-28",
+        "aaron-pih-profile",
+        "aaron-nppes",
+        "pasadena-practice-location",
+        "pasadena-city-boundary-layer",
+        "census-geocoder-method",
+        "california-license-lookup"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-orthopedic-role",
+          "sourceIds": ["aaron-pasadena-profile", "aaron-pih-profile", "aaron-nppes"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "professional-background",
+          "sourceIds": ["aaron-pasadena-profile-2026-12-28"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "portrait-source-observation",
+          "sourceIds": ["aaron-pasadena-profile-2026-12-28", "aaron-pasadena-portrait-asset-2026-12-28"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Pasadena-office-listing-and-city-boundary-point",
+          "sourceIds": ["aaron-pasadena-profile", "aaron-pih-profile", "pasadena-practice-location", "pasadena-city-boundary-layer", "census-geocoder-method"],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "locationNote": "Pasadena Orthopedics and PIH Health list Suite 150; the NPPES record, last updated 2022-03-24, lists Suite 220 at the same street address. This profile therefore shows the street address without a suite until the difference is reviewed.",
+      "reviewNotes": [
+        {
+          "topic": "California license and board status",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-26",
+          "sourceIds": ["california-license-lookup"],
+          "text": "No individual California Medical Board lookup was completed. NPPES taxonomy does not verify licensure or board status."
+        },
+        {
+          "topic": "Conflicting office suite",
+          "status": "conflict",
+          "observedOn": "2026-12-26",
+          "sourceIds": ["aaron-pasadena-profile", "aaron-pih-profile", "aaron-nppes"],
+          "text": "Pasadena Orthopedics and PIH Health list 959 E Walnut St, Suite 150. The NPPES record was last updated 2022-03-24 and lists Suite 220 at the same street address. The exact current suite association is unresolved."
+        },
+        {
+          "topic": "Portrait reuse and delivery",
+          "status": "unresolved",
+          "observedOn": "2026-12-28",
+          "sourceIds": ["aaron-pasadena-profile-2026-12-28", "aaron-pasadena-portrait-asset-2026-12-28"],
+          "text": "The named-page portrait was visually inspected; this research record remains remote-reference-only. The app review candidate loads the image only after an explicit visitor action. Ownership, reuse rights, and permission for derivative or share images are not established."
+        }
+      ],
+      "mediaReview": {
+        "status": "source-stated",
+        "note": "The named Pasadena Orthopedics profile visibly displays this portrait beside Aaron Gipsman's name. Exact source bytes were inspected and are served locally without resizing: PNG, 840 × 840 px, 659,908 bytes, SHA-256 ffb96fa512b38be853bd787e0d8f0030456740a2c32c7dcb93eeb6daf3a5b492. The direct image response had no Set-Cookie header. The app renders the local copy and offers the source page separately on user activation. Display and attribution do not establish ownership, reuse rights, or permission for derivatives.",
+        "checkedOn": "2026-12-28",
+        "sourceIds": ["aaron-pasadena-profile-2026-12-28", "aaron-pasadena-portrait-asset-2026-12-28"],
+        "structuredDataImage": "withheld",
+        "displayPermission": "not-established",
+        "sourceDimensions": "840 × 840 px",
+        "byteLength": 659908,
+        "sha256": "ffb96fa512b38be853bd787e0d8f0030456740a2c32c7dcb93eeb6daf3a5b492"
+      },
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-26",
+        "licenseLookupStatus": "pending"
+      }
+    },
+    {
+      "id": "robert-klenck-pasadena",
+      "name": {
+        "display": "Robert Klenck, MD",
+        "given": "Robert",
+        "middle": "E",
+        "family": "Klenck"
+      },
+      "credentials": ["MD"],
+      "clinicianType": "physician",
+      "specialties": ["Orthopaedic Surgery"],
+      "specializations": ["Total joint replacement"],
+      "description": "Robert Klenck is listed in orthopedic surgery and total joint replacement. His practice biography describes a path through organic chemistry and medicine, followed by research and instrument-development work.",
+      "story": "Klenck's practice biography traces his education from California State University, Long Beach, through a master's degree in organic chemistry at the University of Arizona and medical school at USC. It says he later co-authored nine scientific papers and invented or modified instruments for the direct anterior total-hip approach. These are the practice's biographical claims, not evidence of patient outcomes or comparative performance.",
+      "locationIds": ["pasadena-orthopedics-walnut"],
+      "profileUrl": "https://www.pasadenaorthopedics.com/dr-robert-klenck",
+      "portrait": {
+        "sourceUrl": "https://d14tal8bchn59o.cloudfront.net/xsW-3iGQSN-NwY-61mRUAMFrLxIXigrG9169q2VcpYU/w:960/fn:dr_robert_klenck_burbank_ca/plain/s3://multisiteadmin-production/3ruhi519zirzn9365jt3t1p65l79",
+        "clickThroughUrl": "https://www.pasadenaorthopedics.com/dr-robert-klenck",
+        "alt": "Dr. Robert Klenck standing outdoors in a dark suit and light blue tie.",
+        "usage": "remote-reference-only",
+        "sourceId": "robert-pasadena-portrait-asset-2026-12-28"
+      },
+      "sourceIds": [
+        "robert-pasadena-profile",
+        "robert-pasadena-profile-2026-12-28",
+        "robert-pasadena-portrait-asset-2026-12-28",
+        "robert-pih-profile",
+        "robert-nppes",
+        "pasadena-practice-location",
+        "pasadena-city-boundary-layer",
+        "census-geocoder-method",
+        "california-license-lookup"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-orthopedic-role",
+          "sourceIds": ["robert-pasadena-profile", "robert-pih-profile", "robert-nppes"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "professional-background",
+          "sourceIds": ["robert-pasadena-profile-2026-12-28"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "portrait-source-observation",
+          "sourceIds": ["robert-pasadena-profile-2026-12-28", "robert-pasadena-portrait-asset-2026-12-28"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Pasadena-office-listing-and-city-boundary-point",
+          "sourceIds": ["robert-pasadena-profile", "robert-pih-profile", "pasadena-practice-location", "pasadena-city-boundary-layer", "census-geocoder-method"],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "locationNote": "The NPPES record was last updated 2007-07-13 and lists a Santa Monica address; current retrieved practice and PIH Health pages list the Pasadena office. The older registry location is not treated as current or exclusive.",
+      "reviewNotes": [
+        {
+          "topic": "California license and board status",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-26",
+          "sourceIds": ["california-license-lookup"],
+          "text": "No individual California Medical Board lookup was completed. NPPES taxonomy and practice descriptions do not establish current licensure or board status."
+        },
+        {
+          "topic": "Older NPPES practice address",
+          "status": "conflict",
+          "observedOn": "2026-12-26",
+          "sourceIds": ["robert-nppes", "robert-pasadena-profile", "robert-pih-profile"],
+          "text": "The NPPES record was last updated 2007-07-13 and lists a Santa Monica practice address. The current retrieved Pasadena practice and PIH Health pages list 959 E Walnut St, Suite 150. The Pasadena address is included as source-stated, without claiming it is his only location."
+        },
+        {
+          "topic": "Portrait reuse and delivery",
+          "status": "unresolved",
+          "observedOn": "2026-12-28",
+          "sourceIds": ["robert-pasadena-profile-2026-12-28", "robert-pasadena-portrait-asset-2026-12-28"],
+          "text": "The named-page portrait was visually inspected; this research record remains remote-reference-only. The app review candidate loads the image only after an explicit visitor action. Ownership, reuse rights, and permission for derivative or share images are not established."
+        }
+      ],
+      "mediaReview": {
+        "status": "source-stated",
+        "note": "The named Pasadena Orthopedics profile visibly displays this portrait beside Robert Klenck's name. Exact source bytes were inspected and are served locally without resizing: PNG, 591 × 588 px, 204,009 bytes, SHA-256 2457711645a2f6770a85e2204ea1c2d45afece9057fd7869b996d2406a882eb7. The direct image response had no Set-Cookie header. The app renders the local copy and offers the source page separately on user activation. Display and attribution do not establish ownership, reuse rights, or permission for derivatives.",
+        "checkedOn": "2026-12-28",
+        "sourceIds": ["robert-pasadena-profile-2026-12-28", "robert-pasadena-portrait-asset-2026-12-28"],
+        "structuredDataImage": "withheld",
+        "displayPermission": "not-established",
+        "sourceDimensions": "591 × 588 px",
+        "byteLength": 204009,
+        "sha256": "2457711645a2f6770a85e2204ea1c2d45afece9057fd7869b996d2406a882eb7"
+      },
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-26",
+        "licenseLookupStatus": "pending"
+      }
+    },
+    {
+      "id": "john-itamura-pasadena",
+      "name": {
+        "display": "John M. Itamura, MD",
+        "given": "John",
+        "middle": "M",
+        "family": "Itamura"
+      },
+      "credentials": ["MD"],
+      "clinicianType": "physician",
+      "specialties": ["Orthopaedics", "Orthopedic Surgery"],
+      "specializations": ["Shoulder and elbow", "Sports medicine"],
+      "description": "John M. Itamura is listed in orthopaedics, shoulder and elbow care, and sports medicine. Cedars-Sinai lists both his Pasadena office and a faculty appointment in Orthopaedics and Sports Medicine.",
+      "story": "Cedars-Sinai's education record lists two focused fellowships: shoulder and elbow surgery at the W. B. Carrell Memorial Clinic in 1995, followed by hand and upper-extremity surgery at Massachusetts General Hospital in 1996. A separate Cedars-Sinai faculty profile lists Itamura as a professor in Orthopaedics and Sports Medicine. These are source-stated education and appointment details; they do not resolve his separate Pasadena office-address conflict.",
+      "locationIds": ["congress-orthopaedics-raymond"],
+      "profileUrl": "https://www.cedars-sinai.org/provider/john-itamura-429119.html",
+      "portrait": {
+        "sourceUrl": "https://www.cedars-sinai.org/content/dam/cedars-sinai/doctor-bios/doctors/images/i/john-itamura-1040710.jpg",
+        "clickThroughUrl": "https://www.cedars-sinai.org/provider/john-itamura-429119.html",
+        "alt": "Dr. John M. Itamura in a dark suit against a light background.",
+        "usage": "remote-reference-only",
+        "sourceId": "john-itamura-cedars-portrait-asset-2026-12-28"
+      },
+      "sourceIds": [
+        "john-itamura-cedars-profile",
+        "john-itamura-cedars-profile-2026-12-28",
+        "john-itamura-cedars-portrait-asset-2026-12-28",
+        "john-itamura-cedars-faculty-profile-2026-12-28",
+        "john-nppes",
+        "pasadena-city-boundary-layer",
+        "census-geocoder-method",
+        "california-license-lookup"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-orthopedic-role",
+          "sourceIds": ["john-itamura-cedars-profile", "john-nppes"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "professional-background",
+          "sourceIds": ["john-itamura-cedars-profile-2026-12-28", "john-itamura-cedars-faculty-profile-2026-12-28"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "portrait-source-observation",
+          "sourceIds": ["john-itamura-cedars-profile-2026-12-28", "john-itamura-cedars-portrait-asset-2026-12-28"],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Pasadena-office-listing-and-city-boundary-point",
+          "sourceIds": ["john-itamura-cedars-profile", "pasadena-city-boundary-layer", "census-geocoder-method"],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "locationNote": "Cedars-Sinai currently lists 800 S Raymond Ave, 2nd Floor. NPPES, last updated 2021-02-09, lists 301 N Lake Ave, Suite 201. Both interpolated address points intersect the Pasadena boundary layer; the alternate location is not reconciled and is not shown as a current office here.",
+      "reviewNotes": [
+        {
+          "topic": "California license and board status",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-26",
+          "sourceIds": ["california-license-lookup"],
+          "text": "No individual California Medical Board lookup was completed. The Cedars-Sinai profile’s board-certification statement and NPPES taxonomy are not a substitute for the pending license lookup."
+        },
+        {
+          "topic": "Different Pasadena locations",
+          "status": "conflict",
+          "observedOn": "2026-12-26",
+          "sourceIds": ["john-itamura-cedars-profile", "john-nppes"],
+          "text": "Cedars-Sinai lists 800 S Raymond Ave, 2nd Floor; NPPES, last updated 2021-02-09, lists 301 N Lake Ave, Suite 201. The profile shows only the Cedars-Sinai-listed location; any additional current office schedule is unresolved."
+        },
+        {
+          "topic": "Portrait reuse and delivery",
+          "status": "unresolved",
+          "observedOn": "2026-12-28",
+          "sourceIds": ["john-itamura-cedars-profile-2026-12-28", "john-itamura-cedars-portrait-asset-2026-12-28"],
+          "text": "The named-page portrait was visually inspected; this research record remains remote-reference-only. The app review candidate loads the image only after an explicit visitor action. Ownership, reuse rights, and permission for derivative or share images are not established."
+        }
+      ],
+      "mediaReview": {
+        "status": "source-stated",
+        "note": "Cedars-Sinai's named provider profile visibly displays this portrait beside John M. Itamura's name. Exact source bytes were inspected and are served locally without resizing: JPEG, 174 × 243 px, 46,007 bytes, SHA-256 834994cd06a5ec99142ff146551eca1adc3d48c813c6911db1370649767c0c22. The direct image response had no Set-Cookie header. The app renders the local copy and offers the source page separately on user activation. Display and attribution do not establish ownership, reuse rights, or permission for derivatives.",
+        "checkedOn": "2026-12-28",
+        "sourceIds": ["john-itamura-cedars-profile-2026-12-28", "john-itamura-cedars-portrait-asset-2026-12-28"],
+        "structuredDataImage": "withheld",
+        "displayPermission": "not-established",
+        "sourceDimensions": "174 × 243 px",
+        "byteLength": 46007,
+        "sha256": "834994cd06a5ec99142ff146551eca1adc3d48c813c6911db1370649767c0c22"
+      },
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-26",
+        "licenseLookupStatus": "pending"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "pasadena-practice-location",
+      "type": "official-practice-location",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/faq",
+      "retrievedOn": "2026-12-26",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Address 959 E Walnut St, Suite 150; shared practice phone 626-517-0022"
+    },
+    {
+      "id": "annette-pasadena-profile",
+      "type": "official-provider-profile",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-annette-billings",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Hand/upper-extremity orthopedic profile, training narrative, Pasadena address and practice line"
+    },
+    {
+      "id": "annette-pih-profile",
+      "type": "official-provider-profile",
+      "publisher": "PIH Health",
+      "url": "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/annette-billings",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Hand/orthopaedic surgery and Pasadena office listing; profile identifies her as an affiliate"
+    },
+    {
+      "id": "annette-nppes",
+      "type": "government-registry",
+      "publisher": "CMS NPPES",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1528170784",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": "2010-02-19",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "NPI identity, hand/orthopaedic taxonomy and dated Los Angeles practice address; not a license check"
+    },
+    {
+      "id": "aaron-pasadena-profile",
+      "type": "official-provider-profile",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-aaron-gipsman",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Orthopedic surgery, sports-medicine training and source biography"
+    },
+    {
+      "id": "aaron-pih-profile",
+      "type": "official-provider-profile",
+      "publisher": "PIH Health",
+      "url": "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/aaron-gipsman",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Orthopaedic surgery, sports medicine and Pasadena Suite 150 office listing"
+    },
+    {
+      "id": "aaron-nppes",
+      "type": "government-registry",
+      "publisher": "CMS NPPES",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1669854923",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": "2022-03-24",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Orthopaedic surgery/sports medicine taxonomy and Pasadena Suite 220 address; not a license check"
+    },
+    {
+      "id": "robert-pasadena-profile",
+      "type": "official-provider-profile",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-robert-klenck",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Orthopedic surgery, total joint replacement and professional biography"
+    },
+    {
+      "id": "robert-pih-profile",
+      "type": "official-provider-profile",
+      "publisher": "PIH Health",
+      "url": "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/robert-klenck",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Orthopaedic surgery and Pasadena Suite 150 office listing"
+    },
+    {
+      "id": "robert-nppes",
+      "type": "government-registry",
+      "publisher": "CMS NPPES",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1154411858",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": "2007-07-13",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Orthopaedic surgery taxonomy and dated Santa Monica practice address; not a license check"
+    },
+    {
+      "id": "john-itamura-cedars-profile",
+      "type": "official-provider-profile",
+      "publisher": "Cedars-Sinai",
+      "url": "https://www.cedars-sinai.org/provider/john-itamura-429119.html",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Orthopaedics, Pasadena Congress Orthopaedics Associates address, training and source-listed scheduling contact"
+    },
+    {
+      "id": "john-nppes",
+      "type": "government-registry",
+      "publisher": "CMS NPPES",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1164476719",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": "2021-02-09",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Orthopaedic surgery taxonomy and dated alternate Pasadena address; not a license check"
+    },
+    {
+      "id": "pasadena-city-boundary-layer",
+      "type": "primary-source",
+      "publisher": "City of Pasadena GIS",
+      "url": "https://services2.arcgis.com/zNjnZafDYCAJAbN0/arcgis/rest/services/City_Boundary/FeatureServer/0",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": "2026-05-14",
+      "verificationStatus": "source-stated",
+      "note": "Boundary point checks and limits are retained in research/sources/pasadena-city-boundary-check-2026-12-26.json."
+    },
+    {
+      "id": "census-geocoder-method",
+      "type": "government-guidance",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/complete-technical-documentation/census-geocoder.html",
+      "retrievedOn": "2026-12-26",
+      "sourceStatedDate": "2026-05-19",
+      "verificationStatus": "source-stated",
+      "note": "Address-range coordinates are interpolated and approximate; see the linked evidence file."
+    },
+    {
+      "id": "california-license-lookup",
+      "type": "government-license-lookup",
+      "publisher": "Medical Board of California",
+      "url": "https://www.mbc.ca.gov/License-Verification",
+      "retrievedOn": "2026-12-26",
+      "verificationStatus": "unresolved",
+      "note": "Official lookup route reviewed; no individual clinician query was performed."
+    },
+    {
+      "id": "annette-pasadena-profile-2026-12-28",
+      "type": "official-provider-profile",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-annette-billings",
+      "retrievedOn": "2026-12-28",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Freshly retrieved named profile biography and portrait association; exact page capture is under research/pasadena-profile-portraits-2026-12-28/sources."
+    },
+    {
+      "id": "annette-pasadena-portrait-asset-2026-12-28",
+      "type": "official-provider-portrait-image",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://d14tal8bchn59o.cloudfront.net/WHDFASrIlkK9BFyyKofkIZ156937q4v3MZkewVxI_h4/w:960/fn:dr_annette_billings_pasadena_ca/plain/s3://multisiteadmin-production/9t20imdaia36rnmvx03bl8esfuir",
+      "retrievedOn": "2026-12-28",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Exact portrait bytes visually inspected; local hash and delivery observations are in the dated portrait packet."
+    },
+    {
+      "id": "aaron-pasadena-profile-2026-12-28",
+      "type": "official-provider-profile",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-aaron-gipsman",
+      "retrievedOn": "2026-12-28",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Freshly retrieved named profile biography and portrait association; exact page capture is under research/pasadena-profile-portraits-2026-12-28/sources."
+    },
+    {
+      "id": "aaron-pasadena-portrait-asset-2026-12-28",
+      "type": "official-provider-portrait-image",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://d14tal8bchn59o.cloudfront.net/C5KuWlXPp1fyshINnrj7cQZque6WfGrm93B0K3Q-0Rk/w:960/fn:dr_gipsum/plain/s3://multisiteadmin-production/njzhv91unsega9zhsu8pcl7imu42",
+      "retrievedOn": "2026-12-28",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Exact portrait bytes visually inspected; local hash and delivery observations are in the dated portrait packet."
+    },
+    {
+      "id": "robert-pasadena-profile-2026-12-28",
+      "type": "official-provider-profile",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-robert-klenck",
+      "retrievedOn": "2026-12-28",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Freshly retrieved named profile biography and portrait association; exact page capture is under research/pasadena-profile-portraits-2026-12-28/sources."
+    },
+    {
+      "id": "robert-pasadena-portrait-asset-2026-12-28",
+      "type": "official-provider-portrait-image",
+      "publisher": "Pasadena Orthopedics",
+      "url": "https://d14tal8bchn59o.cloudfront.net/xsW-3iGQSN-NwY-61mRUAMFrLxIXigrG9169q2VcpYU/w:960/fn:dr_robert_klenck_burbank_ca/plain/s3://multisiteadmin-production/3ruhi519zirzn9365jt3t1p65l79",
+      "retrievedOn": "2026-12-28",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Exact portrait bytes visually inspected; local hash and delivery observations are in the dated portrait packet."
+    },
+    {
+      "id": "john-itamura-cedars-profile-2026-12-28",
+      "type": "official-provider-profile",
+      "publisher": "Cedars-Sinai",
+      "url": "https://www.cedars-sinai.org/provider/john-itamura-429119.html",
+      "retrievedOn": "2026-12-28",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Freshly retrieved named profile, Pasadena office and portrait association; exact page capture is under research/pasadena-profile-portraits-2026-12-28/sources."
+    },
+    {
+      "id": "john-itamura-cedars-portrait-asset-2026-12-28",
+      "type": "official-provider-portrait-image",
+      "publisher": "Cedars-Sinai",
+      "url": "https://www.cedars-sinai.org/content/dam/cedars-sinai/doctor-bios/doctors/images/i/john-itamura-1040710.jpg",
+      "retrievedOn": "2026-12-28",
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Exact portrait bytes visually inspected; local hash and delivery observations are in the dated portrait packet."
+    },
+    {
+      "id": "john-itamura-cedars-faculty-profile-2026-12-28",
+      "type": "institutional-faculty-profile",
+      "publisher": "Cedars-Sinai Health Sciences University",
+      "url": "https://researchers.cedars-sinai.edu/John.Itamura",
+      "retrievedOn": "2026-12-28",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Faculty appointment and dated education record; retained source capture is under research/pasadena-profile-portraits-2026-12-28/sources."
+    }
+  ],
+  "researchLeads": [
+    {
+      "name": "Kamran Movassaghi, MD",
+      "url": "https://www.pasadenaorthopedics.com/dr-kamran-movassaghi",
+      "disposition": "hold-from-initial-cohort",
+      "reason": "The named Pasadena Orthopedics profile does not state an individual Pasadena office. Providence lists a Pasadena address while NPPES lists Los Angeles as its location address; resolve the provider-to-office association before adding a Pasadena location."
+    },
+    {
+      "name": "Gregory D. Northrop, MD",
+      "url": "https://www.cedars-sinai.org/provider/gregory-northrop-1788544.html",
+      "disposition": "exclude-this-address-from-city-limits-cohort",
+      "reason": "The source lists 2627 E Washington Blvd with Pasadena as the mailing city, but its Census-geocoded point did not intersect the City GIS boundary polygon. This does not establish whether the clinician has another Pasadena office."
+    },
+    {
+      "name": "Graeme Matthewson, MD",
+      "url": "https://www.huntingtonhealth.org/physicians/graeme-d-matthewson-md",
+      "disposition": "hold",
+      "reason": "The fetched page identifies a Pasadena Orthopedics affiliation but did not explicitly state an orthopedic specialty or Pasadena office address."
+    },
+    {
+      "name": "Gregory J. Adamson, MD",
+      "url": "http://congressmedical.com/doctors/adamson.php",
+      "disposition": "hold",
+      "reason": "The named profile was fetched, but it did not establish a Pasadena office address."
+    },
+    {
+      "name": "Daniel Ross Laster, MD",
+      "url": "https://www.optum.com/en/care/providers/ca/daniel-ross-laster-md-1457353062.html",
+      "disposition": "exclude-from-this-cohort",
+      "reason": "The fetched provider page lists a Cedars-Sinai Medical Care Foundation affiliation but does not establish a Pasadena office."
+    }
+  ],
+  "limitations": [
+    "No individual California Medical Board license lookup or human review was completed.",
+    "NPPES taxonomy is registry metadata, not license verification; several records have older address update dates or office-suite differences.",
+    "No appointment availability, insurance participation, fees, referral rules, language support, physical accessibility, or clinic schedule was checked.",
+    "No phone calls or archive phone-history review were performed. The Pasadena Orthopedics number is practice-wide and not call-tested.",
+    "Four exact named-page portraits were visually inspected and added as local source previews; ownership, reuse rights, and derivative or share-image permission remain unestablished.",
+    "The directory is a bounded selection, not exhaustive, ranked, endorsed, or a representation of all providers or offices in Pasadena."
+  ]
+}

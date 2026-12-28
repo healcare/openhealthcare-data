@@ -1,0 +1,70 @@
+{
+  "checkedOn": "2026-12-26",
+  "boundaryLayer": {
+    "catalogUrl": "https://data.cityofpasadena.net/datasets/99c8a90563014264baa54167e38568fb_0/about",
+    "itemId": "99c8a90563014264baa54167e38568fb",
+    "owner": "CityOfPasadenaCAGIS",
+    "serviceUrl": "https://services2.arcgis.com/zNjnZafDYCAJAbN0/arcgis/rest/services/City_Boundary/FeatureServer",
+    "layer": "0 (City_Boundary)",
+    "geometryType": "esriGeometryPolygon",
+    "dataLastEditUtc": "2026-05-14T18:23:54.872Z",
+    "accuracyAndVintageLimit": "The catalog and layer metadata do not state positional accuracy or a legally operative boundary vintage."
+  },
+  "geocoder": {
+    "provider": "U.S. Census Geocoder",
+    "benchmark": "Public_AR_Current",
+    "documentationUrl": "https://www.census.gov/programs-surveys/geography/technical-documentation/complete-technical-documentation/census-geocoder.html",
+    "limitation": "Census describes address-range coordinates as interpolated/approximate; results establish a point-in-layer result, not legal parcel surveying."
+  },
+  "method": "Geocode the source-listed street address, then query the Pasadena City_Boundary polygon layer using the resulting WGS84 point and esriSpatialRelIntersects. The returned FID 2 is the boundary feature; zero returned features means the interpolated point did not intersect the layer.",
+  "checks": [
+    {
+      "label": "Pasadena Orthopedics — office on Pasadena first-party pages",
+      "address": "959 E Walnut St, Pasadena, CA 91106",
+      "matchedAddress": "959 E WALNUT ST, PASADENA, CA, 91106",
+      "approximatePointWgs84": [-118.13081355814, 34.14965090516],
+      "intersectingFeatureIds": [2],
+      "result": "inside-boundary-layer",
+      "addressSources": [
+        "https://www.pasadenaorthopedics.com/faq",
+        "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/annette-billings",
+        "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/aaron-gipsman",
+        "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/robert-klenck"
+      ]
+    },
+    {
+      "label": "Congress Orthopaedics Associates — Cedars-Sinai profile location",
+      "address": "800 S Raymond Ave, Pasadena, CA 91105",
+      "matchedAddress": "800 S RAYMOND AVE, PASADENA, CA, 91105",
+      "approximatePointWgs84": [-118.148684073876, 34.131570351055],
+      "intersectingFeatureIds": [2],
+      "result": "inside-boundary-layer",
+      "addressSources": [
+        "https://www.cedars-sinai.org/provider/john-itamura-429119.html"
+      ]
+    },
+    {
+      "label": "John Itamura — older NPPES location, not used as current profile location",
+      "address": "301 N Lake Ave Ste 201, Pasadena, CA 91101",
+      "matchedAddress": "301 N LAKE AVE, PASADENA, CA, 91101",
+      "approximatePointWgs84": [-118.132471760141, 34.1505558515],
+      "intersectingFeatureIds": [2],
+      "result": "inside-boundary-layer",
+      "addressSources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1164476719"
+      ]
+    },
+    {
+      "label": "Gregory Northrop — Cedars-Sinai Pasadena-labeled office lead",
+      "address": "2627 E Washington Blvd, Pasadena, CA 91107",
+      "matchedAddress": "2627 E WASHINGTON BLVD, PASADENA, CA, 91107",
+      "approximatePointWgs84": [-118.096406436454, 34.169216323524],
+      "intersectingFeatureIds": [],
+      "result": "not-in-boundary-layer",
+      "addressSources": [
+        "https://www.cedars-sinai.org/provider/gregory-northrop-1788544.html",
+        "https://npiregistry.cms.hhs.gov/provider-view/1962404582"
+      ]
+    }
+  ]
+}
