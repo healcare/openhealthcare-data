@@ -1,0 +1,356 @@
+{
+  "researchDate": "2026-12-26",
+  "sources": [
+    {
+      "key": "pasadena-practice-roster",
+      "title": "Orthopedic Surgery Specialists, Doctors, & Podiatrist in Pasadena, CA",
+      "url": "https://www.pasadenaorthopedics.com/our-physicians",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice roster",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/pasadena-orthopedics-physicians.md"
+    },
+    {
+      "key": "kamran-practice-profile",
+      "title": "Dr. Kamran Movassaghi — Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-kamran-movassaghi",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/kamran-movassaghi-practice.md"
+    },
+    {
+      "key": "kamran-huntington-profile",
+      "title": "Kamran Movassaghi, MD — Huntington Health",
+      "url": "https://www.huntingtonhealth.org/physicians/kamran-movassaghi-md",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider listing",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/kamran-movassaghi-huntington.md"
+    },
+    {
+      "key": "annette-own-profile",
+      "title": "About Dr. Annette Billings in the Pasadena, California Area",
+      "url": "https://www.annettebillings.com/about-me",
+      "publicationDate": null,
+      "tier": "Tier 3 — clinician-owned profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/annette-billings-own-site.md"
+    },
+    {
+      "key": "gregory-adamson-congress-profile",
+      "title": "Congress Orthopaedic Associates — Gregory J. Adamson",
+      "url": "http://congressmedical.com/doctors/adamson.php",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/gregory-adamson-congress.md"
+    },
+    {
+      "key": "daniel-laster-optum-profile",
+      "title": "Daniel Ross Laster, MD — Optum",
+      "url": "https://www.optum.com/en/care/providers/ca/daniel-ross-laster-md-1457353062.html",
+      "publicationDate": null,
+      "tier": "Tier 3 — provider directory",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/daniel-laster-optum.md"
+    },
+    {
+      "key": "pasadena-city-boundary-catalog",
+      "title": "City Boundary — City of Pasadena Open Data",
+      "url": "https://data.cityofpasadena.net/datasets/99c8a90563014264baa54167e38568fb_0/about",
+      "publicationDate": null,
+      "tier": "Tier 1 — municipal GIS catalog",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/city-boundary-about.md"
+    },
+    {
+      "key": "census-geocoder-method",
+      "title": "Census Geocoder Technical Documentation",
+      "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/complete-technical-documentation/census-geocoder.html",
+      "publicationDate": "2026-05-19",
+      "tier": "Tier 1 — U.S. government documentation",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/census-geocoder.md"
+    },
+    {
+      "key": "pasadena-practice-location",
+      "title": "FAQ — Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/faq",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice page",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/pasadena-orthopedics-faq.md"
+    },
+    {
+      "key": "keck-pasadena-location",
+      "title": "Pasadena Orthopedics — Keck Medicine of USC",
+      "url": "https://www.keckmedicine.org/locations/pasadena-orthopedic-surgery",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional location listing",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/keck-pasadena-orthopedics.md"
+    },
+    {
+      "key": "census-pasadena-map",
+      "title": "Pasadena Governmental Unit Reference Map (2025)",
+      "url": "https://www2.census.gov/geo/pvs/bas/bas26maps/st06_ca/incplace/p0656000_pasadena/BAS26P10600056000.pdf",
+      "publicationDate": "2025",
+      "tier": "Tier 1 — U.S. government map",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/census-pasadena-boundary-map-reference.md"
+    },
+    {
+      "key": "california-license-lookup",
+      "title": "License Verification — Medical Board of California",
+      "url": "https://www.mbc.ca.gov/License-Verification",
+      "publicationDate": null,
+      "tier": "Tier 1 — state government",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/medical-board-license-verification.md"
+    },
+    {
+      "key": "california-specialty-faq",
+      "title": "Physician Credentials and Practice Specialties FAQ — Medical Board of California",
+      "url": "https://www.mbc.ca.gov/FAQs?cat=Consumer&topic=Complaint:%20Physician%20Credentials/Practice%20Specialties",
+      "publicationDate": null,
+      "tier": "Tier 1 — state government",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/medical-board-specialty-faq.md"
+    },
+    {
+      "key": "gregory-northrop-cedars-profile",
+      "title": "Gregory D. Northrop, MD — Cedars-Sinai",
+      "url": "https://www.cedars-sinai.org/provider/gregory-northrop-1788544.html",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/gregory-northrop-cedars.md"
+    },
+    {
+      "key": "vahe-panossian-huntington-profile",
+      "title": "Vahe Panossian, MD — Huntington Health",
+      "url": "https://www.huntingtonhealth.org/physicians/vahe-r-panossian-md",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/vahe-panossian-huntington.md"
+    },
+    {
+      "key": "aaron-huntington-profile",
+      "title": "Aaron Gipsman, MD — Huntington Health",
+      "url": "https://www.huntingtonhealth.org/physicians/aaron-m-gipsman-md",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/aaron-gipsman-huntington.md"
+    },
+    {
+      "key": "graeme-matthewson-huntington-profile",
+      "title": "Graeme Matthewson, MD — Huntington Health",
+      "url": "https://www.huntingtonhealth.org/physicians/graeme-d-matthewson-md",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/graeme-matthewson-huntington.md"
+    },
+    {
+      "key": "john-itamura-cedars-profile",
+      "title": "John M. Itamura, MD — Cedars-Sinai Orthopaedics",
+      "url": "https://www.cedars-sinai.org/provider/john-itamura-429119.html",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/john-itamura-cedars.md"
+    },
+    {
+      "key": "annette-pasadena-profile",
+      "title": "Dr. Annette Billings — Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-annette-billings",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/annette-billings-practice.md"
+    },
+    {
+      "key": "annette-pih-profile",
+      "title": "Annette Billings, MD — PIH Health",
+      "url": "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/annette-billings",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/annette-billings-pih.md"
+    },
+    {
+      "key": "aaron-pih-profile",
+      "title": "Aaron Gipsman, MD — PIH Health",
+      "url": "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/aaron-gipsman",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/aaron-gipsman-pih.md"
+    },
+    {
+      "key": "robert-pih-profile",
+      "title": "Robert Klenck, MD — PIH Health",
+      "url": "https://www.pihhealth.org/find-a-doctor/physician-profile-advanced/robert-klenck",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/robert-klenck-pih.md"
+    },
+    {
+      "key": "robert-pasadena-profile",
+      "title": "Dr. Robert Klenck — Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-robert-klenck",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/robert-klenck-practice.md"
+    },
+    {
+      "key": "aaron-pasadena-profile",
+      "title": "Dr. Aaron Gipsman — Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-aaron-gipsman",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice profile",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/aaron-gipsman-practice.md"
+    },
+    {
+      "key": "annette-nppes",
+      "title": "NPPES NPI Registry — Annette Billings, NPI 1528170784",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1528170784",
+      "publicationDate": "2010-02-19",
+      "tier": "Tier 1 — U.S. government registry",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/annette-billings-nppes.md"
+    },
+    {
+      "key": "aaron-nppes",
+      "title": "NPPES NPI Registry — Aaron Gipsman, NPI 1669854923",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1669854923",
+      "publicationDate": "2022-03-24",
+      "tier": "Tier 1 — U.S. government registry",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/aaron-gipsman-nppes.md"
+    },
+    {
+      "key": "robert-nppes",
+      "title": "NPPES NPI Registry — Robert Klenck, NPI 1154411858",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1154411858",
+      "publicationDate": "2007-07-13",
+      "tier": "Tier 1 — U.S. government registry",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/robert-klenck-nppes.md"
+    },
+    {
+      "key": "kamran-nppes",
+      "title": "NPPES NPI Registry — Kamran Movassaghi, NPI 1962909218",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1962909218",
+      "publicationDate": null,
+      "tier": "Tier 1 — U.S. government registry",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/kamran-movassaghi-nppes.md"
+    },
+    {
+      "key": "kamran-providence-profile",
+      "title": "Kamran Movassaghi, MD — Providence Directory",
+      "url": "https://phppd.providence.org/BaseSearch/Provider/View/195635777897247",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider directory",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/kamran-movassaghi-providence.md"
+    },
+    {
+      "key": "john-nppes",
+      "title": "NPPES NPI Registry — John Itamura, NPI 1164476719",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1164476719",
+      "publicationDate": "2021-02-09",
+      "tier": "Tier 1 — U.S. government registry",
+      "retrievedDate": "2026-12-26",
+      "savedEvidence": "research/sources/john-itamura-nppes.md"
+    },
+    {
+      "key": "annette-pasadena-profile-2026-12-28",
+      "title": "Dr. Annette Billings — Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-annette-billings",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice profile",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/sources/annette-billings-and-robert-e-klenck-professional-biographies-and-portraits-01-page.md"
+    },
+    {
+      "key": "annette-pasadena-portrait-asset-2026-12-28",
+      "title": "Annette Billings portrait image shown on the named practice profile",
+      "url": "https://d14tal8bchn59o.cloudfront.net/WHDFASrIlkK9BFyyKofkIZ156937q4v3MZkewVxI_h4/w:960/fn:dr_annette_billings_pasadena_ca/plain/s3://multisiteadmin-production/9t20imdaia36rnmvx03bl8esfuir",
+      "publicationDate": null,
+      "tier": "Tier 3 — profile-linked image asset",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/notes.md"
+    },
+    {
+      "key": "aaron-pasadena-profile-2026-12-28",
+      "title": "Dr. Aaron Gipsman — Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-aaron-gipsman",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice profile",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/sources/aaron-michael-gipsman-professional-biography-and-portrait-01-page.md"
+    },
+    {
+      "key": "aaron-pasadena-portrait-asset-2026-12-28",
+      "title": "Aaron Gipsman portrait image shown on the named practice profile",
+      "url": "https://d14tal8bchn59o.cloudfront.net/C5KuWlXPp1fyshINnrj7cQZque6WfGrm93B0K3Q-0Rk/w:960/fn:dr_gipsum/plain/s3://multisiteadmin-production/njzhv91unsega9zhsu8pcl7imu42",
+      "publicationDate": null,
+      "tier": "Tier 3 — profile-linked image asset",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/notes.md"
+    },
+    {
+      "key": "robert-pasadena-profile-2026-12-28",
+      "title": "Dr. Robert Klenck — Pasadena Orthopedics",
+      "url": "https://www.pasadenaorthopedics.com/dr-robert-klenck",
+      "publicationDate": null,
+      "tier": "Tier 3 — self-published practice profile",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/sources/annette-billings-and-robert-e-klenck-professional-biographies-and-portraits-02-page.md"
+    },
+    {
+      "key": "robert-pasadena-portrait-asset-2026-12-28",
+      "title": "Robert Klenck portrait image shown on the named practice profile",
+      "url": "https://d14tal8bchn59o.cloudfront.net/xsW-3iGQSN-NwY-61mRUAMFrLxIXigrG9169q2VcpYU/w:960/fn:dr_robert_klenck_burbank_ca/plain/s3://multisiteadmin-production/3ruhi519zirzn9365jt3t1p65l79",
+      "publicationDate": null,
+      "tier": "Tier 3 — profile-linked image asset",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/notes.md"
+    },
+    {
+      "key": "john-itamura-cedars-profile-2026-12-28",
+      "title": "John M. Itamura, MD — Cedars-Sinai Orthopaedics",
+      "url": "https://www.cedars-sinai.org/provider/john-itamura-429119.html",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional provider profile",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/sources/john-m-itamura-institutional-professional-biography-and-portrait-02-page.md"
+    },
+    {
+      "key": "john-itamura-cedars-portrait-asset-2026-12-28",
+      "title": "John Itamura portrait image shown on the named Cedars-Sinai profile",
+      "url": "https://www.cedars-sinai.org/content/dam/cedars-sinai/doctor-bios/doctors/images/i/john-itamura-1040710.jpg",
+      "publicationDate": null,
+      "tier": "Tier 3 — profile-linked image asset",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/notes.md"
+    },
+    {
+      "key": "john-itamura-cedars-faculty-profile-2026-12-28",
+      "title": "John Itamura — Cedars-Sinai Health Sciences University faculty profile",
+      "url": "https://researchers.cedars-sinai.edu/John.Itamura",
+      "publicationDate": null,
+      "tier": "Tier 3 — institutional faculty profile",
+      "retrievedDate": "2026-12-28",
+      "savedEvidence": "research/pasadena-profile-portraits-2026-12-28/sources/john-m-itamura-institutional-professional-biography-and-portrait-03-page.md"
+    }
+  ]
+}

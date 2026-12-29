@@ -1,0 +1,150 @@
+{
+  "stage": "prepared-contribution",
+  "preparedOn": "2026-12-28",
+  "directory": "orthopedic-surgeons-pasadena",
+  "sourceBundle": "data/directories/us/ca/pasadena/orthopedic-surgeons.json",
+  "sourceBranch": "review/pasadena-orthopedics-20261226",
+  "implementationTarget": "existing application review branch; preview only",
+  "providers": [
+    {
+      "id": "annette-billings-pasadena",
+      "name": "Annette Billings, MD",
+      "path": "annettebillings",
+      "narrativeSectionId": "professional-background-pasadena-2026-12-26",
+      "narrativeText": "Her practice biography describes teaching nuclear engineering for the Navy at Naval Nuclear Power School before medical education, orthopedic residency, and hand-surgery fellowship training. The newly retrieved profile names the University of Pennsylvania and University of Utah, Loma Linda, and LAC/USC. It also lists music and yoga among her personal interests.",
+      "sourceIds": [
+        "annette-pasadena-profile",
+        "annette-pasadena-profile-2026-12-28"
+      ],
+      "portrait": {
+        "usage": "remote-reference-only",
+        "applicationCandidateUsage": "remote-reference-only",
+        "applicationCandidateBehavior": "loads only after explicit visitor activation",
+        "sourceId": "annette-pasadena-portrait-asset-2026-12-28",
+        "sourcePage": "https://www.pasadenaorthopedics.com/dr-annette-billings",
+        "sourceAsset": "https://d14tal8bchn59o.cloudfront.net/WHDFASrIlkK9BFyyKofkIZ156937q4v3MZkewVxI_h4/w:960/fn:dr_annette_billings_pasadena_ca/plain/s3://multisiteadmin-production/9t20imdaia36rnmvx03bl8esfuir",
+        "width": 591,
+        "height": 586,
+        "bytes": 95500,
+        "sha256": "9ff3a7129d255eb13a6ab4d23b05667678bc8d6efa8b55635e611269e94351de",
+        "checkedOn": "2026-12-28",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "setCookieObserved": false,
+        "displayPermission": "not-established",
+        "derivativePermission": "not-established",
+        "structuredDataImage": "withheld"
+      }
+    },
+    {
+      "id": "aaron-gipsman-pasadena",
+      "name": "Aaron Michael Gipsman, MD",
+      "path": "aarongipsman",
+      "narrativeSectionId": "professional-background-pasadena-2026-12-26",
+      "narrativeText": "His practice biography traces medical study at Chicago Medical School, an orthopedic surgery residency at Los Angeles County + USC, and a sports-medicine fellowship at NYU. It says he also served as an assistant team physician for the New Jersey Devils during that fellowship and reports graduate degrees in biomedical sciences and healthcare administration and management.",
+      "sourceIds": [
+        "aaron-pasadena-profile",
+        "aaron-pasadena-profile-2026-12-28"
+      ],
+      "portrait": {
+        "usage": "remote-reference-only",
+        "applicationCandidateUsage": "remote-reference-only",
+        "applicationCandidateBehavior": "loads only after explicit visitor activation",
+        "sourceId": "aaron-pasadena-portrait-asset-2026-12-28",
+        "sourcePage": "https://www.pasadenaorthopedics.com/dr-aaron-gipsman",
+        "sourceAsset": "https://d14tal8bchn59o.cloudfront.net/C5KuWlXPp1fyshINnrj7cQZque6WfGrm93B0K3Q-0Rk/w:960/fn:dr_gipsum/plain/s3://multisiteadmin-production/njzhv91unsega9zhsu8pcl7imu42",
+        "width": 840,
+        "height": 840,
+        "bytes": 659908,
+        "sha256": "ffb96fa512b38be853bd787e0d8f0030456740a2c32c7dcb93eeb6daf3a5b492",
+        "checkedOn": "2026-12-28",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "setCookieObserved": false,
+        "displayPermission": "not-established",
+        "derivativePermission": "not-established",
+        "structuredDataImage": "withheld"
+      }
+    },
+    {
+      "id": "robert-klenck-pasadena",
+      "name": "Robert E. Klenck, MD",
+      "path": "robertklenck",
+      "narrativeSectionId": "professional-background-pasadena-2026-12-26",
+      "narrativeText": "His practice biography traces medical education at the University of Southern California and internship and orthopedic residency training at the L.A. County–USC Medical Center. It also says he developed or modified instruments for a direct anterior total-hip approach. A more detailed biography adds undergraduate study at California State University, Long Beach, a master's degree in organic chemistry at the University of Arizona, and nine co-authored scientific papers. These source-stated claims are not evidence of patient outcomes or comparative performance.",
+      "sourceIds": [
+        "robert-pasadena-profile",
+        "robert-pasadena-profile-2026-12-28"
+      ],
+      "portrait": {
+        "usage": "remote-reference-only",
+        "applicationCandidateUsage": "remote-reference-only",
+        "applicationCandidateBehavior": "loads only after explicit visitor activation",
+        "sourceId": "robert-pasadena-portrait-asset-2026-12-28",
+        "sourcePage": "https://www.pasadenaorthopedics.com/dr-robert-klenck",
+        "sourceAsset": "https://d14tal8bchn59o.cloudfront.net/xsW-3iGQSN-NwY-61mRUAMFrLxIXigrG9169q2VcpYU/w:960/fn:dr_robert_klenck_burbank_ca/plain/s3://multisiteadmin-production/3ruhi519zirzn9365jt3t1p65l79",
+        "width": 591,
+        "height": 588,
+        "bytes": 204009,
+        "sha256": "2457711645a2f6770a85e2204ea1c2d45afece9057fd7869b996d2406a882eb7",
+        "checkedOn": "2026-12-28",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "setCookieObserved": false,
+        "displayPermission": "not-established",
+        "derivativePermission": "not-established",
+        "structuredDataImage": "withheld"
+      }
+    },
+    {
+      "id": "john-itamura-pasadena",
+      "name": "John M. Itamura, MD",
+      "path": "johnitamura",
+      "narrativeSectionId": "professional-background-pasadena-2026-12-26",
+      "narrativeText": "His Cedars-Sinai biography lists medical school at the USC Keck School of Medicine, orthopedic residency with Los Angeles County–USC, and fellowship training in shoulder and elbow surgery and hand and upper-extremity surgery. A newer education record specifies the W. B. Carrell Memorial Clinic fellowship in 1995 and Massachusetts General Hospital fellowship in 1996. A separate faculty profile lists Itamura as a professor in Orthopaedics and Sports Medicine. These details are source-stated and do not resolve his Pasadena office-address conflict.",
+      "sourceIds": [
+        "john-itamura-cedars-profile",
+        "john-itamura-cedars-profile-2026-12-28",
+        "john-itamura-cedars-faculty-profile-2026-12-28"
+      ],
+      "portrait": {
+        "usage": "remote-reference-only",
+        "applicationCandidateUsage": "remote-reference-only",
+        "applicationCandidateBehavior": "loads only after explicit visitor activation",
+        "sourceId": "john-itamura-cedars-portrait-asset-2026-12-28",
+        "sourcePage": "https://www.cedars-sinai.org/provider/john-itamura-429119.html",
+        "sourceAsset": "https://www.cedars-sinai.org/content/dam/cedars-sinai/doctor-bios/doctors/images/i/john-itamura-1040710.jpg",
+        "width": 174,
+        "height": 243,
+        "bytes": 46007,
+        "sha256": "834994cd06a5ec99142ff146551eca1adc3d48c813c6911db1370649767c0c22",
+        "checkedOn": "2026-12-28",
+        "httpStatus": 200,
+        "contentType": "image/jpeg",
+        "setCookieObserved": false,
+        "displayPermission": "not-established",
+        "derivativePermission": "not-established",
+        "structuredDataImage": "withheld"
+      }
+    }
+  ],
+  "preservedStates": {
+    "canonicalPaths": "unchanged",
+    "permanentApplicationIds": "unchanged",
+    "claimStatus": "unclaimed",
+    "humanReview": "pending",
+    "californiaLicenseChecks": "pending",
+    "indexing": "non-indexable",
+    "addressConflicts": "unresolved",
+    "phoneHistory": "not-reviewed",
+    "structuredDataImages": "withheld",
+    "portraitReuseAndDerivativeRights": "not-established"
+  },
+  "reviewNotes": [
+    "This packet updates existing profiles only; qualifyingNetGain is zero.",
+    "The cited biographies are self-published or institutional source statements, not independent clinical, identity, or license verification.",
+    "Photo source links remain separate from the same-tab OpenHealthcare profile links.",
+    "Remote source-image references avoid loading the image host until a visitor activates the portrait control; the separately labeled source page link remains available.",
+    "No Pasadena publication, indexing, human-review, credential, contact, or office-suite decision is authorized by this packet."
+  ]
+}
