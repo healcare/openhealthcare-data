@@ -1,0 +1,1041 @@
+{
+  "schemaVersion": "1.2.0",
+  "directory": {
+    "slug": "miami-city-pediatricians",
+    "title": "Pediatricians in the City of Miami",
+    "description": "A small, source-linked selection of pediatricians at offices within the incorporated City of Miami, Florida. Miami-Dade County outside the city limits and the wider South Florida metro are out of scope. This is not a complete roster or a ranking.",
+    "geography": {
+      "city": "Miami",
+      "state": "FL",
+      "country": "US",
+      "postalCodes": []
+    },
+    "scopeNote": "This pilot includes nine providers named by four official practice or health-system sources. Their listed office addresses were located with the Census Geocoder and point-tested against the City of Miami boundary layer; only the address points, not whole ZIP codes, were used for city inclusion. The recorded lastVerified date means source retrieval and boundary screening only, not independent credential verification. Miami-Dade County outside City limits and the wider metro are excluded. This is neither a complete roster nor a quality ranking. All clinician and practice claims remain source-stated, all profiles are unclaimed and pending human review, no independent Florida license or board lookup was completed, source-listed office numbers were not call-tested, and no archived phone history was reviewed.",
+    "socialSignalPolicy": "Ratings, reviews, social media popularity, advertising placement and appointment availability are not used to rank or imply care quality.",
+    "reviewStatus": "pending-human-review",
+    "status": "published",
+    "indexable": false,
+    "claimStatus": "unclaimed",
+    "lastVerified": "2026-12-29",
+    "nextReviewDue": "2027-01-29"
+  },
+  "selectionMethod": {
+    "includedWhen": [
+      "An official profile or practice roster names the clinician and supports a pediatric role.",
+      "An official source lists a Miami office address whose address point intersects the City of Miami boundary layer after geocoding.",
+      "The cohort is a limited, source-linked sample from four selected offices; no completeness claim is made."
+    ],
+    "notUsedAsRankingFactors": [
+      "star ratings",
+      "review sentiment",
+      "advertising placement",
+      "social popularity",
+      "appointment availability"
+    ],
+    "licenseMethod": "No Florida Department of Health license lookup or independent board-certification check was performed. Claims remain source-stated; each provider licenseLookupStatus is pending."
+  },
+  "locations": [
+    {
+      "id": "pediatric-associates-midtown",
+      "name": "Pediatric Associates — Midtown",
+      "address": "3201 North Miami Avenue",
+      "addressLine2": "Suite 107",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33127",
+      "country": "US",
+      "phone": "(786) 885-6192",
+      "website": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown",
+      "sourceIds": [
+        "pa-midtown-location",
+        "miami-city-boundary"
+      ]
+    },
+    {
+      "id": "healthy-children-miami",
+      "name": "Healthy Children — Miami office",
+      "address": "1495 NW 20th St",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33142",
+      "country": "US",
+      "phone": "(305) 549-6000",
+      "website": "https://healthychildrenfl.com/miami-pediatric-office-healthy-children/",
+      "sourceIds": [
+        "healthy-children-miami-office",
+        "miami-city-boundary"
+      ]
+    },
+    {
+      "id": "nicklaus-allapattah",
+      "name": "Nicklaus Children's Pediatric Care Center — Allapattah",
+      "address": "3445 NW 7th St",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33125",
+      "country": "US",
+      "phone": "305-643-0133",
+      "website": "https://www.nicklauschildrens.org/locations/primary-care-centers/allapattah",
+      "sourceIds": [
+        "nicklaus-allapattah-location",
+        "miami-city-boundary"
+      ]
+    },
+    {
+      "id": "uhealth-desai-sethi",
+      "name": "UHealth Desai Sethi Medical Center — Pediatrics",
+      "address": "1150 NW 14 ST",
+      "addressLine2": "4th Floor",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33136",
+      "country": "US",
+      "website": "https://umiamihealth.org/en/treatments-and-services/primary-care/pediatrics",
+      "sourceIds": [
+        "uhealth-pediatrics-roster",
+        "miami-city-boundary"
+      ]
+    }
+  ],
+  "providers": [
+    {
+      "id": "sarah-lawand",
+      "name": "Sarah Lawand, MD, FAAP",
+      "credentials": [
+        "MD",
+        "FAAP"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatric care"
+        ],
+        "approach": [
+          "Her profile describes active listening, empathy and humor"
+        ],
+        "worksWith": [
+          "Children, as described by her pediatrician profile"
+        ],
+        "careModes": [
+          "In-person at the source-listed Midtown office"
+        ]
+      },
+      "story": "Sarah Lawand's profile gives a glimpse of how she describes her work: active listening, empathy and humor are part of the way she says she builds rapport. Her Q&A also names fitness, Aladdin and The Hungry Caterpillar among her personal favorites. These are her published profile details, not a measure of care quality.",
+      "locationIds": [
+        "pediatric-associates-midtown"
+      ],
+      "profileUrl": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians/sarah-lawand-md",
+      "portrait": {
+        "sourceUrl": "https://www.pediatricassociates.com/assets/media/3555/conversions/196-sarah-lawand-portrait-desktop_1280.jpg",
+        "clickThroughUrl": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians/sarah-lawand-md",
+        "alt": "Photo of Sarah Lawand",
+        "sourceId": "sarah-lawand-profile",
+        "usage": "remote-reference-only"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "The named first-party portrait was visually matched on the official profile and its image endpoint returned 200 image/jpeg to a metadata-only HEAD check. It loads only after the visitor chooses; rights for reuse, derivatives and structured-data imagery remain unknown, so structured-data use is withheld.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "sarah-lawand-profile"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity and pediatric role",
+          "sourceIds": [
+            "sarah-lawand-profile",
+            "pa-midtown-roster"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Office association and language",
+          "sourceIds": [
+            "sarah-lawand-profile",
+            "pa-midtown-roster",
+            "pa-midtown-location"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Portrait source association",
+          "sourceIds": [
+            "sarah-lawand-profile"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "sarah-lawand-profile",
+        "pa-midtown-roster",
+        "pa-midtown-location",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "professional-approach",
+          "heading": "How she describes her work",
+          "text": "Her Pediatric Associates profile says she uses active listening, empathy and humor to build rapport. It lists pediatric residency at Nicklaus Children's Hospital from 2016 to 2019.",
+          "sourceIds": [
+            "sarah-lawand-profile"
+          ]
+        },
+        {
+          "id": "personal-details",
+          "heading": "A small personal detail",
+          "text": "Her profile's Q&A names fitness, Aladdin and The Hungry Caterpillar among her favorites.",
+          "sourceIds": [
+            "sarah-lawand-profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paul-anthony-madera",
+      "name": "Paul Anthony Madera, MD, FAAP",
+      "credentials": [
+        "MD",
+        "FAAP"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatric care"
+        ],
+        "approach": [],
+        "worksWith": [
+          "Children, as described by his pediatrician profile"
+        ],
+        "careModes": [
+          "In-person at the source-listed Midtown office"
+        ]
+      },
+      "story": "Paul Anthony Madera's profile traces training through Boston University School of Medicine and a pediatric residency at Nicklaus Children's Hospital. His Q&A adds a warmer off-duty note: he enjoys cooking and reading, and says Amelia Bedelia stories are a favorite with his daughters. That personal detail comes from his profile and says nothing about clinical quality.",
+      "locationIds": [
+        "pediatric-associates-midtown"
+      ],
+      "profileUrl": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians/paul-anthony-madera-md-faap",
+      "portrait": {
+        "sourceUrl": "https://www.pediatricassociates.com/assets/media/3556/conversions/213-paul-madera-portrait-desktop_1280.jpg",
+        "clickThroughUrl": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians/paul-anthony-madera-md-faap",
+        "alt": "Photo of Paul Anthony Madera",
+        "sourceId": "paul-madera-profile",
+        "usage": "remote-reference-only"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "The named first-party portrait was visually matched on the official profile and its image endpoint returned 200 image/jpeg to a metadata-only HEAD check. It loads only after the visitor chooses; rights for reuse, derivatives and structured-data imagery remain unknown, so structured-data use is withheld.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "paul-madera-profile"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity and pediatric role",
+          "sourceIds": [
+            "paul-madera-profile",
+            "pa-midtown-roster"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Education and narrative details",
+          "sourceIds": [
+            "paul-madera-profile"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Portrait source association",
+          "sourceIds": [
+            "paul-madera-profile"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "paul-madera-profile",
+        "pa-midtown-roster",
+        "pa-midtown-location",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "training",
+          "heading": "Training",
+          "text": "The profile lists an MD from Boston University School of Medicine (2011–2015), a pediatric residency at Nicklaus Children's Hospital (2015–2018), and biology study at California State University, Long Beach.",
+          "sourceIds": [
+            "paul-madera-profile"
+          ]
+        },
+        {
+          "id": "personal-details",
+          "heading": "A little about him",
+          "text": "In his profile Q&A, Madera mentions cooking and reading and says Amelia Bedelia stories are a favorite with his daughters.",
+          "sourceIds": [
+            "paul-madera-profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isidro-a-lopez",
+      "name": "Isidro A. Lopez, MD",
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatric and adolescent care, as described by the practice"
+        ],
+        "approach": [],
+        "worksWith": [
+          "Children and adolescents, as described by the practice"
+        ],
+        "careModes": [
+          "In-person at the source-listed Allapattah office"
+        ]
+      },
+      "story": "Healthy Children's biography describes Isidro A. Lopez as the founder of its Miami practice. It traces his path from medical school at the University of Puerto Rico to pediatric residency at Nicklaus Children's, where the practice says he worked before opening the Allapattah office in 1997. This is the practice's account, not an independent credential check.",
+      "locationIds": [
+        "healthy-children-miami"
+      ],
+      "profileUrl": "https://healthychildrenfl.com/pediatricians/#dr-isidro-lopez",
+      "portrait": {
+        "sourceUrl": "https://healthychildrenfl.com/assets/img/dr-isidro-lopez.jpg",
+        "clickThroughUrl": "https://healthychildrenfl.com/pediatricians/#dr-isidro-lopez",
+        "alt": "Portrait of Isidro A. Lopez, MD, from the Healthy Children's profile",
+        "sourceId": "isidro-lopez-profile",
+        "usage": "remote-reference-only"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "The named first-party portrait was visually matched on the practice profile and its image endpoint returned 200 image/jpeg to a metadata-only HEAD check. The source image had empty alt text, so this preview supplies a descriptive alternative. It loads only after visitor activation; reuse rights and structured-data use remain unknown and are withheld.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "isidro-lopez-profile"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity, founder role and pediatric focus",
+          "sourceIds": [
+            "isidro-lopez-profile",
+            "healthy-children-miami-office"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Miami office location",
+          "sourceIds": [
+            "healthy-children-miami-office",
+            "miami-city-boundary"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Portrait source association",
+          "sourceIds": [
+            "isidro-lopez-profile"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "isidro-lopez-profile",
+        "healthy-children-miami-office",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "practice-story",
+          "heading": "The practice's origin story",
+          "text": "Healthy Children's page says Lopez trained in pediatrics at Nicklaus Children's, worked there, and opened the Allapattah office in 1997. The page lists his University of Puerto Rico medical education in 1989.",
+          "sourceIds": [
+            "isidro-lopez-profile",
+            "healthy-children-miami-office"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rene-l-lopez-guerrero",
+      "name": "Rene L Lopez-Guerrero, MD",
+      "credentials": [
+        "MD",
+        "FAAP",
+        "MBA"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics",
+        "Adolescent Medicine"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatric care"
+        ],
+        "approach": [],
+        "worksWith": [
+          "Infants",
+          "Children",
+          "Adolescents"
+        ],
+        "careModes": [
+          "In-person at the source-listed Allapattah primary care center"
+        ]
+      },
+      "story": "Rene L. Lopez-Guerrero's Nicklaus profile describes a long academic route into pediatrics: chemistry study, an MBA and medical training, followed by pediatric and adolescent-medicine residency. It also lists interests in nutrition, immunizations, allergies and asthma control. These are source-stated background details, not an assessment of clinical outcomes.",
+      "locationIds": [
+        "nicklaus-allapattah"
+      ],
+      "profileUrl": "https://clinicians.nicklauschildrens.org/provider/rene-l-lopez-guerrero/2589743",
+      "portrait": {
+        "sourceUrl": "https://www.nicklauschildrens.org/getContentAsset/a2443801-6b4b-49ed-8361-0fe61f63eb71/7bbbf2ba-6c23-46a0-9244-882e0142bdb6/Rene-Lopez-Guerrero-MD001.webp",
+        "clickThroughUrl": "https://clinicians.nicklauschildrens.org/provider/rene-l-lopez-guerrero/2589743",
+        "alt": "Rene L Lopez-Guerrero",
+        "sourceId": "rene-lopez-guerrero-profile",
+        "usage": "remote-reference-only"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "The named first-party portrait was visually matched on the official Nicklaus profile and its image endpoint returned 200 image/webp to a metadata-only HEAD check. The HEAD response included a Set-Cookie header; the value was not retained. The image loads only after visitor activation; the source may apply its own cookie/data practices. Reuse rights and structured-data use remain unknown and are withheld.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "rene-lopez-guerrero-profile"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity, role, age groups and language",
+          "sourceIds": [
+            "rene-lopez-guerrero-profile",
+            "nicklaus-allapattah-location"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Location association",
+          "sourceIds": [
+            "rene-lopez-guerrero-profile",
+            "nicklaus-allapattah-location",
+            "miami-city-boundary"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Portrait source association",
+          "sourceIds": [
+            "rene-lopez-guerrero-profile"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "rene-lopez-guerrero-profile",
+        "nicklaus-allapattah-location",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "education-and-interests",
+          "heading": "Education and clinical interests",
+          "text": "The Nicklaus profile lists a chemistry degree (1973), MBA (1977), and medical degree (1983), followed by pediatric and adolescent-medicine residency. It also lists interests in nutrition, immunizations, allergies and asthma control.",
+          "sourceIds": [
+            "rene-lopez-guerrero-profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alicia-german-dihmes",
+      "name": "Alicia German Dihmes, MD",
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatric care"
+        ],
+        "approach": [],
+        "worksWith": [
+          "Infants",
+          "Children",
+          "Adolescents"
+        ],
+        "careModes": [
+          "In-person at the source-listed Allapattah primary care center"
+        ]
+      },
+      "story": "Alicia German Dihmes's Nicklaus profile connects research-focused medical training with community pediatrics. It lists a medical degree with a research concentration, residency at Nicklaus Children's and interests in lactation support, obesity and community-based health advocacy. These published interests are not promises about an individual visit.",
+      "locationIds": [
+        "nicklaus-allapattah"
+      ],
+      "profileUrl": "https://clinicians.nicklauschildrens.org/provider/alicia-german-dihmes/5854839",
+      "portrait": {
+        "sourceUrl": "https://www.nicklauschildrens.org/getContentAsset/08a6f3c9-daff-4c69-a0a7-ba5cc28485fb/7bbbf2ba-6c23-46a0-9244-882e0142bdb6/Alicia-German-Dihmes-MD-1-web.webp",
+        "clickThroughUrl": "https://clinicians.nicklauschildrens.org/provider/alicia-german-dihmes/5854839",
+        "alt": "Alicia German Dihmes",
+        "sourceId": "alicia-german-dihmes-profile",
+        "usage": "remote-reference-only"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "The named first-party portrait was visually matched on the official Nicklaus profile and its image endpoint returned 200 image/webp to a metadata-only HEAD check. The HEAD response included a Set-Cookie header; the value was not retained. The image loads only after visitor activation; the source may apply its own cookie/data practices. Reuse rights and structured-data use remain unknown and are withheld.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "alicia-german-dihmes-profile"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity, role, age groups and language",
+          "sourceIds": [
+            "alicia-german-dihmes-profile",
+            "nicklaus-allapattah-location"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Location association",
+          "sourceIds": [
+            "alicia-german-dihmes-profile",
+            "nicklaus-allapattah-location",
+            "miami-city-boundary"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Portrait source association",
+          "sourceIds": [
+            "alicia-german-dihmes-profile"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "alicia-german-dihmes-profile",
+        "nicklaus-allapattah-location",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "background-and-interests",
+          "heading": "Background and interests",
+          "text": "The profile says Dihmes earned a research-concentration medical degree at Universidad Iberoamericana, completed residency at Nicklaus Children's, and lists lactation support, obesity and community health advocacy among her interests.",
+          "sourceIds": [
+            "alicia-german-dihmes-profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carly-rose-brand-levine",
+      "name": "Carly Rose Brand Levine, MD",
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatric primary care"
+        ],
+        "approach": [],
+        "worksWith": [
+          "Pediatric patients, as listed by UHealth"
+        ],
+        "careModes": [
+          "In-person at the source-listed Desai Sethi Medical Center"
+        ]
+      },
+      "story": "Carly Rose Brand Levine's UHealth profile lists University of Miami Miller medical education and pediatric residency at UMiami/Jackson. Her profile places her at the Desai Sethi Medical Center in the city. The practice page lists additional providers, so this is a selected profile rather than a full roster.",
+      "locationIds": [
+        "uhealth-desai-sethi"
+      ],
+      "profileUrl": "https://doctors.umiamihealth.org/provider/carly-rose-brand-levine/1590258",
+      "portrait": null,
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait is displayed. UHealth's own image paths on its roster returned HTTP 403 with text/html to metadata-only HEAD checks from this research environment; the vendor-hosted image on the separate provider portal was not reused. A browser elsewhere may behave differently, but availability was not proven.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "carly-brand-levine-profile",
+          "uhealth-pediatrics-roster"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity and Pediatrics role",
+          "sourceIds": [
+            "carly-brand-levine-profile",
+            "uhealth-pediatrics-roster"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Office association",
+          "sourceIds": [
+            "carly-brand-levine-profile",
+            "uhealth-pediatrics-roster",
+            "miami-city-boundary"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "carly-brand-levine-profile",
+        "uhealth-pediatrics-roster",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "training",
+          "heading": "Training",
+          "text": "The UHealth profile lists University of Miami Miller medical education (2016) and pediatric residency at UMiami/Jackson (2019–2020).",
+          "sourceIds": [
+            "carly-brand-levine-profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oneith-o-cadiz",
+      "name": "Oneith O. Cadiz, MD",
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatric primary care"
+        ],
+        "approach": [],
+        "worksWith": [
+          "Newborns through adolescents, as listed by UHealth"
+        ],
+        "careModes": [
+          "In-person at the source-listed Desai Sethi Medical Center"
+        ]
+      },
+      "story": "Oneith O. Cadiz's UHealth profile follows medical training at the University of South Florida with pediatric residency there, and lists pediatric care from newborns through adolescents. We keep those details attributed to the system's profile; current license and scheduling remain unchecked.",
+      "locationIds": [
+        "uhealth-desai-sethi"
+      ],
+      "profileUrl": "https://doctors.umiamihealth.org/provider/oneith-o-cadiz/525882",
+      "portrait": null,
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait is displayed. UHealth's own image paths on its roster returned HTTP 403 with text/html to metadata-only HEAD checks from this research environment; the vendor-hosted image on the separate provider portal was not reused. A browser elsewhere may behave differently, but availability was not proven.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "oneith-cadiz-profile",
+          "uhealth-pediatrics-roster"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity, Pediatrics role and patient age range",
+          "sourceIds": [
+            "oneith-cadiz-profile",
+            "uhealth-pediatrics-roster"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Office association",
+          "sourceIds": [
+            "oneith-cadiz-profile",
+            "uhealth-pediatrics-roster",
+            "miami-city-boundary"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "oneith-cadiz-profile",
+        "uhealth-pediatrics-roster",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "training-and-age-range",
+          "heading": "Training and patient age range",
+          "text": "The profile lists USF medical school in 2006 and pediatric residency in 2010. It identifies care from newborns through adolescents.",
+          "sourceIds": [
+            "oneith-cadiz-profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lourdes-q-forster",
+      "name": "Lourdes Q. Forster, MD",
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatric primary care"
+        ],
+        "approach": [
+          "The profile lists family-centered care"
+        ],
+        "worksWith": [
+          "Pediatric patients, as listed by UHealth"
+        ],
+        "careModes": [
+          "In-person at the source-listed Desai Sethi Medical Center"
+        ]
+      },
+      "story": "Lourdes Q. Forster's UHealth profile connects medical training at Tulane with a pediatric residency at UMiami/Jackson. It lists breastfeeding promotion, nutrition and family-centered care among her focus areas, and English and Spanish among the languages she speaks. These are statements from her profile, not independent checks.",
+      "locationIds": [
+        "uhealth-desai-sethi"
+      ],
+      "profileUrl": "https://doctors.umiamihealth.org/provider/lourdes-q-forster/525384",
+      "portrait": null,
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait is displayed. UHealth's own image paths on its roster returned HTTP 403 with text/html to metadata-only HEAD checks from this research environment; the vendor-hosted image on the separate provider portal was not reused. A browser elsewhere may behave differently, but availability was not proven.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "lourdes-forster-profile",
+          "uhealth-pediatrics-roster"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity, Pediatrics role, languages and profile-listed focus areas",
+          "sourceIds": [
+            "lourdes-forster-profile",
+            "uhealth-pediatrics-roster"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Office association",
+          "sourceIds": [
+            "lourdes-forster-profile",
+            "uhealth-pediatrics-roster",
+            "miami-city-boundary"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "lourdes-forster-profile",
+        "uhealth-pediatrics-roster",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "training-and-focus",
+          "heading": "Training and focus areas",
+          "text": "The profile lists a Tulane medical degree (1993), UMiami/Jackson pediatric residency (1996–1997), and interests in breastfeeding promotion, nutrition and family-centered care.",
+          "sourceIds": [
+            "lourdes-forster-profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kendra-van-kirk",
+      "name": "Kendra Van Kirk, MD",
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "physician",
+      "specialties": [
+        "Pediatrics",
+        "Internal Medicine"
+      ],
+      "quickSummary": {
+        "helpsWith": [
+          "Pediatrics and internal medicine, as listed by UHealth"
+        ],
+        "approach": [],
+        "worksWith": [
+          "Newborns through adults, as listed by UHealth"
+        ],
+        "careModes": [
+          "In-person at the source-listed Desai Sethi Medical Center"
+        ]
+      },
+      "story": "Kendra Van Kirk is listed in both Pediatrics and Internal Medicine. Her UHealth profile describes a wide age range, from newborns through adults, and lists Howard University medical education plus pediatric training at UMiami/Jackson. This dual-specialty background is kept explicit rather than presented as pediatrics-only.",
+      "locationIds": [
+        "uhealth-desai-sethi"
+      ],
+      "profileUrl": "https://doctors.umiamihealth.org/provider/kendra-michelle-van-kirk/524900",
+      "portrait": null,
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait is displayed. UHealth's own image paths on its roster returned HTTP 403 with text/html to metadata-only HEAD checks from this research environment; the vendor-hosted image on the separate provider portal was not reused. A browser elsewhere may behave differently, but availability was not proven.",
+        "checkedOn": "2026-12-29",
+        "sourceIds": [
+          "kendra-van-kirk-profile",
+          "uhealth-pediatrics-roster"
+        ]
+      },
+      "claimEvidence": [
+        {
+          "claim": "Identity, dual specialty, languages and patient age range",
+          "sourceIds": [
+            "kendra-van-kirk-profile",
+            "uhealth-pediatrics-roster"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Office association",
+          "sourceIds": [
+            "kendra-van-kirk-profile",
+            "uhealth-pediatrics-roster",
+            "miami-city-boundary"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "sourceIds": [
+        "kendra-van-kirk-profile",
+        "uhealth-pediatrics-roster",
+        "miami-city-boundary"
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-29",
+        "licenseLookupStatus": "pending"
+      },
+      "profileSections": [
+        {
+          "id": "dual-specialty",
+          "heading": "A dual-specialty profile",
+          "text": "The UHealth profile lists Internal Medicine and Pediatrics, care from newborns through adults, Howard University medical education (2013), and pediatric residency at UMiami/Jackson (2017).",
+          "sourceIds": [
+            "kendra-van-kirk-profile"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "miami-city-boundary",
+      "type": "municipal-gis-boundary",
+      "publisher": "City of Miami GIS",
+      "url": "https://gis.miami.gov/gis/rest/services/BaseMaps/City_of_Miami_Services_Basemap/MapServer/5",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Official City boundary layer used for point-in-polygon screening of the four source-listed office addresses. This screening does not establish legal address status for every patient or every ZIP code."
+    },
+    {
+      "id": "census-geocoder",
+      "type": "address-geocoding-service",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://geocoding.geo.census.gov/geocoder/",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Used only to locate the source-listed office addresses before checking their points against the City of Miami boundary layer."
+    },
+    {
+      "id": "pa-midtown-location",
+      "type": "official-practice-location",
+      "publisher": "Pediatric Associates",
+      "url": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists 3201 North Miami Avenue, Suite 107, Miami, FL 33127 and (786) 885-6192. Number is practice-listed and not call-tested; archived phone history was not reviewed."
+    },
+    {
+      "id": "pa-midtown-roster",
+      "type": "official-practice-roster",
+      "publisher": "Pediatric Associates",
+      "url": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists Sarah Lawand and Paul Anthony Madera in the Midtown roster."
+    },
+    {
+      "id": "sarah-lawand-profile",
+      "type": "official-provider-profile",
+      "publisher": "Pediatric Associates",
+      "url": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians/sarah-lawand-md",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Named profile and portrait visually checked. It lists MD, FAAP, pediatrician, English and Spanish, Nicklaus Children's Hospital residency (2016–2019), and a self-described approach involving active listening, empathy and humor. No current license or board registry lookup was performed."
+    },
+    {
+      "id": "paul-madera-profile",
+      "type": "official-provider-profile",
+      "publisher": "Pediatric Associates",
+      "url": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians/paul-anthony-madera-md-faap",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Named profile and portrait visually checked. It lists MD, FAAP, English and Spanish, Boston University medical training (2011–2015), Nicklaus Children's Hospital residency (2015–2018), and personal Q&A details. No current license or board registry lookup was performed."
+    },
+    {
+      "id": "healthy-children-miami-office",
+      "type": "official-practice-location",
+      "publisher": "Healthy Children",
+      "url": "https://healthychildrenfl.com/miami-pediatric-office-healthy-children/",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists 1495 NW 20th St, Miami, FL 33142 and (305) 549-6000. Number is practice-listed and not call-tested; archived phone history was not reviewed."
+    },
+    {
+      "id": "isidro-lopez-profile",
+      "type": "official-provider-profile",
+      "publisher": "Healthy Children",
+      "url": "https://healthychildrenfl.com/pediatricians/#dr-isidro-lopez",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Named profile and individual portrait visually checked. The practice describes Lopez as its founder, lists his University of Puerto Rico medical degree (1989), pediatric residency at Nicklaus Children's, and says he opened the Allapattah office in 1997. The source image has empty alt text; the implementation supplies a descriptive alt. No current license lookup was performed."
+    },
+    {
+      "id": "nicklaus-allapattah-location",
+      "type": "official-practice-location",
+      "publisher": "Nicklaus Children's Hospital",
+      "url": "https://www.nicklauschildrens.org/locations/primary-care-centers/allapattah",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists 3445 NW 7th St, Miami, FL 33125 and 305-643-0133, and names Alicia German Dihmes and Rene L Lopez-Guerrero. Number is practice-listed and not call-tested; archived phone history was not reviewed."
+    },
+    {
+      "id": "rene-lopez-guerrero-profile",
+      "type": "official-provider-profile",
+      "publisher": "Nicklaus Children's Hospital",
+      "url": "https://clinicians.nicklauschildrens.org/provider/rene-l-lopez-guerrero/2589743",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Named profile and portrait visually checked. It identifies a pediatrician and lists infant/child/adolescent care, English/Spanish/French/Italian, chemistry, MBA and medical education, pediatric/adolescent-medicine training, and interests in nutrition, immunizations, allergies and asthma control. No current license lookup was performed."
+    },
+    {
+      "id": "alicia-german-dihmes-profile",
+      "type": "official-provider-profile",
+      "publisher": "Nicklaus Children's Hospital",
+      "url": "https://clinicians.nicklauschildrens.org/provider/alicia-german-dihmes/5854839",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Named profile and portrait visually checked. It identifies a pediatrician and lists infant/child/adolescent care, English/Spanish, research-focused medical training, residency at Nicklaus Children's, and interests in lactation support, obesity and community health advocacy. No current license lookup was performed."
+    },
+    {
+      "id": "uhealth-pediatrics-roster",
+      "type": "official-practice-roster",
+      "publisher": "University of Miami Health System",
+      "url": "https://umiamihealth.org/en/treatments-and-services/primary-care/pediatrics",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists Desai Sethi Medical Center, 1150 NW 14 ST, 4th Floor, Miami, FL 33136 and names the four selected providers. The page also lists other providers; this directory imports only the four individually profiled selected clinicians. First-party portrait image endpoints returned HTTP 403 to HEAD checks from this research environment. Vendor-hosted profile portraits were not reused."
+    },
+    {
+      "id": "carly-brand-levine-profile",
+      "type": "official-provider-profile",
+      "publisher": "University of Miami Health System",
+      "url": "https://doctors.umiamihealth.org/provider/carly-rose-brand-levine/1590258",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists Pediatrics and the source-stated Miami office at 1150 NW 14 ST, Suite 410. Profile lists UMiami/Jackson pediatric residency (2019–2020) and University of Miami Miller medical education (2016). No current license lookup was performed."
+    },
+    {
+      "id": "oneith-cadiz-profile",
+      "type": "official-provider-profile",
+      "publisher": "University of Miami Health System",
+      "url": "https://doctors.umiamihealth.org/provider/oneith-o-cadiz/525882",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists Pediatrics, English, newborn-through-adolescent care, and the source-stated Miami office at 1150 NW 14 ST, Suite 410; education includes USF medical school (2006) and pediatric residency (2010). No current license lookup was performed."
+    },
+    {
+      "id": "lourdes-forster-profile",
+      "type": "official-provider-profile",
+      "publisher": "University of Miami Health System",
+      "url": "https://doctors.umiamihealth.org/provider/lourdes-q-forster/525384",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists Pediatrics, English/Spanish, the source-stated Miami office at 1150 NW 14 ST, Suite 410, Tulane medical education (1993), UMiami/Jackson residency (1996–1997), and source-stated interests in breastfeeding promotion, nutrition and family-centered care. No current license lookup was performed."
+    },
+    {
+      "id": "kendra-van-kirk-profile",
+      "type": "official-provider-profile",
+      "publisher": "University of Miami Health System",
+      "url": "https://doctors.umiamihealth.org/provider/kendra-michelle-van-kirk/524900",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "Lists Internal Medicine and Pediatrics, English, newborn-through-adult care, and the source-stated Miami office at 1150 NW 14 ST, Suite 411; education includes Howard University medical school (2013) and UMiami/Jackson pediatric residency (2017). This is a dual-specialty physician, not a pediatrics-only claim. No current license lookup was performed."
+    }
+  ]
+}
