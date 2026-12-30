@@ -9,9 +9,10 @@
     "reviewStatus": "pending-human-review",
     "indexable": false
   },
-  "scope": "Exact source-page and image-asset provenance for the six locally served source-linked portrait previews in the seven-provider Washington, DC pediatric-dentist preview. Janice De Vito remains on the illustrated fallback; this packet does not add a portrait for her.",
+  "scope": "Exact source-page and image-asset provenance for seven locally served source-linked portrait previews in the seven-provider Washington, DC pediatric-dentist preview, including the source family photo shown on Janice De Vito's official practice profile.",
   "limitations": [
     "Source-page association is source-stated, not independent identity verification.",
+    "The identities of the people pictured with Janice De Vito and their relationship to her are not independently verified.",
     "Photo records do not verify professional identity, credentials, clinical quality, availability, insurance participation, or appointment capacity.",
     "Reuse terms remain unknown. Ordinary source-linked local preview only; no ownership, license, derivative-card, or structured-data approval is claimed.",
     "This portrait-provenance supplement does not complete human review or change directory claim, review, or indexing states."
@@ -149,6 +150,29 @@
         "sha256": "3c92723247c05d270ce500c6a4c9f10782dcc3cb4d3abd1e51880f80e8c62433",
         "width": 240,
         "height": 368,
+        "usageStatus": "local-source-preview"
+      },
+      "sourceAssociationStatus": "source-stated",
+      "reuseTermsStatus": "unknown",
+      "structuredDataImageStatus": "withheld"
+    },
+    {
+      "id": "c9a69139-8926-4ad7-a449-16542ef33924",
+      "slug": "janicedevito",
+      "name": "Janice De Vito",
+      "sourcePageUrl": "https://capitolhillpediatric.dentist/meet-our-doctor/",
+      "sourceAssetUrl": "https://capitolhillpediatric.dentist/wp-content/uploads/2021/11/Pediatric-Dentist-Washington-scaled.jpeg",
+      "sourceAssetSha256": "aba81bf07d3514f3e566cbab0ae50214b241be0451ce96a1da698795d0c90cae",
+      "sourceAssetDimensions": {
+        "width": 1920,
+        "height": 2560
+      },
+      "retrievedOn": "2026-12-30",
+      "localDelivery": {
+        "path": "/images/providers/washington-dc-pediatric-dentists/janicedevito-family-source-preview.jpg",
+        "sha256": "aba81bf07d3514f3e566cbab0ae50214b241be0451ce96a1da698795d0c90cae",
+        "width": 1920,
+        "height": 2560,
         "usageStatus": "local-source-preview"
       },
       "sourceAssociationStatus": "source-stated",
