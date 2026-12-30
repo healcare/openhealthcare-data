@@ -1,1914 +1,1421 @@
 {
   "schemaVersion": "1.2.0",
   "directory": {
-    "id": "ef8c52b7-c953-4f98-96c2-2156116d4ad3",
-    "entityType": "directory",
+    "slug": "washington-dc-pediatric-dentists",
+    "title": "Pediatric Dentists in Washington, DC",
+    "description": "A source-linked, non-ranked preview of seven named pediatric dentists at three practices with DC locations. This is not a complete roster. Current DC licenses, board claims, exact plan participation, age eligibility, individual schedules and appointment capacity are not independently verified.",
+    "geography": {
+      "city": "Washington",
+      "state": "DC",
+      "country": "US",
+      "postalCodes": [
+        "20015",
+        "20016",
+        "20003"
+      ]
+    },
+    "scopeNote": "Washington, DC addresses only. Seven named providers at three practices; not a complete roster or ranking. General/family dentists who may treat children are outside this specialist-focused cohort. The listed phone numbers are shared practice lines and have not been called. Held from this initial cohort: Maryam Mohammadi / Beverly Pediatric Dentistry, because its DC page and map destination conflict; a matching DC address point does not prove current occupancy.",
+    "lastVerified": "2026-12-30",
+    "lastVerifiedMeaning": "First-party provider/practice pages and official DC GIS address and boundary records were retrieved on this date. This does not verify current professional license, board status, patient fit, appointment capacity, plan participation, fees or clinical quality.",
+    "reviewStatus": "pending-human-review",
     "status": "published",
     "indexable": false,
     "claimStatus": "unclaimed",
-    "canonicalPath": "washington-dc-pediatric-dentists",
-    "aliases": [],
-    "title": "Pediatric Dentists in Washington, DC",
-    "description": "A source-linked, non-ranked preview of seven named pediatric dentists at three practices with DC locations. This is not a complete roster. Current DC licenses, board claims, exact plan participation, age eligibility, individual schedules and appointment capacity are not independently verified.",
-    "specialty": "Pediatric Dentistry",
-    "city": "Washington",
-    "state": "DC",
-    "country": "USA",
     "pilotNote": "Research preview retrieved 2026-12-30. Unclaimed, pending human review and pending individual DC license lookup; not indexable. Practice statements are not independent credential, availability, coverage or clinical-quality verification.",
-    "scopeNote": "Washington, DC addresses only. Seven named providers at three practices; not a complete roster or ranking. General/family dentists who may treat children are outside this specialist-focused cohort. The listed phone numbers are shared practice lines and have not been called.",
-    "selectionMethod": {
-      "includedWhen": [
-        "A first-party practice page names the individual in a pediatric-dentistry role and associates them with a Washington, DC practice.",
-        "The practice address matches an active official DC GIS Address Point and intersects the official DC Boundary polygon.",
-        "No ratings, patient reviews, popularity, awards, promotional superlatives or inferred treatment outcomes are used for selection or order."
-      ],
-      "notUsedAsRankingFactors": [
-        "Ratings",
-        "Review counts",
-        "Popularity",
-        "Advertising",
-        "Awards",
-        "Clinical outcomes",
-        "Unverified credentials"
-      ],
-      "licenseMethod": "No provider-specific DC Health license result was obtained. The ABPD public lookup was not used because its terms limit use to individual personal reference and prohibit database-building. All individual license and board status remains pending."
-    },
-    "socialSignalPolicy": "Profiles are not ranked. Ratings, patient reviews, awards and popularity do not determine inclusion or order.",
-    "reviewStatus": "pending-human-review",
-    "lastVerified": "2026-12-30",
-    "lastVerifiedMeaning": "First-party provider/practice pages and official DC GIS address and boundary records were retrieved on this date. This does not verify current professional license, board status, patient fit, appointment capacity, plan participation, fees or clinical quality.",
-    "sources": [
-      {
-        "id": "coulter-team",
-        "url": "https://www.pediatricdentaldc.com/our-doctors",
-        "label": "Coulter & Casper Pediatric Dentistry — team and DC office",
-        "publisher": "Coulter & Casper Pediatric Dentistry",
-        "sourceType": "official-practice-location",
-        "verificationStatus": "source-stated",
-        "note": "Names both pediatric dentists and lists the shared DC office and practice phone; contact was not called.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "coulter-charlie-profile",
-        "url": "https://www.pediatricdentaldc.com/our-doctors/dr-charlie-coulter",
-        "label": "Charlie Coulter, DDS — named practice biography",
-        "publisher": "Coulter & Casper Pediatric Dentistry",
-        "sourceType": "official-provider-profile",
-        "verificationStatus": "source-stated",
-        "note": "Practice-stated education, pediatric residency and care approach; not independently credential-checked.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "coulter-jerry-profile",
-        "url": "https://www.pediatricdentaldc.com/our-doctors/dr-jerry-casper",
-        "label": "Jerry Casper, DMD — named practice biography",
-        "publisher": "Coulter & Casper Pediatric Dentistry",
-        "sourceType": "official-provider-profile",
-        "verificationStatus": "source-stated",
-        "note": "Practice-stated education and ABPD Diplomate claim; no independent credential check.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "smile-valley-roya-profile",
-        "url": "https://www.smilevalleypediatricdentistry.com/meet-dr-roya-pilcher",
-        "label": "Roya Pilcher — named practice biography",
-        "publisher": "Smile Valley Pediatric Dentistry",
-        "sourceType": "official-provider-profile",
-        "verificationStatus": "source-stated",
-        "note": "Practice-stated pediatric residency and child-participation approach.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "smile-valley-priya-profile",
-        "url": "https://www.smilevalleypediatricdentistry.com/meet-dr-priya-shah",
-        "label": "Priya Shah — named practice biography",
-        "publisher": "Smile Valley Pediatric Dentistry",
-        "sourceType": "official-provider-profile",
-        "verificationStatus": "source-stated",
-        "note": "Practice-stated DMD, pediatric residency and visit approach.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "smile-valley-contact",
-        "url": "https://www.smilevalleypediatricdentistry.com/washington-pediatric-dental-office",
-        "label": "Smile Valley Pediatric Dentistry — DC office and contact",
-        "publisher": "Smile Valley Pediatric Dentistry",
-        "sourceType": "official-practice-location",
-        "verificationStatus": "source-stated",
-        "note": "Lists the shared DC address and practice phone; phone not called.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "capitol-hill-team",
-        "url": "http://capitolhillpediatric.dentist/meet-our-doctor",
-        "label": "Capitol Hill Pediatric Dentistry — named team biographies",
-        "publisher": "Capitol Hill Pediatric Dentistry",
-        "sourceType": "official-practice-team",
-        "verificationStatus": "source-stated",
-        "note": "Names Sy Majidi, Reeya Boolchandani and Janice De Vito in its pediatric-dentistry team.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "capitol-hill-contact",
-        "url": "http://capitolhillpediatric.dentist/contact",
-        "label": "Capitol Hill Pediatric Dentistry — DC office and contact",
-        "publisher": "Capitol Hill Pediatric Dentistry",
-        "sourceType": "official-practice-location",
-        "verificationStatus": "source-stated",
-        "note": "Lists the shared DC address and practice phone; phone not called.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "dcgis-address-points",
-        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location/MapServer/0?f=pjson",
-        "label": "DC GIS — active Address Points layer",
-        "publisher": "DC Office of the Chief Technology Officer",
-        "sourceType": "government-guidance",
-        "verificationStatus": "confirmed",
-        "note": "One active exact address point for each selected practice address; query results are retained in the research packet.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "dcgis-boundary",
-        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Administrative_Other_Boundaries/MapServer/10",
-        "label": "DC GIS — DC Boundary polygon",
-        "publisher": "DC Office of the Chief Technology Officer",
-        "sourceType": "government-guidance",
-        "verificationStatus": "confirmed",
-        "note": "Each selected active address-point geometry intersects one Washington feature.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "dc-health-license-search",
-        "url": "https://dohenterprise.my.site.com/ver/s",
-        "label": "DC Health — Search for a License",
-        "publisher": "DC Health",
-        "sourceType": "government-license-lookup",
-        "verificationStatus": "unresolved",
-        "note": "Official portal page was available, but no provider-specific result was obtained for this cohort.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "dc-medicaid-handbook",
-        "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/documents/Medicaid%20Fee-for-Service%20Member%20Handbook%20-%20v.%2009.29.26.pdf",
-        "label": "DC Medicaid Fee-for-Service Member Handbook (2026-09-29)",
-        "publisher": "DC Department of Health Care Finance",
-        "sourceType": "government-guidance",
-        "verificationStatus": "source-stated",
-        "note": "General advice to confirm provider acceptance for the member's exact DC Medicaid coverage before scheduling.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "dc-healthy-families",
-        "url": "https://dhcf.dc.gov/service/dc-healthy-families",
-        "label": "DC Healthy Families",
-        "publisher": "DC Department of Health Care Finance",
-        "sourceType": "government-program-directory",
-        "verificationStatus": "source-stated",
-        "note": "General children's program and plan-choice context; does not establish any listed practice's participation.",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval"
-      },
-      {
-        "id": "abpd-public-lookup-terms",
-        "url": "https://www.abpd.org/index.php/general-public/find-board-certified-dentist",
-        "label": "American Board of Pediatric Dentistry — public lookup terms",
-        "publisher": "American Board of Pediatric Dentistry",
-        "sourceType": "professional-board",
-        "retrievedDate": "2026-12-30",
-        "retrievalMethod": "web-retrieval",
-        "verificationStatus": "unresolved",
-        "note": "Terms limit use to individual personal reference and prohibit database-building; no individual credential lookup was performed."
-      }
+    "evidenceSummary": "7 source-stated pediatric dentists at 3 DC practices · not a complete roster · current license and access checks pending"
+  },
+  "importContract": {
+    "mode": "create-new-directory",
+    "scope": "Seven individual pediatric dentists at three Washington, DC practices. City-address scope only; no Maryland or Virginia suburbs.",
+    "entityIdentity": "Use the permanent UUIDs and canonical paths supplied in providers. Do not reassign routes or reuse identities.",
+    "implementationTarget": "preview-only",
+    "deploymentAuthorized": false,
+    "indexingAuthorized": false,
+    "preserveExistingDirectories": true
+  },
+  "selectionMethod": {
+    "includedWhen": [
+      "A first-party practice page names the individual in a pediatric-dentistry role and associates them with a Washington, DC practice.",
+      "The practice address matches an active official DC GIS Address Point and intersects the official DC Boundary polygon.",
+      "No ratings, patient reviews, popularity, awards, promotional superlatives or inferred treatment outcomes are used for selection or order."
     ],
-    "locations": [
-      {
-        "id": "coulter-casper-wisconsin-ave",
-        "name": "Coulter & Casper Pediatric Dentistry",
-        "address": "5225 Wisconsin Ave NW",
-        "addressLine2": "Suite 604",
+    "notUsedAsRankingFactors": [
+      "Ratings",
+      "Review counts",
+      "Popularity",
+      "Advertising",
+      "Awards",
+      "Clinical outcomes",
+      "Unverified credentials"
+    ],
+    "licenseMethod": "No provider-specific DC Health license result was obtained. The ABPD public lookup was not used because its terms limit use to individual personal reference and prohibit database-building. All individual license and board status remains pending."
+  },
+  "locations": [
+    {
+      "id": "coulter-casper-wisconsin-ave",
+      "name": "Coulter & Casper Pediatric Dentistry",
+      "address": {
+        "line1": "5225 Wisconsin Ave NW",
+        "line2": "Suite 604",
         "city": "Washington",
         "state": "DC",
-        "zip": "20015",
-        "country": "US",
-        "phone": "(202) 966-0045",
-        "website": "https://www.pediatricdentaldc.com/our-doctors",
-        "sourceIds": [
-          "coulter-team",
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ],
-        "contactStatus": "source-published-not-called"
+        "postalCode": "20015",
+        "country": "US"
       },
-      {
-        "id": "smile-valley-massachusetts-ave",
-        "name": "Smile Valley Pediatric Dentistry",
-        "address": "4910 Massachusetts Ave NW",
-        "addressLine2": "#311",
-        "city": "Washington",
-        "state": "DC",
-        "zip": "20016",
-        "country": "US",
-        "phone": "202-237-2833",
-        "website": "https://www.smilevalleypediatricdentistry.com/washington-pediatric-dental-office",
-        "sourceIds": [
-          "smile-valley-contact",
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ],
-        "contactStatus": "source-published-not-called"
-      },
-      {
-        "id": "capitol-hill-pennsylvania-ave",
-        "name": "Capitol Hill Pediatric Dentistry",
-        "address": "650 Pennsylvania Ave SE",
-        "addressLine2": "Suite 220",
-        "city": "Washington",
-        "state": "DC",
-        "zip": "20003",
-        "country": "US",
-        "phone": "202-849-3292",
-        "website": "http://capitolhillpediatric.dentist/",
-        "sourceIds": [
-          "capitol-hill-contact",
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ],
-        "contactStatus": "source-published-not-called"
-      }
-    ],
-    "evidenceSummary": "7 source-linked dentists · 3 DC practices · current license and access checks pending",
-    "boundaryChecks": [
-      {
-        "locationId": "coulter-casper-wisconsin-ave",
-        "addressPointStatus": "ACTIVE",
-        "pointInBoundary": "Washington",
-        "sourceIds": [
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ]
-      },
-      {
-        "locationId": "smile-valley-massachusetts-ave",
-        "addressPointStatus": "ACTIVE",
-        "pointInBoundary": "Washington",
-        "sourceIds": [
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ]
-      },
-      {
-        "locationId": "capitol-hill-pennsylvania-ave",
-        "addressPointStatus": "ACTIVE",
-        "pointInBoundary": "Washington",
-        "sourceIds": [
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ]
-      }
-    ],
-    "sharedAssistance": {
+      "phone": "(202) 966-0045",
+      "website": "https://www.pediatricdentaldc.com/our-doctors",
       "sourceIds": [
-        "dc-medicaid-handbook",
-        "dc-healthy-families"
+        "coulter-team",
+        "dcgis-address-points",
+        "dcgis-boundary"
       ],
-      "scope": "General DC program information only; this practice cohort is not a Medicaid network list.",
-      "note": "Families should use current DC DHCF resources and confirm the exact plan/product, dentist, age eligibility and new-patient status with the practice before scheduling."
+      "contactScope": "practice-shared",
+      "contactStatus": "source-published-not-called"
     },
-    "heldRecords": [
-      {
-        "name": "Maryam Mohammadi",
-        "practice": "Beverly Pediatric Dentistry",
-        "disposition": "hold",
-        "reason": "The practice lists a DC office address, but one practice-page map link points to the separate McLean, Virginia location. DC GIS confirms the address exists inside DC, not that the practice currently occupies it. Reconcile before inclusion."
-      }
-    ],
-    "providers": [
-      {
-        "id": "9ea63a64-2a18-4d91-8ee4-040afc082717",
-        "name": "Charlie Coulter",
-        "title": "DDS",
-        "canonicalPath": "charliecoulter",
-        "status": "published",
-        "indexable": false,
-        "claimStatus": "unclaimed",
-        "directorySlug": "washington-dc-pediatric-dentists",
-        "nameParts": {
-          "display": "Charlie Coulter, DDS",
-          "given": "Charlie",
-          "family": "Coulter",
-          "suffix": "DDS",
-          "honorific": "Dr",
+    {
+      "id": "smile-valley-massachusetts-ave",
+      "name": "Smile Valley Pediatric Dentistry",
+      "address": {
+        "line1": "4910 Massachusetts Ave NW",
+        "line2": "#311",
+        "city": "Washington",
+        "state": "DC",
+        "postalCode": "20016",
+        "country": "US"
+      },
+      "phone": "202-237-2833",
+      "website": "https://www.smilevalleypediatricdentistry.com/washington-pediatric-dental-office",
+      "sourceIds": [
+        "smile-valley-contact",
+        "dcgis-address-points",
+        "dcgis-boundary"
+      ],
+      "contactScope": "practice-shared",
+      "contactStatus": "source-published-not-called"
+    },
+    {
+      "id": "capitol-hill-pennsylvania-ave",
+      "name": "Capitol Hill Pediatric Dentistry",
+      "address": {
+        "line1": "650 Pennsylvania Ave SE",
+        "line2": "Suite 220",
+        "city": "Washington",
+        "state": "DC",
+        "postalCode": "20003",
+        "country": "US"
+      },
+      "phone": "202-849-3292",
+      "website": "http://capitolhillpediatric.dentist/",
+      "sourceIds": [
+        "capitol-hill-contact",
+        "dcgis-address-points",
+        "dcgis-boundary"
+      ],
+      "contactScope": "practice-shared",
+      "contactStatus": "source-published-not-called"
+    }
+  ],
+  "providers": [
+    {
+      "id": "9ea63a64-2a18-4d91-8ee4-040afc082717",
+      "canonicalPath": "charliecoulter",
+      "name": {
+        "display": "Charlie Coulter"
+      },
+      "credentials": [
+        "DDS"
+      ],
+      "clinicianType": "dentist",
+      "specialties": [
+        "Pediatric Dentistry"
+      ],
+      "specializations": [],
+      "description": "His practice biography describes pediatric dental residency at the University of Maryland, Baltimore, and a conservative, child-focused approach.",
+      "story": "The practice biography says Coulter grew up in Washington and completed pediatric dental residency after graduating from the University of Maryland School of Dentistry. It describes a conservative approach and positive visits for children; no patient outcome is claimed.",
+      "profileSections": [
+        {
+          "id": "charliecoulter-professional-path",
+          "heading": "Professional path",
+          "text": "The practice lists a DDS and pediatric dental residency at the University of Maryland, Baltimore.",
           "sourceIds": [
             "coulter-charlie-profile",
             "coulter-team"
           ]
         },
-        "specialty": "Pediatric Dentistry",
-        "description": "His practice biography describes pediatric dental residency at the University of Maryland, Baltimore, and a conservative, child-focused approach.",
-        "phone": null,
-        "email": null,
-        "website": "https://www.pediatricdentaldc.com/our-doctors/dr-charlie-coulter",
-        "imageUrl": null,
-        "imageSource": null,
-        "imageClickThroughUrl": null,
-        "imageAlt": null,
-        "imageUsage": null,
-        "languages": null,
-        "careModes": null,
-        "credentials": [],
-        "locations": [
-          {
-            "name": "Coulter & Casper Pediatric Dentistry",
-            "address": "5225 Wisconsin Ave NW",
-            "addressLine2": "Suite 604",
-            "city": "Washington",
-            "state": "DC",
-            "zip": "20015",
-            "country": "US",
-            "sourceIds": [
-              "coulter-team",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "specializations": [],
-        "story": "The practice biography says Coulter grew up in Washington and completed pediatric dental residency after graduating from the University of Maryland School of Dentistry. It describes a conservative approach and positive visits for children; no patient outcome is claimed.",
-        "atAGlance": {
-          "overview": {
-            "text": "His practice biography describes pediatric dental residency at the University of Maryland, Baltimore, and a conservative, child-focused approach.",
-            "sourceIds": [
-              "coulter-charlie-profile",
-              "coulter-team"
-            ]
-          },
-          "facts": [
-            {
-              "label": "Practice",
-              "value": "Coulter & Casper Pediatric Dentistry",
-              "sourceIds": [
-                "coulter-team"
-              ]
-            },
-            {
-              "label": "Training",
-              "value": "The practice lists a DDS and pediatric dental residency at the University of Maryland, Baltimore.",
-              "sourceIds": [
-                "coulter-charlie-profile"
-              ]
-            },
-            {
-              "label": "Current access",
-              "value": "Individual schedule, exact plan participation and appointment availability are not confirmed.",
-              "sourceIds": [
-                "dc-health-license-search",
-                "dc-medicaid-handbook"
-              ]
-            }
-          ],
-          "humanDetail": {
-            "label": "From the practice biography",
-            "text": "A Washington native who completed pediatric dental residency in Maryland, according to his practice biography.",
-            "sourceIds": [
-              "coulter-charlie-profile",
-              "coulter-team"
-            ]
-          }
+        {
+          "id": "charliecoulter-care-approach",
+          "heading": "Care approach, as described by the practice",
+          "text": "The practice biography says Coulter grew up in Washington and completed pediatric dental residency after graduating from the University of Maryland School of Dentistry. It describes a conservative approach and positive visits for children; no patient outcome is claimed.",
+          "sourceIds": [
+            "coulter-charlie-profile",
+            "coulter-team"
+          ]
         },
-        "profileSections": [
-          {
-            "id": "charliecoulter-professional-path",
-            "heading": "Professional path",
-            "text": "The practice lists a DDS and pediatric dental residency at the University of Maryland, Baltimore.",
-            "sourceIds": [
-              "coulter-charlie-profile",
-              "coulter-team"
-            ]
-          },
-          {
-            "id": "charliecoulter-care-approach",
-            "heading": "Care approach, as described by the practice",
-            "text": "The practice biography says Coulter grew up in Washington and completed pediatric dental residency after graduating from the University of Maryland School of Dentistry. It describes a conservative approach and positive visits for children; no patient outcome is claimed.",
-            "sourceIds": [
-              "coulter-charlie-profile",
-              "coulter-team"
-            ]
-          },
-          {
-            "id": "charliecoulter-practice-access",
-            "heading": "Practice and access",
-            "text": "Coulter & Casper Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The practice's shared contact page does not assign an individual schedule.",
-            "sourceIds": [
-              "coulter-team",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "claimEvidence": [
-          {
-            "claim": "identity-and-pediatric-dentistry-role",
-            "sourceIds": [
-              "coulter-charlie-profile",
-              "coulter-team"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "practice-address-is-inside-dc",
-            "sourceIds": [
-              "coulter-team",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ],
-            "verificationStatus": "confirmed"
-          },
-          {
-            "claim": "current-dc-professional-license",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "practice-shared-contact-number",
-            "sourceIds": [
-              "coulter-team"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "exact-plan-participation-and-appointment-capacity",
-            "sourceIds": [
-              "dc-medicaid-handbook"
-            ],
-            "verificationStatus": "unresolved"
-          }
-        ],
-        "reviewNotes": [
-          {
-            "topic": "Current DC dental license",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
-          },
-          {
-            "topic": "Current access details",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "coulter-team",
-              "dcgis-address-points",
-              "dcgis-boundary",
-              "dc-medicaid-handbook"
-            ],
-            "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
-          },
-          {
-            "topic": "Portrait use",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "coulter-charlie-profile",
-              "coulter-team"
-            ],
-            "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
-          }
-        ],
-        "mediaGallery": [],
-        "mediaReview": {
-          "status": "unresolved",
-          "note": "No portrait selected; reuse and delivery/privacy approval are not recorded. The profile uses the neutral image fallback.",
-          "checkedOn": "2026-12-30",
+        {
+          "id": "charliecoulter-practice-access",
+          "heading": "Practice and access",
+          "text": "Coulter & Casper Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The practice's shared contact page does not assign an individual schedule.",
+          "sourceIds": [
+            "coulter-team",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ]
+        }
+      ],
+      "locationIds": [
+        "coulter-casper-wisconsin-ave"
+      ],
+      "profileUrl": "https://www.pediatricdentaldc.com/our-doctors/dr-charlie-coulter",
+      "portrait": null,
+      "mediaGallery": [],
+      "sourceIds": [
+        "coulter-charlie-profile",
+        "coulter-team",
+        "dc-health-license-search",
+        "dcgis-address-points",
+        "dcgis-boundary",
+        "dc-medicaid-handbook"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-pediatric-dentistry-role",
           "sourceIds": [
             "coulter-charlie-profile",
             "coulter-team"
           ],
-          "structuredDataImage": "withheld"
+          "verificationStatus": "source-stated"
         },
+        {
+          "claim": "practice-address-is-inside-dc",
+          "sourceIds": [
+            "coulter-team",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ],
+          "verificationStatus": "confirmed"
+        },
+        {
+          "claim": "current-dc-professional-license",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "practice-shared-contact-number",
+          "sourceIds": [
+            "coulter-team"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "exact-plan-participation-and-appointment-capacity",
+          "sourceIds": [
+            "dc-medicaid-handbook"
+          ],
+          "verificationStatus": "unresolved"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-30",
+        "licenseLookupStatus": "pending"
+      },
+      "reviewNotes": [
+        {
+          "topic": "Current DC dental license",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
+        },
+        {
+          "topic": "Current access details",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "coulter-team",
+            "dcgis-address-points",
+            "dcgis-boundary",
+            "dc-medicaid-handbook"
+          ],
+          "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
+        },
+        {
+          "topic": "Portrait use",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "coulter-charlie-profile",
+            "coulter-team"
+          ],
+          "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+        }
+      ],
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait was selected; image reuse and delivery approvals are not recorded. The application should use the neutral fallback.",
+        "checkedOn": "2026-12-30",
         "sourceIds": [
           "coulter-charlie-profile",
           "coulter-team",
-          "dc-health-license-search",
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ],
-        "verification": {
-          "status": "source-stated",
-          "reviewStatus": "pending-human-review",
-          "researchedOn": "2026-12-30",
-          "licenseLookupStatus": "pending"
-        },
-        "locationNote": "Practice-level DC location is source-stated and its street address matches the official DC GIS address and boundary data. Individual schedule and current appointment access are not established.",
-        "city": "Washington",
-        "state": "DC",
-        "country": "USA"
+          "dc-health-license-search"
+        ]
       },
-      {
-        "id": "5ffd2056-43ab-4253-a7e1-afed2a4c5357",
-        "name": "Jerry Casper",
-        "title": "DMD",
-        "canonicalPath": "jerrycasper",
-        "status": "published",
-        "indexable": false,
-        "claimStatus": "unclaimed",
-        "directorySlug": "washington-dc-pediatric-dentists",
-        "nameParts": {
-          "display": "Jerry Casper, DMD",
-          "given": "Jerry",
-          "family": "Casper",
-          "suffix": "DMD",
-          "honorific": "Dr",
+      "associatedClinicians": []
+    },
+    {
+      "id": "5ffd2056-43ab-4253-a7e1-afed2a4c5357",
+      "canonicalPath": "jerrycasper",
+      "name": {
+        "display": "Jerry Casper"
+      },
+      "credentials": [
+        "DMD"
+      ],
+      "clinicianType": "dentist",
+      "specialties": [
+        "Pediatric Dentistry"
+      ],
+      "specializations": [],
+      "description": "His practice biography describes pediatric dentistry training and a teaching role; its board-certification statement remains unverified.",
+      "story": "The practice biography describes Casper's pediatric residency and his teaching-related work. The same page calls him an ABPD Diplomate, a practice-stated claim that has not been independently checked.",
+      "profileSections": [
+        {
+          "id": "jerrycasper-professional-path",
+          "heading": "Professional path",
+          "text": "The practice lists a DMD from Tufts and pediatric dental residency at the University of Maryland, Baltimore.",
           "sourceIds": [
             "coulter-jerry-profile",
             "coulter-team"
           ]
         },
-        "specialty": "Pediatric Dentistry",
-        "description": "His practice biography describes pediatric dentistry training and a teaching role; its board-certification statement remains unverified.",
-        "phone": null,
-        "email": null,
-        "website": "https://www.pediatricdentaldc.com/our-doctors/dr-jerry-casper",
-        "imageUrl": null,
-        "imageSource": null,
-        "imageClickThroughUrl": null,
-        "imageAlt": null,
-        "imageUsage": null,
-        "languages": null,
-        "careModes": null,
-        "credentials": [],
-        "locations": [
-          {
-            "name": "Coulter & Casper Pediatric Dentistry",
-            "address": "5225 Wisconsin Ave NW",
-            "addressLine2": "Suite 604",
-            "city": "Washington",
-            "state": "DC",
-            "zip": "20015",
-            "country": "US",
-            "sourceIds": [
-              "coulter-team",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "specializations": [],
-        "story": "The practice biography describes Casper's pediatric residency and his teaching-related work. The same page calls him an ABPD Diplomate, a practice-stated claim that has not been independently checked.",
-        "atAGlance": {
-          "overview": {
-            "text": "His practice biography describes pediatric dentistry training and a teaching role; its board-certification statement remains unverified.",
-            "sourceIds": [
-              "coulter-jerry-profile",
-              "coulter-team"
-            ]
-          },
-          "facts": [
-            {
-              "label": "Practice",
-              "value": "Coulter & Casper Pediatric Dentistry",
-              "sourceIds": [
-                "coulter-team"
-              ]
-            },
-            {
-              "label": "Training",
-              "value": "The practice lists a DMD from Tufts and pediatric dental residency at the University of Maryland, Baltimore.",
-              "sourceIds": [
-                "coulter-jerry-profile"
-              ]
-            },
-            {
-              "label": "Current access",
-              "value": "Individual schedule, exact plan participation and appointment availability are not confirmed.",
-              "sourceIds": [
-                "dc-health-license-search",
-                "dc-medicaid-handbook"
-              ]
-            }
-          ],
-          "humanDetail": {
-            "label": "From the practice biography",
-            "text": "His practice bio connects pediatric dentistry with teaching; current affiliations were not independently verified.",
-            "sourceIds": [
-              "coulter-jerry-profile",
-              "coulter-team"
-            ]
-          }
+        {
+          "id": "jerrycasper-care-approach",
+          "heading": "Care approach, as described by the practice",
+          "text": "The practice biography describes Casper's pediatric residency and his teaching-related work. The same page calls him an ABPD Diplomate, a practice-stated claim that has not been independently checked.",
+          "sourceIds": [
+            "coulter-jerry-profile",
+            "coulter-team"
+          ]
         },
-        "profileSections": [
-          {
-            "id": "jerrycasper-professional-path",
-            "heading": "Professional path",
-            "text": "The practice lists a DMD from Tufts and pediatric dental residency at the University of Maryland, Baltimore.",
-            "sourceIds": [
-              "coulter-jerry-profile",
-              "coulter-team"
-            ]
-          },
-          {
-            "id": "jerrycasper-care-approach",
-            "heading": "Care approach, as described by the practice",
-            "text": "The practice biography describes Casper's pediatric residency and his teaching-related work. The same page calls him an ABPD Diplomate, a practice-stated claim that has not been independently checked.",
-            "sourceIds": [
-              "coulter-jerry-profile",
-              "coulter-team"
-            ]
-          },
-          {
-            "id": "jerrycasper-practice-access",
-            "heading": "Practice and access",
-            "text": "Coulter & Casper Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The practice's shared contact page does not assign an individual schedule.",
-            "sourceIds": [
-              "coulter-team",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "claimEvidence": [
-          {
-            "claim": "identity-and-pediatric-dentistry-role",
-            "sourceIds": [
-              "coulter-jerry-profile",
-              "coulter-team"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "practice-address-is-inside-dc",
-            "sourceIds": [
-              "coulter-team",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ],
-            "verificationStatus": "confirmed"
-          },
-          {
-            "claim": "current-dc-professional-license",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "practice-shared-contact-number",
-            "sourceIds": [
-              "coulter-team"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "exact-plan-participation-and-appointment-capacity",
-            "sourceIds": [
-              "dc-medicaid-handbook"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "board-certification-claim",
-            "sourceIds": [
-              "coulter-jerry-profile",
-              "abpd-public-lookup-terms"
-            ],
-            "verificationStatus": "unresolved"
-          }
-        ],
-        "reviewNotes": [
-          {
-            "topic": "Current DC dental license",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
-          },
-          {
-            "topic": "Current access details",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "coulter-team",
-              "dcgis-address-points",
-              "dcgis-boundary",
-              "dc-medicaid-handbook"
-            ],
-            "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
-          },
-          {
-            "topic": "Portrait use",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "coulter-jerry-profile",
-              "coulter-team"
-            ],
-            "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
-          },
-          {
-            "topic": "Board certification claim",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "coulter-jerry-profile",
-              "abpd-public-lookup-terms"
-            ],
-            "text": "The practice states an ABPD Diplomate claim; no independent credential result was checked. The public lookup terms prohibit database-building, so no roster query was performed."
-          }
-        ],
-        "mediaGallery": [],
-        "mediaReview": {
-          "status": "unresolved",
-          "note": "No portrait selected; reuse and delivery/privacy approval are not recorded. The profile uses the neutral image fallback.",
-          "checkedOn": "2026-12-30",
+        {
+          "id": "jerrycasper-practice-access",
+          "heading": "Practice and access",
+          "text": "Coulter & Casper Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The practice's shared contact page does not assign an individual schedule.",
+          "sourceIds": [
+            "coulter-team",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ]
+        }
+      ],
+      "locationIds": [
+        "coulter-casper-wisconsin-ave"
+      ],
+      "profileUrl": "https://www.pediatricdentaldc.com/our-doctors/dr-jerry-casper",
+      "portrait": null,
+      "mediaGallery": [],
+      "sourceIds": [
+        "coulter-jerry-profile",
+        "coulter-team",
+        "dc-health-license-search",
+        "dcgis-address-points",
+        "dcgis-boundary",
+        "abpd-public-lookup-terms",
+        "dc-medicaid-handbook"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-pediatric-dentistry-role",
           "sourceIds": [
             "coulter-jerry-profile",
             "coulter-team"
           ],
-          "structuredDataImage": "withheld"
+          "verificationStatus": "source-stated"
         },
+        {
+          "claim": "practice-address-is-inside-dc",
+          "sourceIds": [
+            "coulter-team",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ],
+          "verificationStatus": "confirmed"
+        },
+        {
+          "claim": "current-dc-professional-license",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "practice-shared-contact-number",
+          "sourceIds": [
+            "coulter-team"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "exact-plan-participation-and-appointment-capacity",
+          "sourceIds": [
+            "dc-medicaid-handbook"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "board-certification-claim",
+          "sourceIds": [
+            "coulter-jerry-profile",
+            "abpd-public-lookup-terms"
+          ],
+          "verificationStatus": "unresolved"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-30",
+        "licenseLookupStatus": "pending"
+      },
+      "reviewNotes": [
+        {
+          "topic": "Current DC dental license",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
+        },
+        {
+          "topic": "Current access details",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "coulter-team",
+            "dcgis-address-points",
+            "dcgis-boundary",
+            "dc-medicaid-handbook"
+          ],
+          "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
+        },
+        {
+          "topic": "Portrait use",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "coulter-jerry-profile",
+            "coulter-team"
+          ],
+          "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+        },
+        {
+          "topic": "Board certification claim",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "coulter-jerry-profile",
+            "abpd-public-lookup-terms"
+          ],
+          "text": "The practice states an ABPD Diplomate claim; no independent credential result was checked. The public lookup terms prohibit database-building, so no roster query was performed."
+        }
+      ],
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait was selected; image reuse and delivery approvals are not recorded. The application should use the neutral fallback.",
+        "checkedOn": "2026-12-30",
         "sourceIds": [
           "coulter-jerry-profile",
           "coulter-team",
           "dc-health-license-search",
-          "dcgis-address-points",
-          "dcgis-boundary",
           "abpd-public-lookup-terms"
-        ],
-        "verification": {
-          "status": "source-stated",
-          "reviewStatus": "pending-human-review",
-          "researchedOn": "2026-12-30",
-          "licenseLookupStatus": "pending"
-        },
-        "locationNote": "Practice-level DC location is source-stated and its street address matches the official DC GIS address and boundary data. Individual schedule and current appointment access are not established.",
-        "city": "Washington",
-        "state": "DC",
-        "country": "USA"
+        ]
       },
-      {
-        "id": "49413847-ff13-4aa0-8139-fcb861c02672",
-        "name": "Roya Pilcher",
-        "title": "DDS",
-        "canonicalPath": "royapilcher",
-        "status": "published",
-        "indexable": false,
-        "claimStatus": "unclaimed",
-        "directorySlug": "washington-dc-pediatric-dentists",
-        "nameParts": {
-          "display": "Roya Pilcher, DDS",
-          "given": "Roya",
-          "family": "Pilcher",
-          "suffix": "DDS",
-          "honorific": "Dr",
+      "associatedClinicians": []
+    },
+    {
+      "id": "49413847-ff13-4aa0-8139-fcb861c02672",
+      "canonicalPath": "royapilcher",
+      "name": {
+        "display": "Roya Pilcher"
+      },
+      "credentials": [
+        "DDS"
+      ],
+      "clinicianType": "dentist",
+      "specialties": [
+        "Pediatric Dentistry"
+      ],
+      "specializations": [],
+      "description": "Her practice profile describes pediatric dentistry training and an approach that invites children to participate in care.",
+      "story": "Her practice profile describes a Sequential Approach to Familiarize and Engage (SAFE), intended to help a child take part in the visit. This is the practice's description of an approach, not a claim about outcomes.",
+      "profileSections": [
+        {
+          "id": "royapilcher-professional-path",
+          "heading": "Professional path",
+          "text": "The practice lists a DDS and pediatric dentistry residency at New York University.",
           "sourceIds": [
             "smile-valley-roya-profile",
             "smile-valley-contact"
           ]
         },
-        "specialty": "Pediatric Dentistry",
-        "description": "Her practice profile describes pediatric dentistry training and an approach that invites children to participate in care.",
-        "phone": null,
-        "email": null,
-        "website": "https://www.smilevalleypediatricdentistry.com/meet-dr-roya-pilcher",
-        "imageUrl": null,
-        "imageSource": null,
-        "imageClickThroughUrl": null,
-        "imageAlt": null,
-        "imageUsage": null,
-        "languages": null,
-        "careModes": null,
-        "credentials": [],
-        "locations": [
-          {
-            "name": "Smile Valley Pediatric Dentistry",
-            "address": "4910 Massachusetts Ave NW",
-            "addressLine2": "#311",
-            "city": "Washington",
-            "state": "DC",
-            "zip": "20016",
-            "country": "US",
-            "sourceIds": [
-              "smile-valley-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "specializations": [],
-        "story": "Her practice profile describes a Sequential Approach to Familiarize and Engage (SAFE), intended to help a child take part in the visit. This is the practice's description of an approach, not a claim about outcomes.",
-        "atAGlance": {
-          "overview": {
-            "text": "Her practice profile describes pediatric dentistry training and an approach that invites children to participate in care.",
-            "sourceIds": [
-              "smile-valley-roya-profile",
-              "smile-valley-contact"
-            ]
-          },
-          "facts": [
-            {
-              "label": "Practice",
-              "value": "Smile Valley Pediatric Dentistry",
-              "sourceIds": [
-                "smile-valley-contact"
-              ]
-            },
-            {
-              "label": "Training",
-              "value": "The practice lists a DDS and pediatric dentistry residency at New York University.",
-              "sourceIds": [
-                "smile-valley-roya-profile"
-              ]
-            },
-            {
-              "label": "Current access",
-              "value": "Individual schedule, exact plan participation and appointment availability are not confirmed.",
-              "sourceIds": [
-                "dc-health-license-search",
-                "dc-medicaid-handbook"
-              ]
-            }
-          ],
-          "humanDetail": {
-            "label": "From the practice biography",
-            "text": "Her practice profile describes a child-participation approach called SAFE.",
-            "sourceIds": [
-              "smile-valley-roya-profile",
-              "smile-valley-contact"
-            ]
-          }
+        {
+          "id": "royapilcher-care-approach",
+          "heading": "Care approach, as described by the practice",
+          "text": "Her practice profile describes a Sequential Approach to Familiarize and Engage (SAFE), intended to help a child take part in the visit. This is the practice's description of an approach, not a claim about outcomes.",
+          "sourceIds": [
+            "smile-valley-roya-profile",
+            "smile-valley-contact"
+          ]
         },
-        "profileSections": [
-          {
-            "id": "royapilcher-professional-path",
-            "heading": "Professional path",
-            "text": "The practice lists a DDS and pediatric dentistry residency at New York University.",
-            "sourceIds": [
-              "smile-valley-roya-profile",
-              "smile-valley-contact"
-            ]
-          },
-          {
-            "id": "royapilcher-care-approach",
-            "heading": "Care approach, as described by the practice",
-            "text": "Her practice profile describes a Sequential Approach to Familiarize and Engage (SAFE), intended to help a child take part in the visit. This is the practice's description of an approach, not a claim about outcomes.",
-            "sourceIds": [
-              "smile-valley-roya-profile",
-              "smile-valley-contact"
-            ]
-          },
-          {
-            "id": "royapilcher-practice-access",
-            "heading": "Practice and access",
-            "text": "Smile Valley Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The contact page gives a shared office number, not a clinician-specific line.",
-            "sourceIds": [
-              "smile-valley-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "claimEvidence": [
-          {
-            "claim": "identity-and-pediatric-dentistry-role",
-            "sourceIds": [
-              "smile-valley-roya-profile",
-              "smile-valley-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "practice-address-is-inside-dc",
-            "sourceIds": [
-              "smile-valley-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ],
-            "verificationStatus": "confirmed"
-          },
-          {
-            "claim": "current-dc-professional-license",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "practice-shared-contact-number",
-            "sourceIds": [
-              "smile-valley-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "exact-plan-participation-and-appointment-capacity",
-            "sourceIds": [
-              "dc-medicaid-handbook"
-            ],
-            "verificationStatus": "unresolved"
-          }
-        ],
-        "reviewNotes": [
-          {
-            "topic": "Current DC dental license",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
-          },
-          {
-            "topic": "Current access details",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "smile-valley-contact",
-              "dcgis-address-points",
-              "dcgis-boundary",
-              "dc-medicaid-handbook"
-            ],
-            "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
-          },
-          {
-            "topic": "Portrait use",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "smile-valley-roya-profile",
-              "smile-valley-contact"
-            ],
-            "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
-          }
-        ],
-        "mediaGallery": [],
-        "mediaReview": {
-          "status": "unresolved",
-          "note": "No portrait selected; reuse and delivery/privacy approval are not recorded. The profile uses the neutral image fallback.",
-          "checkedOn": "2026-12-30",
+        {
+          "id": "royapilcher-practice-access",
+          "heading": "Practice and access",
+          "text": "Smile Valley Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The contact page gives a shared office number, not a clinician-specific line.",
+          "sourceIds": [
+            "smile-valley-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ]
+        }
+      ],
+      "locationIds": [
+        "smile-valley-massachusetts-ave"
+      ],
+      "profileUrl": "https://www.smilevalleypediatricdentistry.com/meet-dr-roya-pilcher",
+      "portrait": null,
+      "mediaGallery": [],
+      "sourceIds": [
+        "smile-valley-roya-profile",
+        "smile-valley-contact",
+        "dc-health-license-search",
+        "dcgis-address-points",
+        "dcgis-boundary",
+        "dc-medicaid-handbook"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-pediatric-dentistry-role",
           "sourceIds": [
             "smile-valley-roya-profile",
             "smile-valley-contact"
           ],
-          "structuredDataImage": "withheld"
+          "verificationStatus": "source-stated"
         },
+        {
+          "claim": "practice-address-is-inside-dc",
+          "sourceIds": [
+            "smile-valley-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ],
+          "verificationStatus": "confirmed"
+        },
+        {
+          "claim": "current-dc-professional-license",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "practice-shared-contact-number",
+          "sourceIds": [
+            "smile-valley-contact"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "exact-plan-participation-and-appointment-capacity",
+          "sourceIds": [
+            "dc-medicaid-handbook"
+          ],
+          "verificationStatus": "unresolved"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-30",
+        "licenseLookupStatus": "pending"
+      },
+      "reviewNotes": [
+        {
+          "topic": "Current DC dental license",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
+        },
+        {
+          "topic": "Current access details",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "smile-valley-contact",
+            "dcgis-address-points",
+            "dcgis-boundary",
+            "dc-medicaid-handbook"
+          ],
+          "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
+        },
+        {
+          "topic": "Portrait use",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "smile-valley-roya-profile",
+            "smile-valley-contact"
+          ],
+          "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+        }
+      ],
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait was selected; image reuse and delivery approvals are not recorded. The application should use the neutral fallback.",
+        "checkedOn": "2026-12-30",
         "sourceIds": [
           "smile-valley-roya-profile",
           "smile-valley-contact",
-          "dc-health-license-search",
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ],
-        "verification": {
-          "status": "source-stated",
-          "reviewStatus": "pending-human-review",
-          "researchedOn": "2026-12-30",
-          "licenseLookupStatus": "pending"
-        },
-        "locationNote": "Practice-level DC location is source-stated and its street address matches the official DC GIS address and boundary data. Individual schedule and current appointment access are not established.",
-        "city": "Washington",
-        "state": "DC",
-        "country": "USA"
+          "dc-health-license-search"
+        ]
       },
-      {
-        "id": "5da0062b-6a33-49c7-bc7f-cabe0250a2fb",
-        "name": "Priya Shah",
-        "title": "DMD",
-        "canonicalPath": "priyashah",
-        "status": "published",
-        "indexable": false,
-        "claimStatus": "unclaimed",
-        "directorySlug": "washington-dc-pediatric-dentists",
-        "nameParts": {
-          "display": "Priya Shah, DMD",
-          "given": "Priya",
-          "family": "Shah",
-          "suffix": "DMD",
-          "honorific": "Dr",
+      "associatedClinicians": []
+    },
+    {
+      "id": "5da0062b-6a33-49c7-bc7f-cabe0250a2fb",
+      "canonicalPath": "priyashah",
+      "name": {
+        "display": "Priya Shah"
+      },
+      "credentials": [
+        "DMD"
+      ],
+      "clinicianType": "dentist",
+      "specialties": [
+        "Pediatric Dentistry"
+      ],
+      "specializations": [],
+      "description": "Her practice profile describes pediatric dentistry training and a goal of comfortable, family-oriented visits.",
+      "story": "Her practice profile says she completed pediatric dentistry residency in New York and aims to make visits safe and comfortable for children and families. The profile's statement is not an outcome guarantee.",
+      "profileSections": [
+        {
+          "id": "priyashah-professional-path",
+          "heading": "Professional path",
+          "text": "The practice lists a DMD and pediatric dentistry residency at Albert Einstein College of Medicine/Montefiore Medical Center.",
           "sourceIds": [
             "smile-valley-priya-profile",
             "smile-valley-contact"
           ]
         },
-        "specialty": "Pediatric Dentistry",
-        "description": "Her practice profile describes pediatric dentistry training and a goal of comfortable, family-oriented visits.",
-        "phone": null,
-        "email": null,
-        "website": "https://www.smilevalleypediatricdentistry.com/meet-dr-priya-shah",
-        "imageUrl": null,
-        "imageSource": null,
-        "imageClickThroughUrl": null,
-        "imageAlt": null,
-        "imageUsage": null,
-        "languages": null,
-        "careModes": null,
-        "credentials": [],
-        "locations": [
-          {
-            "name": "Smile Valley Pediatric Dentistry",
-            "address": "4910 Massachusetts Ave NW",
-            "addressLine2": "#311",
-            "city": "Washington",
-            "state": "DC",
-            "zip": "20016",
-            "country": "US",
-            "sourceIds": [
-              "smile-valley-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "specializations": [],
-        "story": "Her practice profile says she completed pediatric dentistry residency in New York and aims to make visits safe and comfortable for children and families. The profile's statement is not an outcome guarantee.",
-        "atAGlance": {
-          "overview": {
-            "text": "Her practice profile describes pediatric dentistry training and a goal of comfortable, family-oriented visits.",
-            "sourceIds": [
-              "smile-valley-priya-profile",
-              "smile-valley-contact"
-            ]
-          },
-          "facts": [
-            {
-              "label": "Practice",
-              "value": "Smile Valley Pediatric Dentistry",
-              "sourceIds": [
-                "smile-valley-contact"
-              ]
-            },
-            {
-              "label": "Training",
-              "value": "The practice lists a DMD and pediatric dentistry residency at Albert Einstein College of Medicine/Montefiore Medical Center.",
-              "sourceIds": [
-                "smile-valley-priya-profile"
-              ]
-            },
-            {
-              "label": "Current access",
-              "value": "Individual schedule, exact plan participation and appointment availability are not confirmed.",
-              "sourceIds": [
-                "dc-health-license-search",
-                "dc-medicaid-handbook"
-              ]
-            }
-          ],
-          "humanDetail": {
-            "label": "From the practice biography",
-            "text": "Her listed pediatric residency was completed at Montefiore Medical Center, according to the practice.",
-            "sourceIds": [
-              "smile-valley-priya-profile",
-              "smile-valley-contact"
-            ]
-          }
+        {
+          "id": "priyashah-care-approach",
+          "heading": "Care approach, as described by the practice",
+          "text": "Her practice profile says she completed pediatric dentistry residency in New York and aims to make visits safe and comfortable for children and families. The profile's statement is not an outcome guarantee.",
+          "sourceIds": [
+            "smile-valley-priya-profile",
+            "smile-valley-contact"
+          ]
         },
-        "profileSections": [
-          {
-            "id": "priyashah-professional-path",
-            "heading": "Professional path",
-            "text": "The practice lists a DMD and pediatric dentistry residency at Albert Einstein College of Medicine/Montefiore Medical Center.",
-            "sourceIds": [
-              "smile-valley-priya-profile",
-              "smile-valley-contact"
-            ]
-          },
-          {
-            "id": "priyashah-care-approach",
-            "heading": "Care approach, as described by the practice",
-            "text": "Her practice profile says she completed pediatric dentistry residency in New York and aims to make visits safe and comfortable for children and families. The profile's statement is not an outcome guarantee.",
-            "sourceIds": [
-              "smile-valley-priya-profile",
-              "smile-valley-contact"
-            ]
-          },
-          {
-            "id": "priyashah-practice-access",
-            "heading": "Practice and access",
-            "text": "Smile Valley Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The contact page gives a shared office number, not a clinician-specific line.",
-            "sourceIds": [
-              "smile-valley-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "claimEvidence": [
-          {
-            "claim": "identity-and-pediatric-dentistry-role",
-            "sourceIds": [
-              "smile-valley-priya-profile",
-              "smile-valley-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "practice-address-is-inside-dc",
-            "sourceIds": [
-              "smile-valley-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ],
-            "verificationStatus": "confirmed"
-          },
-          {
-            "claim": "current-dc-professional-license",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "practice-shared-contact-number",
-            "sourceIds": [
-              "smile-valley-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "exact-plan-participation-and-appointment-capacity",
-            "sourceIds": [
-              "dc-medicaid-handbook"
-            ],
-            "verificationStatus": "unresolved"
-          }
-        ],
-        "reviewNotes": [
-          {
-            "topic": "Current DC dental license",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
-          },
-          {
-            "topic": "Current access details",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "smile-valley-contact",
-              "dcgis-address-points",
-              "dcgis-boundary",
-              "dc-medicaid-handbook"
-            ],
-            "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
-          },
-          {
-            "topic": "Portrait use",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "smile-valley-priya-profile",
-              "smile-valley-contact"
-            ],
-            "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
-          }
-        ],
-        "mediaGallery": [],
-        "mediaReview": {
-          "status": "unresolved",
-          "note": "No portrait selected; reuse and delivery/privacy approval are not recorded. The profile uses the neutral image fallback.",
-          "checkedOn": "2026-12-30",
+        {
+          "id": "priyashah-practice-access",
+          "heading": "Practice and access",
+          "text": "Smile Valley Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The contact page gives a shared office number, not a clinician-specific line.",
+          "sourceIds": [
+            "smile-valley-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ]
+        }
+      ],
+      "locationIds": [
+        "smile-valley-massachusetts-ave"
+      ],
+      "profileUrl": "https://www.smilevalleypediatricdentistry.com/meet-dr-priya-shah",
+      "portrait": null,
+      "mediaGallery": [],
+      "sourceIds": [
+        "smile-valley-priya-profile",
+        "smile-valley-contact",
+        "dc-health-license-search",
+        "dcgis-address-points",
+        "dcgis-boundary",
+        "dc-medicaid-handbook"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-pediatric-dentistry-role",
           "sourceIds": [
             "smile-valley-priya-profile",
             "smile-valley-contact"
           ],
-          "structuredDataImage": "withheld"
+          "verificationStatus": "source-stated"
         },
+        {
+          "claim": "practice-address-is-inside-dc",
+          "sourceIds": [
+            "smile-valley-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ],
+          "verificationStatus": "confirmed"
+        },
+        {
+          "claim": "current-dc-professional-license",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "practice-shared-contact-number",
+          "sourceIds": [
+            "smile-valley-contact"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "exact-plan-participation-and-appointment-capacity",
+          "sourceIds": [
+            "dc-medicaid-handbook"
+          ],
+          "verificationStatus": "unresolved"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-30",
+        "licenseLookupStatus": "pending"
+      },
+      "reviewNotes": [
+        {
+          "topic": "Current DC dental license",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
+        },
+        {
+          "topic": "Current access details",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "smile-valley-contact",
+            "dcgis-address-points",
+            "dcgis-boundary",
+            "dc-medicaid-handbook"
+          ],
+          "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
+        },
+        {
+          "topic": "Portrait use",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "smile-valley-priya-profile",
+            "smile-valley-contact"
+          ],
+          "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+        }
+      ],
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait was selected; image reuse and delivery approvals are not recorded. The application should use the neutral fallback.",
+        "checkedOn": "2026-12-30",
         "sourceIds": [
           "smile-valley-priya-profile",
           "smile-valley-contact",
-          "dc-health-license-search",
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ],
-        "verification": {
-          "status": "source-stated",
-          "reviewStatus": "pending-human-review",
-          "researchedOn": "2026-12-30",
-          "licenseLookupStatus": "pending"
-        },
-        "locationNote": "Practice-level DC location is source-stated and its street address matches the official DC GIS address and boundary data. Individual schedule and current appointment access are not established.",
-        "city": "Washington",
-        "state": "DC",
-        "country": "USA"
+          "dc-health-license-search"
+        ]
       },
-      {
-        "id": "ac942995-ef73-40f5-a563-b7fa2767f06a",
-        "name": "Sy Majidi",
-        "title": "DDS",
-        "canonicalPath": "symajidi",
-        "status": "published",
-        "indexable": false,
-        "claimStatus": "unclaimed",
-        "directorySlug": "washington-dc-pediatric-dentists",
-        "nameParts": {
-          "display": "Sy Majidi, DDS",
-          "given": "Sy",
-          "family": "Majidi",
-          "suffix": "DDS",
-          "honorific": "Dr",
+      "associatedClinicians": []
+    },
+    {
+      "id": "ac942995-ef73-40f5-a563-b7fa2767f06a",
+      "canonicalPath": "symajidi",
+      "name": {
+        "display": "Sy Majidi"
+      },
+      "credentials": [
+        "DDS"
+      ],
+      "clinicianType": "dentist",
+      "specialties": [
+        "Pediatric Dentistry"
+      ],
+      "specializations": [],
+      "description": "The practice lists Majidi as a pediatric dentist and names him on its DC contact page.",
+      "story": "The practice biography describes Majidi's pediatric-dentistry focus and hospital-affiliated work. It calls him an ABPD Fellow and Diplomate; this remains a practice-stated claim, not an independent credential check.",
+      "profileSections": [
+        {
+          "id": "symajidi-professional-path",
+          "heading": "Professional path",
+          "text": "The practice biography describes pediatric-dentistry training and hospital-related work; details have not been independently checked.",
           "sourceIds": [
             "capitol-hill-team",
             "capitol-hill-contact"
           ]
         },
-        "specialty": "Pediatric Dentistry",
-        "description": "The practice lists Majidi as a pediatric dentist and names him on its DC contact page.",
-        "phone": null,
-        "email": null,
-        "website": "http://capitolhillpediatric.dentist/meet-our-doctor",
-        "imageUrl": null,
-        "imageSource": null,
-        "imageClickThroughUrl": null,
-        "imageAlt": null,
-        "imageUsage": null,
-        "languages": null,
-        "careModes": null,
-        "credentials": [],
-        "locations": [
-          {
-            "name": "Capitol Hill Pediatric Dentistry",
-            "address": "650 Pennsylvania Ave SE",
-            "addressLine2": "Suite 220",
-            "city": "Washington",
-            "state": "DC",
-            "zip": "20003",
-            "country": "US",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "specializations": [],
-        "story": "The practice biography describes Majidi's pediatric-dentistry focus and hospital-affiliated work. It calls him an ABPD Fellow and Diplomate; this remains a practice-stated claim, not an independent credential check.",
-        "atAGlance": {
-          "overview": {
-            "text": "The practice lists Majidi as a pediatric dentist and names him on its DC contact page.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          "facts": [
-            {
-              "label": "Practice",
-              "value": "Capitol Hill Pediatric Dentistry",
-              "sourceIds": [
-                "capitol-hill-contact"
-              ]
-            },
-            {
-              "label": "Training",
-              "value": "The practice biography describes pediatric-dentistry training and hospital-related work; details have not been independently checked.",
-              "sourceIds": [
-                "capitol-hill-team"
-              ]
-            },
-            {
-              "label": "Current access",
-              "value": "Individual schedule, exact plan participation and appointment availability are not confirmed.",
-              "sourceIds": [
-                "dc-health-license-search",
-                "dc-medicaid-handbook"
-              ]
-            }
-          ],
-          "humanDetail": {
-            "label": "From the practice biography",
-            "text": "He is the named contact dentist on the practice's DC contact page; the listed phone is shared by the practice.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          }
+        {
+          "id": "symajidi-care-approach",
+          "heading": "Care approach, as described by the practice",
+          "text": "The practice biography describes Majidi's pediatric-dentistry focus and hospital-affiliated work. It calls him an ABPD Fellow and Diplomate; this remains a practice-stated claim, not an independent credential check.",
+          "sourceIds": [
+            "capitol-hill-team",
+            "capitol-hill-contact"
+          ]
         },
-        "profileSections": [
-          {
-            "id": "symajidi-professional-path",
-            "heading": "Professional path",
-            "text": "The practice biography describes pediatric-dentistry training and hospital-related work; details have not been independently checked.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          {
-            "id": "symajidi-care-approach",
-            "heading": "Care approach, as described by the practice",
-            "text": "The practice biography describes Majidi's pediatric-dentistry focus and hospital-affiliated work. It calls him an ABPD Fellow and Diplomate; this remains a practice-stated claim, not an independent credential check.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          {
-            "id": "symajidi-practice-access",
-            "heading": "Practice and access",
-            "text": "Capitol Hill Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The shared practice number is not a personal clinician line.",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "claimEvidence": [
-          {
-            "claim": "identity-and-pediatric-dentistry-role",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "practice-address-is-inside-dc",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ],
-            "verificationStatus": "confirmed"
-          },
-          {
-            "claim": "current-dc-professional-license",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "practice-shared-contact-number",
-            "sourceIds": [
-              "capitol-hill-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "exact-plan-participation-and-appointment-capacity",
-            "sourceIds": [
-              "dc-medicaid-handbook"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "board-certification-claim",
-            "sourceIds": [
-              "capitol-hill-team",
-              "abpd-public-lookup-terms"
-            ],
-            "verificationStatus": "unresolved"
-          }
-        ],
-        "reviewNotes": [
-          {
-            "topic": "Current DC dental license",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
-          },
-          {
-            "topic": "Current access details",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary",
-              "dc-medicaid-handbook"
-            ],
-            "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
-          },
-          {
-            "topic": "Portrait use",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ],
-            "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
-          },
-          {
-            "topic": "Board certification claim",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "capitol-hill-team",
-              "abpd-public-lookup-terms"
-            ],
-            "text": "The practice states an ABPD Diplomate claim; no independent credential result was checked. The public lookup terms prohibit database-building, so no roster query was performed."
-          }
-        ],
-        "mediaGallery": [],
-        "mediaReview": {
-          "status": "unresolved",
-          "note": "No portrait selected; reuse and delivery/privacy approval are not recorded. The profile uses the neutral image fallback.",
-          "checkedOn": "2026-12-30",
+        {
+          "id": "symajidi-practice-access",
+          "heading": "Practice and access",
+          "text": "Capitol Hill Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The shared practice number is not a personal clinician line.",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ]
+        }
+      ],
+      "locationIds": [
+        "capitol-hill-pennsylvania-ave"
+      ],
+      "profileUrl": "http://capitolhillpediatric.dentist/meet-our-doctor",
+      "portrait": null,
+      "mediaGallery": [],
+      "sourceIds": [
+        "capitol-hill-team",
+        "capitol-hill-contact",
+        "dc-health-license-search",
+        "dcgis-address-points",
+        "dcgis-boundary",
+        "abpd-public-lookup-terms",
+        "dc-medicaid-handbook"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-pediatric-dentistry-role",
           "sourceIds": [
             "capitol-hill-team",
             "capitol-hill-contact"
           ],
-          "structuredDataImage": "withheld"
+          "verificationStatus": "source-stated"
         },
+        {
+          "claim": "practice-address-is-inside-dc",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ],
+          "verificationStatus": "confirmed"
+        },
+        {
+          "claim": "current-dc-professional-license",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "practice-shared-contact-number",
+          "sourceIds": [
+            "capitol-hill-contact"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "exact-plan-participation-and-appointment-capacity",
+          "sourceIds": [
+            "dc-medicaid-handbook"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "board-certification-claim",
+          "sourceIds": [
+            "capitol-hill-team",
+            "abpd-public-lookup-terms"
+          ],
+          "verificationStatus": "unresolved"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-30",
+        "licenseLookupStatus": "pending"
+      },
+      "reviewNotes": [
+        {
+          "topic": "Current DC dental license",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
+        },
+        {
+          "topic": "Current access details",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary",
+            "dc-medicaid-handbook"
+          ],
+          "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
+        },
+        {
+          "topic": "Portrait use",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "capitol-hill-team",
+            "capitol-hill-contact"
+          ],
+          "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+        },
+        {
+          "topic": "Board certification claim",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "capitol-hill-team",
+            "abpd-public-lookup-terms"
+          ],
+          "text": "The practice states an ABPD Diplomate claim; no independent credential result was checked. The public lookup terms prohibit database-building, so no roster query was performed."
+        }
+      ],
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait was selected; image reuse and delivery approvals are not recorded. The application should use the neutral fallback.",
+        "checkedOn": "2026-12-30",
         "sourceIds": [
           "capitol-hill-team",
           "capitol-hill-contact",
           "dc-health-license-search",
-          "dcgis-address-points",
-          "dcgis-boundary",
           "abpd-public-lookup-terms"
-        ],
-        "verification": {
-          "status": "source-stated",
-          "reviewStatus": "pending-human-review",
-          "researchedOn": "2026-12-30",
-          "licenseLookupStatus": "pending"
-        },
-        "locationNote": "Practice-level DC location is source-stated and its street address matches the official DC GIS address and boundary data. Individual schedule and current appointment access are not established.",
-        "city": "Washington",
-        "state": "DC",
-        "country": "USA"
+        ]
       },
-      {
-        "id": "b56d1dbd-64cc-41d1-9292-02f263ed4f6f",
-        "name": "Reeya Boolchandani",
-        "title": null,
-        "canonicalPath": "reeyaboolchandani",
-        "status": "published",
-        "indexable": false,
-        "claimStatus": "unclaimed",
-        "directorySlug": "washington-dc-pediatric-dentists",
-        "nameParts": {
-          "display": "Dr. Reeya Boolchandani",
-          "given": "Reeya",
-          "family": "Boolchandani",
-          "honorific": "Dr",
+      "associatedClinicians": []
+    },
+    {
+      "id": "b56d1dbd-64cc-41d1-9292-02f263ed4f6f",
+      "canonicalPath": "reeyaboolchandani",
+      "name": {
+        "display": "Reeya Boolchandani"
+      },
+      "credentials": [],
+      "clinicianType": "dentist",
+      "specialties": [
+        "Pediatric Dentistry"
+      ],
+      "specializations": [],
+      "description": "The practice biography describes pediatric-dentistry residency training and child-focused work.",
+      "story": "Her practice biography describes specialty training at Children's National Hospital and work with children and adolescents with complex care needs. The individual office schedule and current clinical scope were not verified.",
+      "profileSections": [
+        {
+          "id": "reeyaboolchandani-professional-path",
+          "heading": "Professional path",
+          "text": "The practice biography states pediatric dentistry residency training at Children's National Hospital.",
           "sourceIds": [
             "capitol-hill-team",
             "capitol-hill-contact"
           ]
         },
-        "specialty": "Pediatric Dentistry",
-        "description": "The practice biography describes pediatric-dentistry residency training and child-focused work.",
-        "phone": null,
-        "email": null,
-        "website": "http://capitolhillpediatric.dentist/meet-our-doctor",
-        "imageUrl": null,
-        "imageSource": null,
-        "imageClickThroughUrl": null,
-        "imageAlt": null,
-        "imageUsage": null,
-        "languages": null,
-        "careModes": null,
-        "credentials": [],
-        "locations": [
-          {
-            "name": "Capitol Hill Pediatric Dentistry",
-            "address": "650 Pennsylvania Ave SE",
-            "addressLine2": "Suite 220",
-            "city": "Washington",
-            "state": "DC",
-            "zip": "20003",
-            "country": "US",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "specializations": [],
-        "story": "Her practice biography describes specialty training at Children's National Hospital and work with children and adolescents with complex care needs. The individual office schedule and current clinical scope were not verified.",
-        "atAGlance": {
-          "overview": {
-            "text": "The practice biography describes pediatric-dentistry residency training and child-focused work.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          "facts": [
-            {
-              "label": "Practice",
-              "value": "Capitol Hill Pediatric Dentistry",
-              "sourceIds": [
-                "capitol-hill-contact"
-              ]
-            },
-            {
-              "label": "Training",
-              "value": "The practice biography states pediatric dentistry residency training at Children's National Hospital.",
-              "sourceIds": [
-                "capitol-hill-team"
-              ]
-            },
-            {
-              "label": "Current access",
-              "value": "Individual schedule, exact plan participation and appointment availability are not confirmed.",
-              "sourceIds": [
-                "dc-health-license-search",
-                "dc-medicaid-handbook"
-              ]
-            }
-          ],
-          "humanDetail": {
-            "label": "From the practice biography",
-            "text": "The practice biography describes training at Children's National Hospital.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          }
-        },
-        "profileSections": [
-          {
-            "id": "reeyaboolchandani-professional-path",
-            "heading": "Professional path",
-            "text": "The practice biography states pediatric dentistry residency training at Children's National Hospital.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          {
-            "id": "reeyaboolchandani-care-approach",
-            "heading": "Care approach, as described by the practice",
-            "text": "Her practice biography describes specialty training at Children's National Hospital and work with children and adolescents with complex care needs. The individual office schedule and current clinical scope were not verified.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          {
-            "id": "reeyaboolchandani-practice-access",
-            "heading": "Practice and access",
-            "text": "Capitol Hill Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The shared practice number is not a personal clinician line.",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "claimEvidence": [
-          {
-            "claim": "identity-and-pediatric-dentistry-role",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "practice-address-is-inside-dc",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ],
-            "verificationStatus": "confirmed"
-          },
-          {
-            "claim": "current-dc-professional-license",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "practice-shared-contact-number",
-            "sourceIds": [
-              "capitol-hill-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "exact-plan-participation-and-appointment-capacity",
-            "sourceIds": [
-              "dc-medicaid-handbook"
-            ],
-            "verificationStatus": "unresolved"
-          }
-        ],
-        "reviewNotes": [
-          {
-            "topic": "Current DC dental license",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
-          },
-          {
-            "topic": "Current access details",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary",
-              "dc-medicaid-handbook"
-            ],
-            "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
-          },
-          {
-            "topic": "Portrait use",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ],
-            "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
-          }
-        ],
-        "mediaGallery": [],
-        "mediaReview": {
-          "status": "unresolved",
-          "note": "No portrait selected; reuse and delivery/privacy approval are not recorded. The profile uses the neutral image fallback.",
-          "checkedOn": "2026-12-30",
-          "sourceIds": [
-            "capitol-hill-team",
-            "capitol-hill-contact"
-          ],
-          "structuredDataImage": "withheld"
-        },
-        "sourceIds": [
-          "capitol-hill-team",
-          "capitol-hill-contact",
-          "dc-health-license-search",
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ],
-        "verification": {
-          "status": "source-stated",
-          "reviewStatus": "pending-human-review",
-          "researchedOn": "2026-12-30",
-          "licenseLookupStatus": "pending"
-        },
-        "locationNote": "Practice-level DC location is source-stated and its street address matches the official DC GIS address and boundary data. Individual schedule and current appointment access are not established.",
-        "city": "Washington",
-        "state": "DC",
-        "country": "USA"
-      },
-      {
-        "id": "c9a69139-8926-4ad7-a449-16542ef33924",
-        "name": "Janice De Vito",
-        "title": null,
-        "canonicalPath": "janicedevito",
-        "status": "published",
-        "indexable": false,
-        "claimStatus": "unclaimed",
-        "directorySlug": "washington-dc-pediatric-dentists",
-        "nameParts": {
-          "display": "Dr. Janice De Vito",
-          "given": "Janice",
-          "family": "De Vito",
-          "honorific": "Dr",
+        {
+          "id": "reeyaboolchandani-care-approach",
+          "heading": "Care approach, as described by the practice",
+          "text": "Her practice biography describes specialty training at Children's National Hospital and work with children and adolescents with complex care needs. The individual office schedule and current clinical scope were not verified.",
           "sourceIds": [
             "capitol-hill-team",
             "capitol-hill-contact"
           ]
         },
-        "specialty": "Pediatric Dentistry",
-        "description": "The practice biography says she has worked in pediatric dentistry in the DC area and joined its team in 2020.",
-        "phone": null,
-        "email": null,
-        "website": "http://capitolhillpediatric.dentist/meet-our-doctor",
-        "imageUrl": null,
-        "imageSource": null,
-        "imageClickThroughUrl": null,
-        "imageAlt": null,
-        "imageUsage": null,
-        "languages": null,
-        "careModes": null,
-        "credentials": [],
-        "locations": [
-          {
-            "name": "Capitol Hill Pediatric Dentistry",
-            "address": "650 Pennsylvania Ave SE",
-            "addressLine2": "Suite 220",
-            "city": "Washington",
-            "state": "DC",
-            "zip": "20003",
-            "country": "US",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "specializations": [],
-        "story": "The practice biography traces her education from the University of San Diego to Tufts and Johns Hopkins and says she joined the practice team in 2020. These credentials and dates are practice-stated.",
-        "atAGlance": {
-          "overview": {
-            "text": "The practice biography says she has worked in pediatric dentistry in the DC area and joined its team in 2020.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          "facts": [
-            {
-              "label": "Practice",
-              "value": "Capitol Hill Pediatric Dentistry",
-              "sourceIds": [
-                "capitol-hill-contact"
-              ]
-            },
-            {
-              "label": "Training",
-              "value": "The practice biography lists undergraduate study at the University of San Diego, a DMD from Tufts, and an MPH from Johns Hopkins.",
-              "sourceIds": [
-                "capitol-hill-team"
-              ]
-            },
-            {
-              "label": "Current access",
-              "value": "Individual schedule, exact plan participation and appointment availability are not confirmed.",
-              "sourceIds": [
-                "dc-health-license-search",
-                "dc-medicaid-handbook"
-              ]
-            }
-          ],
-          "humanDetail": {
-            "label": "From the practice biography",
-            "text": "Her practice biography includes both a dental degree and a public-health degree.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          }
-        },
-        "profileSections": [
-          {
-            "id": "janicedevito-professional-path",
-            "heading": "Professional path",
-            "text": "The practice biography lists undergraduate study at the University of San Diego, a DMD from Tufts, and an MPH from Johns Hopkins.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          {
-            "id": "janicedevito-care-approach",
-            "heading": "Care approach, as described by the practice",
-            "text": "The practice biography traces her education from the University of San Diego to Tufts and Johns Hopkins and says she joined the practice team in 2020. These credentials and dates are practice-stated.",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ]
-          },
-          {
-            "id": "janicedevito-practice-access",
-            "heading": "Practice and access",
-            "text": "Capitol Hill Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The shared practice number is not a personal clinician line.",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ]
-          }
-        ],
-        "claimEvidence": [
-          {
-            "claim": "identity-and-pediatric-dentistry-role",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "practice-address-is-inside-dc",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary"
-            ],
-            "verificationStatus": "confirmed"
-          },
-          {
-            "claim": "current-dc-professional-license",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "verificationStatus": "unresolved"
-          },
-          {
-            "claim": "practice-shared-contact-number",
-            "sourceIds": [
-              "capitol-hill-contact"
-            ],
-            "verificationStatus": "source-stated"
-          },
-          {
-            "claim": "exact-plan-participation-and-appointment-capacity",
-            "sourceIds": [
-              "dc-medicaid-handbook"
-            ],
-            "verificationStatus": "unresolved"
-          }
-        ],
-        "reviewNotes": [
-          {
-            "topic": "Current DC dental license",
-            "status": "needs-current-review",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "dc-health-license-search"
-            ],
-            "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
-          },
-          {
-            "topic": "Current access details",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "capitol-hill-contact",
-              "dcgis-address-points",
-              "dcgis-boundary",
-              "dc-medicaid-handbook"
-            ],
-            "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
-          },
-          {
-            "topic": "Portrait use",
-            "status": "unresolved",
-            "observedOn": "2026-12-30",
-            "sourceIds": [
-              "capitol-hill-team",
-              "capitol-hill-contact"
-            ],
-            "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
-          }
-        ],
-        "mediaGallery": [],
-        "mediaReview": {
-          "status": "unresolved",
-          "note": "No portrait selected; reuse and delivery/privacy approval are not recorded. The profile uses the neutral image fallback.",
-          "checkedOn": "2026-12-30",
+        {
+          "id": "reeyaboolchandani-practice-access",
+          "heading": "Practice and access",
+          "text": "Capitol Hill Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The shared practice number is not a personal clinician line.",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ]
+        }
+      ],
+      "locationIds": [
+        "capitol-hill-pennsylvania-ave"
+      ],
+      "profileUrl": "http://capitolhillpediatric.dentist/meet-our-doctor",
+      "portrait": null,
+      "mediaGallery": [],
+      "sourceIds": [
+        "capitol-hill-team",
+        "capitol-hill-contact",
+        "dc-health-license-search",
+        "dcgis-address-points",
+        "dcgis-boundary",
+        "dc-medicaid-handbook"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-pediatric-dentistry-role",
           "sourceIds": [
             "capitol-hill-team",
             "capitol-hill-contact"
           ],
-          "structuredDataImage": "withheld"
+          "verificationStatus": "source-stated"
         },
+        {
+          "claim": "practice-address-is-inside-dc",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ],
+          "verificationStatus": "confirmed"
+        },
+        {
+          "claim": "current-dc-professional-license",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "practice-shared-contact-number",
+          "sourceIds": [
+            "capitol-hill-contact"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "exact-plan-participation-and-appointment-capacity",
+          "sourceIds": [
+            "dc-medicaid-handbook"
+          ],
+          "verificationStatus": "unresolved"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-30",
+        "licenseLookupStatus": "pending"
+      },
+      "reviewNotes": [
+        {
+          "topic": "Current DC dental license",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
+        },
+        {
+          "topic": "Current access details",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary",
+            "dc-medicaid-handbook"
+          ],
+          "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
+        },
+        {
+          "topic": "Portrait use",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "capitol-hill-team",
+            "capitol-hill-contact"
+          ],
+          "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+        }
+      ],
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait was selected; image reuse and delivery approvals are not recorded. The application should use the neutral fallback.",
+        "checkedOn": "2026-12-30",
         "sourceIds": [
           "capitol-hill-team",
           "capitol-hill-contact",
-          "dc-health-license-search",
-          "dcgis-address-points",
-          "dcgis-boundary"
-        ],
-        "verification": {
-          "status": "source-stated",
-          "reviewStatus": "pending-human-review",
-          "researchedOn": "2026-12-30",
-          "licenseLookupStatus": "pending"
+          "dc-health-license-search"
+        ]
+      },
+      "associatedClinicians": []
+    },
+    {
+      "id": "c9a69139-8926-4ad7-a449-16542ef33924",
+      "canonicalPath": "janicedevito",
+      "name": {
+        "display": "Janice De Vito"
+      },
+      "credentials": [],
+      "clinicianType": "dentist",
+      "specialties": [
+        "Pediatric Dentistry"
+      ],
+      "specializations": [],
+      "description": "The practice biography says she has worked in pediatric dentistry in the DC area and joined its team in 2020.",
+      "story": "The practice biography traces her education from the University of San Diego to Tufts and Johns Hopkins and says she joined the practice team in 2020. These credentials and dates are practice-stated.",
+      "profileSections": [
+        {
+          "id": "janicedevito-professional-path",
+          "heading": "Professional path",
+          "text": "The practice biography lists undergraduate study at the University of San Diego, a DMD from Tufts, and an MPH from Johns Hopkins.",
+          "sourceIds": [
+            "capitol-hill-team",
+            "capitol-hill-contact"
+          ]
         },
-        "locationNote": "Practice-level DC location is source-stated and its street address matches the official DC GIS address and boundary data. Individual schedule and current appointment access are not established.",
-        "city": "Washington",
-        "state": "DC",
-        "country": "USA"
-      }
-    ],
-    "importContract": {
-      "mode": "create-new-directory",
-      "scope": "Seven named pediatric dentists at Coulter & Casper, Smile Valley, and Capitol Hill Pediatric Dentistry; research date 2026-12-30.",
-      "entityIdentity": "The directory and provider UUIDs are permanent. Canonical routes are lowercase, checked for local collisions, and must not be reassigned.",
-      "implementationTarget": "preview-only",
-      "deploymentAuthorized": false,
-      "indexingAuthorized": false,
-      "preserveExistingDirectories": true
+        {
+          "id": "janicedevito-care-approach",
+          "heading": "Care approach, as described by the practice",
+          "text": "The practice biography traces her education from the University of San Diego to Tufts and Johns Hopkins and says she joined the practice team in 2020. These credentials and dates are practice-stated.",
+          "sourceIds": [
+            "capitol-hill-team",
+            "capitol-hill-contact"
+          ]
+        },
+        {
+          "id": "janicedevito-practice-access",
+          "heading": "Practice and access",
+          "text": "Capitol Hill Pediatric Dentistry lists a Washington, DC office. The office number belongs to the practice, not this individual dentist, and has not been call-tested. Individual schedule, plan participation, age limits, accommodations and appointment availability remain unconfirmed. The shared practice number is not a personal clinician line.",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ]
+        }
+      ],
+      "locationIds": [
+        "capitol-hill-pennsylvania-ave"
+      ],
+      "profileUrl": "http://capitolhillpediatric.dentist/meet-our-doctor",
+      "portrait": null,
+      "mediaGallery": [],
+      "sourceIds": [
+        "capitol-hill-team",
+        "capitol-hill-contact",
+        "dc-health-license-search",
+        "dcgis-address-points",
+        "dcgis-boundary",
+        "dc-medicaid-handbook"
+      ],
+      "claimEvidence": [
+        {
+          "claim": "identity-and-pediatric-dentistry-role",
+          "sourceIds": [
+            "capitol-hill-team",
+            "capitol-hill-contact"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "practice-address-is-inside-dc",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary"
+          ],
+          "verificationStatus": "confirmed"
+        },
+        {
+          "claim": "current-dc-professional-license",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "verificationStatus": "unresolved"
+        },
+        {
+          "claim": "practice-shared-contact-number",
+          "sourceIds": [
+            "capitol-hill-contact"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "exact-plan-participation-and-appointment-capacity",
+          "sourceIds": [
+            "dc-medicaid-handbook"
+          ],
+          "verificationStatus": "unresolved"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2026-12-30",
+        "licenseLookupStatus": "pending"
+      },
+      "reviewNotes": [
+        {
+          "topic": "Current DC dental license",
+          "status": "needs-current-review",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "dc-health-license-search"
+          ],
+          "text": "No provider-specific DC Health result was obtained; current active license is not confirmed."
+        },
+        {
+          "topic": "Current access details",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "capitol-hill-contact",
+            "dcgis-address-points",
+            "dcgis-boundary",
+            "dc-medicaid-handbook"
+          ],
+          "text": "Exact plan participation, age eligibility, individual schedule, appointment capacity, language support and accommodations were not confirmed."
+        },
+        {
+          "topic": "Portrait use",
+          "status": "unresolved",
+          "observedOn": "2026-12-30",
+          "sourceIds": [
+            "capitol-hill-team",
+            "capitol-hill-contact"
+          ],
+          "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+        }
+      ],
+      "mediaReview": {
+        "status": "unresolved",
+        "note": "No portrait was selected; image reuse and delivery approvals are not recorded. The application should use the neutral fallback.",
+        "checkedOn": "2026-12-30",
+        "sourceIds": [
+          "capitol-hill-team",
+          "capitol-hill-contact",
+          "dc-health-license-search"
+        ]
+      },
+      "associatedClinicians": []
     }
+  ],
+  "sources": [
+    {
+      "id": "coulter-team",
+      "type": "official-practice-location",
+      "publisher": "Coulter & Casper Pediatric Dentistry",
+      "url": "https://www.pediatricdentaldc.com/our-doctors",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Names both pediatric dentists and lists the shared DC office and practice phone; contact was not called."
+    },
+    {
+      "id": "coulter-charlie-profile",
+      "type": "official-provider-profile",
+      "publisher": "Coulter & Casper Pediatric Dentistry",
+      "url": "https://www.pediatricdentaldc.com/our-doctors/dr-charlie-coulter",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Practice-stated education, pediatric residency and care approach; not independently credential-checked."
+    },
+    {
+      "id": "coulter-jerry-profile",
+      "type": "official-provider-profile",
+      "publisher": "Coulter & Casper Pediatric Dentistry",
+      "url": "https://www.pediatricdentaldc.com/our-doctors/dr-jerry-casper",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Practice-stated education and ABPD Diplomate claim; no independent credential check."
+    },
+    {
+      "id": "smile-valley-roya-profile",
+      "type": "official-provider-profile",
+      "publisher": "Smile Valley Pediatric Dentistry",
+      "url": "https://www.smilevalleypediatricdentistry.com/meet-dr-roya-pilcher",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Practice-stated pediatric residency and child-participation approach."
+    },
+    {
+      "id": "smile-valley-priya-profile",
+      "type": "official-provider-profile",
+      "publisher": "Smile Valley Pediatric Dentistry",
+      "url": "https://www.smilevalleypediatricdentistry.com/meet-dr-priya-shah",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Practice-stated DMD, pediatric residency and visit approach."
+    },
+    {
+      "id": "smile-valley-contact",
+      "type": "official-practice-location",
+      "publisher": "Smile Valley Pediatric Dentistry",
+      "url": "https://www.smilevalleypediatricdentistry.com/washington-pediatric-dental-office",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Lists the shared DC address and practice phone; phone not called."
+    },
+    {
+      "id": "capitol-hill-team",
+      "type": "official-practice-team",
+      "publisher": "Capitol Hill Pediatric Dentistry",
+      "url": "http://capitolhillpediatric.dentist/meet-our-doctor",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Names Sy Majidi, Reeya Boolchandani and Janice De Vito in its pediatric-dentistry team."
+    },
+    {
+      "id": "capitol-hill-contact",
+      "type": "official-practice-location",
+      "publisher": "Capitol Hill Pediatric Dentistry",
+      "url": "http://capitolhillpediatric.dentist/contact",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "Lists the shared DC address and practice phone; phone not called."
+    },
+    {
+      "id": "dcgis-address-points",
+      "type": "government-guidance",
+      "publisher": "DC Office of the Chief Technology Officer",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location/MapServer/0?f=pjson",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "confirmed",
+      "evidenceLocator": "One active exact address point for each selected practice address; query results are retained in the research packet."
+    },
+    {
+      "id": "dcgis-boundary",
+      "type": "government-guidance",
+      "publisher": "DC Office of the Chief Technology Officer",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Administrative_Other_Boundaries/MapServer/10",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "confirmed",
+      "evidenceLocator": "Each selected active address-point geometry intersects one Washington feature."
+    },
+    {
+      "id": "dc-health-license-search",
+      "type": "government-license-lookup",
+      "publisher": "DC Health",
+      "url": "https://dohenterprise.my.site.com/ver/s",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "unresolved",
+      "evidenceLocator": "Official portal page was available, but no provider-specific result was obtained for this cohort."
+    },
+    {
+      "id": "dc-medicaid-handbook",
+      "type": "government-guidance",
+      "publisher": "DC Department of Health Care Finance",
+      "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/documents/Medicaid%20Fee-for-Service%20Member%20Handbook%20-%20v.%2009.29.26.pdf",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "General advice to confirm provider acceptance for the member's exact DC Medicaid coverage before scheduling."
+    },
+    {
+      "id": "dc-healthy-families",
+      "type": "government-program-directory",
+      "publisher": "DC Department of Health Care Finance",
+      "url": "https://dhcf.dc.gov/service/dc-healthy-families",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "source-stated",
+      "evidenceLocator": "General children's program and plan-choice context; does not establish any listed practice's participation."
+    },
+    {
+      "id": "abpd-public-lookup-terms",
+      "type": "professional-board",
+      "publisher": "American Board of Pediatric Dentistry",
+      "url": "https://www.abpd.org/index.php/general-public/find-board-certified-dentist",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "unresolved",
+      "evidenceLocator": "Terms limit use to individual personal reference and prohibit database-building; no individual credential lookup was performed."
+    },
+    {
+      "id": "beverly-dc-office-page",
+      "type": "official-practice-location",
+      "publisher": "Beverly Pediatric Dentistry",
+      "url": "https://www.beverlypedo.com/pediatric-dentist-in-washington-dc",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "conflict",
+      "evidenceLocator": "The practice page names Maryam Mohammadi and lists 1426 21st Street NW, Washington, DC 20036. This address exists in DC GIS, but the practice's separate contact-page map link resolves to McLean, Virginia; current DC office occupancy remains unresolved."
+    },
+    {
+      "id": "beverly-contact-conflict",
+      "type": "official-practice-location",
+      "publisher": "Beverly Pediatric Dentistry",
+      "url": "https://www.beverlypedo.com/contact-4",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "conflict",
+      "evidenceLocator": "Page shows a DC office, but a map link points to the separate McLean, Virginia office. Raw map URLs and credential-like query values were not retained or used."
+    },
+    {
+      "id": "dcgis-beverly-address-point",
+      "type": "government-guidance",
+      "publisher": "DC Office of the Chief Technology Officer",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location/MapServer/0",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "confirmed",
+      "evidenceLocator": "The listed address 1426 21st Street NW, Washington, DC 20036 has an active DC address point. This confirms the address, not the practice's occupancy."
+    },
+    {
+      "id": "dcgis-beverly-boundary",
+      "type": "government-guidance",
+      "publisher": "DC Office of the Chief Technology Officer",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Administrative_Other_Boundaries/MapServer/10",
+      "retrievedOn": "2026-12-30",
+      "sourceStatedDate": null,
+      "verificationStatus": "confirmed",
+      "evidenceLocator": "The address point intersects a Washington, DC boundary feature; this does not resolve the practice-page map conflict."
+    }
+  ],
+  "sharedAssistance": {
+    "sourceIds": [
+      "dc-medicaid-handbook",
+      "dc-healthy-families"
+    ],
+    "scope": "General DC program information only; this directory is not an insurance network list.",
+    "limitations": [
+      "No listed practice's exact DC Medicaid plan participation was confirmed.",
+      "Families should confirm exact plan/product, provider, age eligibility and new-patient status before scheduling.",
+      "The cited handbook does not establish availability or coverage at an individual practice."
+    ]
+  },
+  "researchLeads": [
+    {
+      "name": "Maryam Mohammadi / Beverly Pediatric Dentistry",
+      "disposition": "hold",
+      "url": "https://www.beverlypedo.com/pediatric-dentist-in-washington-dc",
+      "reason": "The DC page lists a DC address, while a separate contact-page map link points to the McLean, Virginia office. The DC address exists in official address data, but practice occupancy and navigation need human reconciliation before inclusion."
+    }
+  ],
+  "futureMatching": {
+    "states": [
+      "DC"
+    ],
+    "note": "This release is limited to city-address providers and does not expand into Maryland, Virginia, or a metro-area cohort."
   }
 }
