@@ -682,6 +682,14 @@
               "dc-medicaid-handbook"
             ],
             "verificationStatus": "unresolved"
+          },
+          {
+            "claim": "board-certification-claim",
+            "sourceIds": [
+              "coulter-jerry-profile",
+              "abpd-public-lookup-terms"
+            ],
+            "verificationStatus": "unresolved"
           }
         ],
         "reviewNotes": [
@@ -715,6 +723,16 @@
               "coulter-team"
             ],
             "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+          },
+          {
+            "topic": "Board certification claim",
+            "status": "needs-current-review",
+            "observedOn": "2026-12-30",
+            "sourceIds": [
+              "coulter-jerry-profile",
+              "abpd-public-lookup-terms"
+            ],
+            "text": "The practice states an ABPD Diplomate claim; no independent credential result was checked. The public lookup terms prohibit database-building, so no roster query was performed."
           }
         ],
         "mediaGallery": [],
@@ -733,7 +751,8 @@
           "coulter-team",
           "dc-health-license-search",
           "dcgis-address-points",
-          "dcgis-boundary"
+          "dcgis-boundary",
+          "abpd-public-lookup-terms"
         ],
         "verification": {
           "status": "source-stated",
@@ -1357,6 +1376,14 @@
               "dc-medicaid-handbook"
             ],
             "verificationStatus": "unresolved"
+          },
+          {
+            "claim": "board-certification-claim",
+            "sourceIds": [
+              "capitol-hill-team",
+              "abpd-public-lookup-terms"
+            ],
+            "verificationStatus": "unresolved"
           }
         ],
         "reviewNotes": [
@@ -1390,6 +1417,16 @@
               "capitol-hill-contact"
             ],
             "text": "No portrait was selected or embedded. Source-page images have no separate reuse or application-delivery approval."
+          },
+          {
+            "topic": "Board certification claim",
+            "status": "needs-current-review",
+            "observedOn": "2026-12-30",
+            "sourceIds": [
+              "capitol-hill-team",
+              "abpd-public-lookup-terms"
+            ],
+            "text": "The practice states an ABPD Diplomate claim; no independent credential result was checked. The public lookup terms prohibit database-building, so no roster query was performed."
           }
         ],
         "mediaGallery": [],
@@ -1408,7 +1445,8 @@
           "capitol-hill-contact",
           "dc-health-license-search",
           "dcgis-address-points",
-          "dcgis-boundary"
+          "dcgis-boundary",
+          "abpd-public-lookup-terms"
         ],
         "verification": {
           "status": "source-stated",
