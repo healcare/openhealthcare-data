@@ -1,0 +1,159 @@
+{
+  "packetId": "washington-dc-pediatric-dentists-20261230",
+  "packetType": "portrait-provenance-supplement",
+  "retrievedOn": "2026-12-30",
+  "directory": {
+    "slug": "washington-dc-pediatric-dentists",
+    "population": 7,
+    "claimStatus": "unclaimed",
+    "reviewStatus": "pending-human-review",
+    "indexable": false
+  },
+  "scope": "Exact source-page and image-asset provenance for the six locally served source-linked portrait previews in the seven-provider Washington, DC pediatric-dentist preview. Janice De Vito remains on the illustrated fallback; this packet does not add a portrait for her.",
+  "limitations": [
+    "Source-page association is source-stated, not independent identity verification.",
+    "Photo records do not verify professional identity, credentials, clinical quality, availability, insurance participation, or appointment capacity.",
+    "Reuse terms remain unknown. Ordinary source-linked local preview only; no ownership, license, derivative-card, or structured-data approval is claimed.",
+    "This portrait-provenance supplement does not complete human review or change directory claim, review, or indexing states."
+  ],
+  "portraits": [
+    {
+      "id": "49413847-ff13-4aa0-8139-fcb861c02672",
+      "slug": "royapilcher",
+      "name": "Roya Pilcher",
+      "sourcePageUrl": "https://www.smilevalleypediatricdentistry.com/meet-dr-roya-pilcher",
+      "sourceAssetUrl": "https://www.smilevalleypediatricdentistry.com/wp-content/uploads/2023/05/dr-roya-2023.jpg",
+      "sourceAssetSha256": "abf6892c399c7c76e51e0980bcbb69ebf89e51945ae8c903fce8b25923aaea83",
+      "sourceAssetDimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "retrievedOn": "2026-12-30",
+      "localDelivery": {
+        "path": "/images/providers/washington-dc-pediatric-dentists/royapilcher-source-preview.jpg",
+        "sha256": "abf6892c399c7c76e51e0980bcbb69ebf89e51945ae8c903fce8b25923aaea83",
+        "width": 600,
+        "height": 600,
+        "usageStatus": "local-source-preview"
+      },
+      "sourceAssociationStatus": "source-stated",
+      "reuseTermsStatus": "unknown",
+      "structuredDataImageStatus": "withheld"
+    },
+    {
+      "id": "5da0062b-6a33-49c7-bc7f-cabe0250a2fb",
+      "slug": "priyashah",
+      "name": "Priya Shah",
+      "sourcePageUrl": "https://www.smilevalleypediatricdentistry.com/meet-dr-priya-shah",
+      "sourceAssetUrl": "https://www.smilevalleypediatricdentistry.com/wp-content/uploads/2023/12/dr-priya.jpg",
+      "sourceAssetSha256": "690e5b8430c5618e864d75befedc0b8d53fbdbc3c7bfc2769ef30f51d2faa6fb",
+      "sourceAssetDimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "retrievedOn": "2026-12-30",
+      "localDelivery": {
+        "path": "/images/providers/washington-dc-pediatric-dentists/priyashah-source-preview.jpg",
+        "sha256": "690e5b8430c5618e864d75befedc0b8d53fbdbc3c7bfc2769ef30f51d2faa6fb",
+        "width": 600,
+        "height": 600,
+        "usageStatus": "local-source-preview"
+      },
+      "sourceAssociationStatus": "source-stated",
+      "reuseTermsStatus": "unknown",
+      "structuredDataImageStatus": "withheld"
+    },
+    {
+      "id": "5ffd2056-43ab-4253-a7e1-afed2a4c5357",
+      "slug": "jerrycasper",
+      "name": "Jerry Casper",
+      "sourcePageUrl": "https://www.pediatricdentaldc.com/our-doctors/dr-jerry-casper",
+      "sourceAssetUrl": "https://www.pediatricdentaldc.com/wp-content/uploads/2024/08/dr.jerry_big_img.jpg",
+      "sourceAssetSha256": "73f42640ce0fc1f58aef5439b7a9c97b99e86e874e25ab0b66c61cd6e91dde9b",
+      "sourceAssetDimensions": {
+        "width": 950,
+        "height": 650
+      },
+      "retrievedOn": "2026-12-30",
+      "localDelivery": {
+        "path": "/images/providers/washington-dc-pediatric-dentists/jerrycasper-source-preview.jpg",
+        "sha256": "73f42640ce0fc1f58aef5439b7a9c97b99e86e874e25ab0b66c61cd6e91dde9b",
+        "width": 950,
+        "height": 650,
+        "usageStatus": "local-source-preview"
+      },
+      "sourceAssociationStatus": "source-stated",
+      "reuseTermsStatus": "unknown",
+      "structuredDataImageStatus": "withheld"
+    },
+    {
+      "id": "9ea63a64-2a18-4d91-8ee4-040afc082717",
+      "slug": "charliecoulter",
+      "name": "Charlie Coulter",
+      "sourcePageUrl": "https://www.pediatricdentaldc.com/our-doctors/dr-charlie-coulter",
+      "sourceAssetUrl": "https://www.pediatricdentaldc.com/wp-content/uploads/2024/08/Dr.-Charlie-Coulter-Headshot.jpg",
+      "sourceAssetSha256": "1ef429a14d83c0586f500292ed6c741b27394c6e5c33eb7aaa4b809e38da66fa",
+      "sourceAssetDimensions": {
+        "width": 1000,
+        "height": 1000
+      },
+      "retrievedOn": "2026-12-30",
+      "localDelivery": {
+        "path": "/images/providers/washington-dc-pediatric-dentists/charliecoulter-source-preview.jpg",
+        "sha256": "1ef429a14d83c0586f500292ed6c741b27394c6e5c33eb7aaa4b809e38da66fa",
+        "width": 1000,
+        "height": 1000,
+        "usageStatus": "local-source-preview"
+      },
+      "sourceAssociationStatus": "source-stated",
+      "reuseTermsStatus": "unknown",
+      "structuredDataImageStatus": "withheld"
+    },
+    {
+      "id": "ac942995-ef73-40f5-a563-b7fa2767f06a",
+      "slug": "symajidi",
+      "name": "Sy Majidi",
+      "sourcePageUrl": "https://capitolhillpediatric.dentist/meet-our-doctor/",
+      "sourceAssetUrl": "https://capitolhillpediatric.dentist/wp-content/uploads/2017/01/Sy-Majidi-DDS-Washington-DC-Pediatric-Dentist.jpg",
+      "sourceAssetSha256": "1abca2a481e4a8dd858d8832e50cd641c17b3757fb844ada035ba2577c4990b3",
+      "sourceAssetDimensions": {
+        "width": 254,
+        "height": 317
+      },
+      "retrievedOn": "2026-12-30",
+      "localDelivery": {
+        "path": "/images/providers/washington-dc-pediatric-dentists/symajidi-source-preview.jpg",
+        "sha256": "1abca2a481e4a8dd858d8832e50cd641c17b3757fb844ada035ba2577c4990b3",
+        "width": 254,
+        "height": 317,
+        "usageStatus": "local-source-preview"
+      },
+      "sourceAssociationStatus": "source-stated",
+      "reuseTermsStatus": "unknown",
+      "structuredDataImageStatus": "withheld"
+    },
+    {
+      "id": "b56d1dbd-64cc-41d1-9292-02f263ed4f6f",
+      "slug": "reeyaboolchandani",
+      "name": "Reeya Boolchandani",
+      "sourcePageUrl": "https://capitolhillpediatric.dentist/meet-our-doctor/",
+      "sourceAssetUrl": "https://capitolhillpediatric.dentist/wp-content/uploads/2021/06/RB.Headshot.2021_resize_240.jpg",
+      "sourceAssetSha256": "3c92723247c05d270ce500c6a4c9f10782dcc3cb4d3abd1e51880f80e8c62433",
+      "sourceAssetDimensions": {
+        "width": 240,
+        "height": 368
+      },
+      "retrievedOn": "2026-12-30",
+      "localDelivery": {
+        "path": "/images/providers/washington-dc-pediatric-dentists/reeyaboolchandani-source-preview.jpg",
+        "sha256": "3c92723247c05d270ce500c6a4c9f10782dcc3cb4d3abd1e51880f80e8c62433",
+        "width": 240,
+        "height": 368,
+        "usageStatus": "local-source-preview"
+      },
+      "sourceAssociationStatus": "source-stated",
+      "reuseTermsStatus": "unknown",
+      "structuredDataImageStatus": "withheld"
+    }
+  ]
+}
