@@ -1,0 +1,372 @@
+{
+  "schemaVersion": "1.0.0",
+  "directorySlug": "miami-city-pediatricians",
+  "title": "Florida MQA license and board-claim evidence",
+  "observedOn": "2026-12-29",
+  "basePacketCommit": "b908d6214948ba7767ba27bd9724af97e1ee1a5d",
+  "method": "Read-only checks of the Florida Department of Health MQA license-verification print records and practitioner profiles. The license pages report Data As Of 2026-12-29. Match status distinguishes an official record lookup from attributing that record to this directory profile. Board certification is separate from state licensure.",
+  "limitations": [
+    "The official American Board of Pediatrics name-verification interface did not return name-specific results through the available read-only retrieval channel. Current ABP status is not asserted.",
+    "For Sarah Lawand and Paul Anthony Madera, FAAP is listed by the practice source, but it does not establish current ABP certification. The ABP states that AAP and ABP are separate and that AAP does not certify pediatricians.",
+    "The MQA practitioner profile's specialty-certification field is recorded as an MQA-profile statement, not as an independent ABP result.",
+    "All application profiles remain unclaimed, pending human review, and non-indexable."
+  ],
+  "providers": [
+    {
+      "id": "sarah-lawand",
+      "name": "Sarah Lawand",
+      "license": {
+        "type": "MD",
+        "number": "ME141514",
+        "status": "Clear/Active",
+        "expiresOn": "2027-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "3201 North Miami Avenue, Suite 107, Miami, FL 33127",
+        "matchStatus": "supported",
+        "matchBasis": "Exact name and MD license; MQA address of record matches the Pediatric Associates Midtown office source.",
+        "sourceId": "fl-mqa-me141514-license-20261229"
+      },
+      "boardCertification": {
+        "practiceClaim": "The practice profile lists FAAP.",
+        "mqaProfileStatement": "The MQA profile says no specialty-board certifications recognized by the Florida board are held.",
+        "abpStatus": "not independently verified",
+        "sourceIds": [
+          "fl-mqa-me141514-profile-20261229",
+          "abp-verification-certification-20261229",
+          "abp-aap-difference-20261229"
+        ]
+      }
+    },
+    {
+      "id": "paul-anthony-madera",
+      "name": "Paul Anthony Madera",
+      "license": {
+        "type": "MD",
+        "number": "ME137178",
+        "status": "Clear/Active",
+        "expiresOn": "2028-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "3201 N Miami Ave, Ste 107, Miami, FL 33127",
+        "matchStatus": "supported",
+        "matchBasis": "Exact name and MD license; MQA address of record matches the Pediatric Associates Midtown office source.",
+        "sourceId": "fl-mqa-me137178-license-20261229"
+      },
+      "boardCertification": {
+        "practiceClaim": "The practice profile lists FAAP.",
+        "mqaProfileStatement": "The MQA profile says no specialty-board certifications recognized by the Florida board are held.",
+        "abpStatus": "not independently verified",
+        "sourceIds": [
+          "fl-mqa-me137178-profile-20261229",
+          "abp-verification-certification-20261229",
+          "abp-aap-difference-20261229"
+        ]
+      }
+    },
+    {
+      "id": "isidro-a-lopez",
+      "name": "Isidro A. Lopez",
+      "license": {
+        "type": "MD",
+        "number": "ME64040",
+        "status": "Clear/Active",
+        "expiresOn": "2029-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "1495 NW 20th St, Miami, FL 33142",
+        "matchStatus": "supported",
+        "matchBasis": "Exact name including middle initial, MD license, and MQA address of record matching the Healthy Children office source.",
+        "sourceId": "fl-mqa-me64040-license-20261229"
+      },
+      "boardCertification": {
+        "mqaProfileStatement": "The MQA profile lists American Board of Pediatrics — Pediatrics.",
+        "abpStatus": "not independently verified",
+        "sourceIds": [
+          "fl-mqa-me64040-profile-20261229",
+          "abp-verification-certification-20261229"
+        ]
+      }
+    },
+    {
+      "id": "rene-l-lopez-guerrero",
+      "name": "Rene L Lopez-Guerrero",
+      "license": {
+        "type": "MD",
+        "number": "ME49266",
+        "status": "Clear/Active",
+        "expiresOn": "2029-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "3445 NW 7th Street, Miami, FL 33125",
+        "matchStatus": "supported",
+        "matchBasis": "MQA full name expands the source's middle initial to Luis; MD license and MQA address of record match the Nicklaus Allapattah sources.",
+        "sourceId": "fl-mqa-me49266-license-20261229"
+      },
+      "boardCertification": {
+        "practiceClaim": "The Nicklaus profile lists FAAP.",
+        "mqaProfileStatement": "The MQA profile lists American Board of Pediatrics — Pediatrics.",
+        "abpStatus": "not independently verified",
+        "sourceIds": [
+          "fl-mqa-me49266-profile-20261229",
+          "abp-verification-certification-20261229",
+          "abp-aap-difference-20261229"
+        ]
+      }
+    },
+    {
+      "id": "alicia-german-dihmes",
+      "name": "Alicia German Dihmes",
+      "license": {
+        "type": "MD",
+        "number": "ME170585",
+        "status": "Clear/Active",
+        "expiresOn": "2027-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "3100 SW 62nd Avenue, Miami, FL 33155",
+        "matchStatus": "unresolved",
+        "matchBasis": "The exact name and Universidad Iberoamericana education match, but the MQA address differs from the Nicklaus Allapattah office and the MQA profile says no graduate medical education was completed while Nicklaus lists a residency.",
+        "sourceId": "fl-mqa-me170585-license-20261229"
+      },
+      "identityConflict": "Do not attribute this active same-name MQA record to the Nicklaus profile as confirmed until the address and postgraduate-training discrepancy is resolved.",
+      "boardCertification": {
+        "mqaProfileStatement": "The MQA profile says no specialty-board certifications recognized by the Florida board are held.",
+        "abpStatus": "no provider or practice board-certification claim found; no ABP lookup attempted"
+      },
+      "sourceIds": [
+        "fl-mqa-me170585-profile-20261229",
+        "nicklaus-allapattah-location",
+        "alicia-german-dihmes-profile"
+      ]
+    },
+    {
+      "id": "carly-rose-brand-levine",
+      "name": "Carly Rose Brand Levine",
+      "license": {
+        "type": "MD",
+        "number": "ME140575",
+        "status": "Clear/Active",
+        "expiresOn": "2029-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "1150 NW 14 Street, Suite 410, Miami, FL 33136",
+        "matchStatus": "supported",
+        "matchBasis": "Exact name and MD license; MQA address of record matches the UHealth source office.",
+        "sourceId": "fl-mqa-me140575-license-20261229"
+      }
+    },
+    {
+      "id": "oneith-o-cadiz",
+      "name": "Oneith O. Cadiz",
+      "license": {
+        "type": "MD",
+        "number": "ME105860",
+        "status": "Clear/Active",
+        "expiresOn": "2028-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "1150 NW 14th Street, Suite 410, Miami, FL 33136",
+        "matchStatus": "supported",
+        "matchBasis": "MQA full name expands the source's middle initial to Ophelia; MD license and MQA address of record match the UHealth source office.",
+        "sourceId": "fl-mqa-me105860-license-20261229"
+      }
+    },
+    {
+      "id": "lourdes-q-forster",
+      "name": "Lourdes Q. Forster",
+      "license": {
+        "type": "MD",
+        "number": "ME70552",
+        "status": "Clear/Active",
+        "expiresOn": "2029-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "1150 NW 14th Street, Suite 410, Miami, FL 33136",
+        "matchStatus": "supported",
+        "matchBasis": "MQA full name expands the source's middle initial to Quintana; MD license and MQA address of record match the UHealth source office.",
+        "sourceId": "fl-mqa-me70552-license-20261229"
+      },
+      "boardCertification": {
+        "mqaProfileStatement": "The MQA profile lists American Board of Pediatrics — Pediatrics.",
+        "abpStatus": "not independently verified",
+        "sourceIds": [
+          "fl-mqa-me70552-profile-20261229",
+          "abp-verification-certification-20261229"
+        ]
+      }
+    },
+    {
+      "id": "kendra-van-kirk",
+      "name": "Kendra Van Kirk",
+      "license": {
+        "type": "MD",
+        "number": "ME131822",
+        "status": "Clear/Active",
+        "expiresOn": "2029-01-31",
+        "dataAsOf": "2026-12-29",
+        "mqaAddressOfRecord": "Jackson Memorial Hospital, 1611 NW 12th Avenue, Miami, FL 33136",
+        "matchStatus": "supported-with-location-note",
+        "matchBasis": "MQA full name supplies Michelle and its education lists Howard University, matching the UHealth profile; the MQA address of record is not the UHealth office address.",
+        "sourceId": "fl-mqa-me131822-license-20261229"
+      },
+      "mqaProfileLimitation": "The MQA profile warns that the practitioner has not verified its contents and says postgraduate-training and specialty-certification information were not provided. This does not change the official license status."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fl-mqa-me141514-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=142474&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "confirmed",
+      "note": "Sarah Lawand, MD, ME141514; Clear/Active; expires 2027-01-31; Data As Of 2026-12-29. Address of record matches the Pediatric Associates Midtown source."
+    },
+    {
+      "id": "fl-mqa-me141514-profile-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/PractitionerProfilePrintFriendly?LicInd=142474&ProCde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "MQA profile specialty-certification field says no specialty-board certifications recognized by the Florida board are held. This is not an ABP name-search result."
+    },
+    {
+      "id": "fl-mqa-me137178-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=138611&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "confirmed",
+      "note": "Paul Anthony Madera, MD, ME137178; Clear/Active; expires 2028-01-31; Data As Of 2026-12-29. Address of record matches the Pediatric Associates Midtown source."
+    },
+    {
+      "id": "fl-mqa-me137178-profile-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/PractitionerProfilePrintFriendly?LicInd=138611&ProCde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "MQA profile specialty-certification field says no specialty-board certifications recognized by the Florida board are held. This is not an ABP name-search result."
+    },
+    {
+      "id": "fl-mqa-me64040-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=54935&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "confirmed",
+      "note": "Isidro A. Lopez, MD, ME64040; Clear/Active; expires 2029-01-31; Data As Of 2026-12-29. Name and address of record match the Healthy Children source."
+    },
+    {
+      "id": "fl-mqa-me64040-profile-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/PractitionerProfilePrintFriendly?LicInd=54935&ProCde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "MQA profile lists American Board of Pediatrics — Pediatrics. Current ABP status was not independently verified."
+    },
+    {
+      "id": "fl-mqa-me49266-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=40857&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "confirmed",
+      "note": "MQA licensee RENE LUIS LOPEZ-GUERRERO, MD, ME49266; Clear/Active; expires 2029-01-31; Data As Of 2026-12-29. The full middle name expands the source's initial; address of record matches Nicklaus Allapattah."
+    },
+    {
+      "id": "fl-mqa-me49266-profile-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/PractitionerProfilePrintFriendly?LicInd=40857&ProCde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "MQA profile lists American Board of Pediatrics — Pediatrics. Current ABP status was not independently verified."
+    },
+    {
+      "id": "fl-mqa-me170585-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=176517&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "unresolved",
+      "note": "Exact-name Alicia German Dihmes MD record ME170585 is Clear/Active through 2027-01-31, Data As Of 2026-12-29. The address of record differs from the Nicklaus office; the linked MQA profile also conflicts with the Nicklaus residency statement. Do not attribute this same-name record as confirmed until identity is resolved."
+    },
+    {
+      "id": "fl-mqa-me170585-profile-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/PractitionerProfilePrintFriendly?LicInd=176517&ProCde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "conflict",
+      "note": "Exact name and Universidad Iberoamericana education match the Nicklaus profile, but the MQA page says no graduate medical education was completed while the Nicklaus profile lists residency. The MQA address of record also differs from Nicklaus Allapattah."
+    },
+    {
+      "id": "fl-mqa-me140575-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=142261&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "confirmed",
+      "note": "Carly Rose Brand Levine, MD, ME140575; Clear/Active; expires 2029-01-31; Data As Of 2026-12-29. Address of record matches the UHealth office source."
+    },
+    {
+      "id": "fl-mqa-me105860-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=103885&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "confirmed",
+      "note": "MQA licensee ONEITH OPHELIA CADIZ, MD, ME105860; Clear/Active; expires 2028-01-31; Data As Of 2026-12-29. The full middle name expands the source's initial; address of record matches the UHealth office source."
+    },
+    {
+      "id": "fl-mqa-me70552-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=61427&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "confirmed",
+      "note": "MQA licensee LOURDES QUINTANA FORSTER, MD, ME70552; Clear/Active; expires 2029-01-31; Data As Of 2026-12-29. The full middle name expands the source's initial; address of record matches the UHealth office source."
+    },
+    {
+      "id": "fl-mqa-me70552-profile-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/PractitionerProfilePrintFriendly?LicInd=61427&ProCde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "MQA profile lists American Board of Pediatrics — Pediatrics. Current ABP status was not independently verified."
+    },
+    {
+      "id": "fl-mqa-me131822-license-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/LicenseVerificationPractitionerPrintFriendly?HasArnpAprnRelationship=False&LicInd=131677&Procde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "confirmed",
+      "note": "Kendra Michelle Van Kirk, MD, ME131822; Clear/Active; expires 2029-01-31; Data As Of 2026-12-29. The full name and Howard University education match UHealth; the address of record is Jackson Memorial Hospital, not the UHealth office."
+    },
+    {
+      "id": "fl-mqa-me131822-profile-20261229",
+      "type": "government-license-lookup",
+      "publisher": "Florida Department of Health, MQA",
+      "url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/PractitionerProfilePrintFriendly?LicInd=131677&ProCde=1501",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "unresolved",
+      "note": "The MQA profile says the practitioner has not verified its contents and did not provide mandatory postgraduate-training or specialty-certification information."
+    },
+    {
+      "id": "abp-verification-certification-20261229",
+      "type": "professional-board",
+      "publisher": "American Board of Pediatrics",
+      "url": "https://www.abp.org/verification-certification",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "unresolved",
+      "note": "The official name-search interface did not return name-specific certification results through the available read-only retrieval channel; no current status is asserted."
+    },
+    {
+      "id": "abp-aap-difference-20261229",
+      "type": "professional-board",
+      "publisher": "American Board of Pediatrics",
+      "url": "https://www.abp.org/faq/what-difference-between-american-board-pediatrics-abp-and-american-academy-pediatrics-aap",
+      "retrievedOn": "2026-12-29",
+      "verificationStatus": "source-stated",
+      "note": "ABP says it and AAP are separate organizations, AAP does not certify pediatricians, and initial board certification is required to become an AAP fellow. FAAP alone does not establish current ABP status."
+    }
+  ]
+}
