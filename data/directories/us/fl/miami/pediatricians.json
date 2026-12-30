@@ -10,7 +10,7 @@
       "country": "US",
       "postalCodes": []
     },
-    "scopeNote": "This pilot includes nine providers named by four official practice or health-system sources. Their listed office addresses were located with the Census Geocoder and point-tested against the City of Miami boundary layer; only the address points, not whole ZIP codes, were used for city inclusion. The recorded lastVerified date means source retrieval and boundary screening only, not independent credential verification. Miami-Dade County outside City limits and the wider metro are excluded. This is neither a complete roster nor a quality ranking. All clinician and practice claims remain source-stated, all profiles are unclaimed and pending human review, no independent Florida license or board lookup was completed, source-listed office numbers were not call-tested, and no archived phone history was reviewed.",
+    "scopeNote": "This pilot includes nine providers named by four official practice or health-system sources. Their listed office addresses were located with the Census Geocoder and point-tested against the City of Miami boundary layer; only address points, not whole ZIP codes, were used for city inclusion. The Florida MQA license evidence is documented separately in pediatricians-license-evidence-2026-12-29.json: nine MD records selected by exact or expanded names were retrieved on 2026-12-29 and all display Clear/Active, but Alicia German Dihmes's identity match remains unresolved because the MQA address differs and the MQA postgraduate-training field conflicts with the Nicklaus profile. The three MQA profile entries naming American Board of Pediatrics are not direct ABP verification; Sarah Lawand and Paul Anthony Madera's FAAP suffixes also do not establish current ABP status. All profiles remain unclaimed, pending human review and non-indexable. Miami-Dade County outside City limits and the wider South Florida metro are excluded. This is neither a complete roster nor a quality ranking. Source-listed office numbers were not call-tested, and no archived phone history was reviewed.",
     "socialSignalPolicy": "Ratings, reviews, social media popularity, advertising placement and appointment availability are not used to rank or imply care quality.",
     "reviewStatus": "pending-human-review",
     "status": "published",
@@ -32,7 +32,7 @@
       "social popularity",
       "appointment availability"
     ],
-    "licenseMethod": "No Florida Department of Health license lookup or independent board-certification check was performed. Claims remain source-stated; each provider licenseLookupStatus is pending."
+    "licenseMethod": "The dated Florida MQA license-check evidence is in pediatricians-license-evidence-2026-12-29.json. All nine selected MQA MD records display Clear/Active as of 2026-12-29. Eight identity matches are supported by exact/expanded name plus matching practice or education details; Alicia German Dihmes remains unresolved because of an address difference and conflicting postgraduate-training information. Direct ABP status remains unresolved for the five provider/source claims; state licensure and board certification are separate. Human review, claim, and indexing states are unchanged."
   },
   "locations": [
     {
@@ -179,7 +179,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -277,7 +277,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -375,7 +375,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -471,7 +471,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -563,7 +563,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -641,7 +641,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -719,7 +719,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -799,7 +799,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -878,7 +878,7 @@
         "status": "source-stated",
         "reviewStatus": "pending-human-review",
         "researchedOn": "2026-12-29",
-        "licenseLookupStatus": "pending"
+      "licenseLookupStatus": "completed"
       },
       "profileSections": [
         {
@@ -936,7 +936,7 @@
       "url": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians/sarah-lawand-md",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Named profile and portrait visually checked. It lists MD, FAAP, pediatrician, English and Spanish, Nicklaus Children's Hospital residency (2016–2019), and a self-described approach involving active listening, empathy and humor. No current license or board registry lookup was performed."
+      "note": "Named profile and portrait visually checked. It lists MD, FAAP, pediatrician, English and Spanish, Nicklaus Children's Hospital residency (2016–2019), and a self-described approach involving active listening, empathy and humor. The current Florida license record and unresolved board-certification context are documented in pediatricians-license-evidence-2026-12-29.json."
     },
     {
       "id": "paul-madera-profile",
@@ -945,7 +945,7 @@
       "url": "https://www.pediatricassociates.com/pediatric-office/miami-fl-midtown/pediatricians/paul-anthony-madera-md-faap",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Named profile and portrait visually checked. It lists MD, FAAP, English and Spanish, Boston University medical training (2011–2015), Nicklaus Children's Hospital residency (2015–2018), and personal Q&A details. No current license or board registry lookup was performed."
+      "note": "Named profile and portrait visually checked. It lists MD, FAAP, English and Spanish, Boston University medical training (2011–2015), Nicklaus Children's Hospital residency (2015–2018), and personal Q&A details. The current Florida license record and unresolved board-certification context are documented in pediatricians-license-evidence-2026-12-29.json."
     },
     {
       "id": "healthy-children-miami-office",
@@ -963,7 +963,7 @@
       "url": "https://healthychildrenfl.com/pediatricians/#dr-isidro-lopez",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Named profile and individual portrait visually checked. The practice describes Lopez as its founder, lists his University of Puerto Rico medical degree (1989), pediatric residency at Nicklaus Children's, and says he opened the Allapattah office in 1997. The source image has empty alt text; the implementation supplies a descriptive alt. No current license lookup was performed."
+      "note": "Named profile and individual portrait visually checked. The practice describes Lopez as its founder, lists his University of Puerto Rico medical degree (1989), pediatric residency at Nicklaus Children's, and says he opened the Allapattah office in 1997. The source image has empty alt text; the implementation supplies a descriptive alt. Current Florida license evidence and the MQA-reported, not ABP-confirmed specialty entry are documented in pediatricians-license-evidence-2026-12-29.json."
     },
     {
       "id": "nicklaus-allapattah-location",
@@ -981,7 +981,7 @@
       "url": "https://clinicians.nicklauschildrens.org/provider/rene-l-lopez-guerrero/2589743",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Named profile and portrait visually checked. It identifies a pediatrician and lists infant/child/adolescent care, English/Spanish/French/Italian, chemistry, MBA and medical education, pediatric/adolescent-medicine training, and interests in nutrition, immunizations, allergies and asthma control. No current license lookup was performed."
+      "note": "Named profile and portrait visually checked. It identifies a pediatrician and lists infant/child/adolescent care, English/Spanish/French/Italian, chemistry, MBA and medical education, pediatric/adolescent-medicine training, and interests in nutrition, immunizations, allergies and asthma control. Current Florida license evidence and the MQA-reported, not ABP-confirmed specialty entry are documented in pediatricians-license-evidence-2026-12-29.json."
     },
     {
       "id": "alicia-german-dihmes-profile",
@@ -990,7 +990,7 @@
       "url": "https://clinicians.nicklauschildrens.org/provider/alicia-german-dihmes/5854839",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Named profile and portrait visually checked. It identifies a pediatrician and lists infant/child/adolescent care, English/Spanish, research-focused medical training, residency at Nicklaus Children's, and interests in lactation support, obesity and community health advocacy. No current license lookup was performed."
+      "note": "Named profile and portrait visually checked. It identifies a pediatrician and lists infant/child/adolescent care, English/Spanish, research-focused medical training, residency at Nicklaus Children's, and interests in lactation support, obesity and community health advocacy. Current Florida license evidence and the unresolved identity/education conflict are documented in pediatricians-license-evidence-2026-12-29.json."
     },
     {
       "id": "uhealth-pediatrics-roster",
@@ -1008,7 +1008,7 @@
       "url": "https://doctors.umiamihealth.org/provider/carly-rose-brand-levine/1590258",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Lists Pediatrics and the source-stated Miami office at 1150 NW 14 ST, Suite 410. Profile lists UMiami/Jackson pediatric residency (2019–2020) and University of Miami Miller medical education (2016). No current license lookup was performed."
+      "note": "Lists Pediatrics and the source-stated Miami office at 1150 NW 14 ST, Suite 410. Profile lists UMiami/Jackson pediatric residency (2019–2020) and University of Miami Miller medical education (2016). Current Florida license evidence is documented in pediatricians-license-evidence-2026-12-29.json."
     },
     {
       "id": "oneith-cadiz-profile",
@@ -1017,7 +1017,7 @@
       "url": "https://doctors.umiamihealth.org/provider/oneith-o-cadiz/525882",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Lists Pediatrics, English, newborn-through-adolescent care, and the source-stated Miami office at 1150 NW 14 ST, Suite 410; education includes USF medical school (2006) and pediatric residency (2010). No current license lookup was performed."
+      "note": "Lists Pediatrics, English, newborn-through-adolescent care, and the source-stated Miami office at 1150 NW 14 ST, Suite 410; education includes USF medical school (2006) and pediatric residency (2010). Current Florida license evidence is documented in pediatricians-license-evidence-2026-12-29.json."
     },
     {
       "id": "lourdes-forster-profile",
@@ -1026,7 +1026,7 @@
       "url": "https://doctors.umiamihealth.org/provider/lourdes-q-forster/525384",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Lists Pediatrics, English/Spanish, the source-stated Miami office at 1150 NW 14 ST, Suite 410, Tulane medical education (1993), UMiami/Jackson residency (1996–1997), and source-stated interests in breastfeeding promotion, nutrition and family-centered care. No current license lookup was performed."
+      "note": "Lists Pediatrics, English/Spanish, the source-stated Miami office at 1150 NW 14 ST, Suite 410, Tulane medical education (1993), UMiami/Jackson residency (1996–1997), and source-stated interests in breastfeeding promotion, nutrition and family-centered care. Current Florida license evidence and the MQA-reported, not ABP-confirmed specialty entry are documented in pediatricians-license-evidence-2026-12-29.json."
     },
     {
       "id": "kendra-van-kirk-profile",
@@ -1035,7 +1035,7 @@
       "url": "https://doctors.umiamihealth.org/provider/kendra-michelle-van-kirk/524900",
       "retrievedOn": "2026-12-29",
       "verificationStatus": "source-stated",
-      "note": "Lists Internal Medicine and Pediatrics, English, newborn-through-adult care, and the source-stated Miami office at 1150 NW 14 ST, Suite 411; education includes Howard University medical school (2013) and UMiami/Jackson pediatric residency (2017). This is a dual-specialty physician, not a pediatrics-only claim. No current license lookup was performed."
+      "note": "Lists Internal Medicine and Pediatrics, English, newborn-through-adult care, and the source-stated Miami office at 1150 NW 14 ST, Suite 411; education includes Howard University medical school (2013) and UMiami/Jackson pediatric residency (2017). This is a dual-specialty physician, not a pediatrics-only claim. Current Florida license evidence and MQA profile limitations are documented in pediatricians-license-evidence-2026-12-29.json."
     }
   ]
 }
