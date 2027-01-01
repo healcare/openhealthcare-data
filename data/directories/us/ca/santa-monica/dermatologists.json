@@ -1,0 +1,904 @@
+{
+  "schemaVersion": "1.2.0",
+  "directory": {
+    "slug": "santa-monica-dermatologists",
+    "title": "Dermatologists in Santa Monica, California",
+    "description": "Meet a story-first sample of nine dermatologists named on practice or institutional pages that list Santa Monica offices. Explore source-linked biographies and personal interests; this is not a complete roster, ranking, or endorsement.",
+    "geography": {
+      "city": "Santa Monica",
+      "state": "CA",
+      "country": "US",
+      "postalCodes": [
+        "90404"
+      ]
+    },
+    "scopeNote": "Practice contact is kept separate from provider-specific records. The Pure Dermatology page states that its parking entrance is on 20th Street, parking cannot be validated, and limited metered street parking may be available. This is a practice statement, not an accessibility audit; building access details were not checked.",
+    "lastVerified": "2027-01-01",
+    "lastVerifiedMeaning": "Source research date only; not credential, identity, photo-rights, accessibility, or appointment verification.",
+    "reviewStatus": "pending-human-review",
+    "status": "published",
+    "indexable": false,
+    "claimStatus": "unclaimed",
+    "selectionMethod": {
+      "includedWhen": [
+        "A first-party practice or institutional source names the clinician and states a Santa Monica patient office or practice affiliation.",
+        "The public biography supports a specific professional story or personal interest that can be presented without implying clinical quality."
+      ],
+      "notUsedAsRankingFactors": [
+        "Story length, personal interests, school names, source-stated titles, awards, ratings, and popularity were not used to rank clinicians.",
+        "This sample is not a complete local roster, endorsement, or measure of care quality."
+      ],
+      "licenseMethod": "No California license lookup or independent board-status check was completed. Appointment capacity, insurance, referral requirements, and physical accessibility remain unverified."
+    }
+  },
+  "importContract": {
+    "mode": "create-new-directory",
+    "scope": "Nine narrative-first dermatologist records across four Santa Monica practices, imported from the local review candidate.",
+    "entityIdentity": "Public provider IDs use canonical slugs; permanent application UUID mappings stay in the app-side receipt.",
+    "implementationTarget": "preview-only",
+    "deploymentAuthorized": false,
+    "indexingAuthorized": false,
+    "preserveExistingDirectories": true
+  },
+  "locations": [
+    {
+      "id": "pure-dermatology-santa-monica",
+      "name": "Pure Dermatology and Skin Surgery Center",
+      "address": {
+        "line1": "2001 Santa Monica Boulevard",
+        "line2": "Suite 480W",
+        "city": "Santa Monica",
+        "state": "CA",
+        "postalCode": "90404",
+        "country": "US"
+      },
+      "phone": "+1-310-954-9501",
+      "contactStatus": "source-published-not-called",
+      "sourceIds": [
+        "pure-contact-20270101"
+      ]
+    },
+    {
+      "id": "providence-shim-office",
+      "name": "Providence office listed for Elisabeth K. Shim",
+      "address": {
+        "line1": "1301 20th Street",
+        "line2": "Suite 570",
+        "city": "Santa Monica",
+        "state": "CA",
+        "postalCode": "90404",
+        "country": "US"
+      },
+      "phone": "+1-310-315-0171",
+      "contactStatus": "source-published-not-called",
+      "sourceIds": [
+        "providence-shim-20270101"
+      ]
+    },
+    {
+      "id": "batra-dermatology-santa-monica",
+      "name": "Batra Dermatology",
+      "address": {
+        "line1": "2216 Santa Monica Boulevard",
+        "line2": "Suite 101",
+        "city": "Santa Monica",
+        "state": "CA",
+        "postalCode": "90404",
+        "country": "US"
+      },
+      "phone": "+1-310-829-9099",
+      "contactStatus": "source-published-not-called",
+      "sourceIds": [
+        "batra-profile-20270101"
+      ]
+    },
+    {
+      "id": "smdg-santa-monica",
+      "name": "Santa Monica Dermatology Group",
+      "address": {
+        "line1": "2001 Santa Monica Boulevard",
+        "city": "Santa Monica",
+        "state": "CA",
+        "postalCode": "90404",
+        "country": "US"
+      },
+      "phone": "+1-310-829-4484",
+      "contactStatus": "source-published-not-called",
+      "sourceIds": [
+        "smdg-contact-20270101"
+      ]
+    }
+  ],
+  "providers": [
+    {
+      "id": "jasonlitak",
+      "canonicalPath": "jasonlitak",
+      "name": {
+        "display": "Jason R. Litak"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "smdg-santa-monica"
+      ],
+      "profileUrl": "https://openhealthcare.org/jasonlitak",
+      "portrait": null,
+      "sourceIds": [
+        "smdg-roster-20270101",
+        "smdg-contact-20270101"
+      ],
+      "story": "The group biography describes Jason R. Litak's Southern California roots, training at UC San Diego and UCLA, chief-resident service at Rush, and Mohs fellowship training. These are source-published career details, not comparative claims about outcomes.\n\nThe biography's Southern California roots provide a local thread in a career that also included Chicago training.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The group roster names this clinician and the practice contact page lists a Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The shared practice number is listed at directory level, not as a personal provider line.",
+          "sourceIds": [
+            "smdg-roster-20270101",
+            "smdg-contact-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "The biography's Southern California roots provide a local thread in a career that also included Chicago training.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The group biography describes a Southern California upbringing, UC San Diego and UCLA education, chief-resident service at Rush, and Mohs fellowship training.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The group page lists Jason R. Litak as a Santa Monica Dermatology Group physician.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The practice contact page lists its Santa Monica office and shared practice phone.",
+          "sourceIds": [
+            "smdg-contact-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "smdg-roster-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/jasonlitak-source-preview.webp; local SHA-256 eb0649d7407fe03d990c1ea53d2e3161728158ddcec1b430e7368db7b40bc036. The exact source asset is https://cdcssl.ibsrv.net/ibimg/smb/350x522_80/webmgr/1k/k/g/provider/litak-headshot-2022-optimized.jpg.webp?2bdd22608ffa4d634bcbcd8953175574. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    },
+    {
+      "id": "jeenaheir",
+      "canonicalPath": "jeenaheir",
+      "name": {
+        "display": "Jeena Heir"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "pure-dermatology-santa-monica"
+      ],
+      "profileUrl": "https://openhealthcare.org/jeenaheir",
+      "portrait": null,
+      "sourceIds": [
+        "pure-about-20270101",
+        "pure-contact-20270101"
+      ],
+      "story": "Pure Dermatology's biography describes Jeena Heir's path from Los Angeles through an accelerated medical program, a dermatology research fellowship, and residency in Chicago. This is a source-published history, not independent credential verification.\n\nPure Dermatology's biography lists painting and travel among Jeena Heir's interests.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The practice biography names Jeena Heir and notes a previous professional name; the practice contact page lists the Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The shared practice number is listed in the directory's practice-location section, not as a personal provider line.",
+          "sourceIds": [
+            "pure-about-20270101",
+            "pure-contact-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "Pure Dermatology's biography lists painting and travel among Jeena Heir's interests.",
+          "sourceIds": [
+            "pure-about-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The Pure Dermatology biography describes a Los Angeles background, an accelerated medical program, a dermatology research fellowship, and residency in Chicago.",
+          "sourceIds": [
+            "pure-about-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The Pure Dermatology biography lists painting and travel among Jeena Heir's interests and states that she previously practiced as Dr. Jeena Sandhu.",
+          "sourceIds": [
+            "pure-about-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Pure Dermatology's contact page lists the practice office at 2001 Santa Monica Boulevard, Suite 480W.",
+          "sourceIds": [
+            "pure-contact-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "pure-about-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/jeenaheir-source-preview.jpg; local SHA-256 db66b0f9b2271410519f991b477d42989eaceafabaf79b3acd141fbd70aa796d. The exact source asset is https://irp.cdn-website.com/82c72e9a/dms3rep/multi/opt/Dr.+Jeena+Sandhu-534h.jpg. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    },
+    {
+      "id": "parrishsadeghi",
+      "canonicalPath": "parrishsadeghi",
+      "name": {
+        "display": "Parrish Sadeghi"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "pure-dermatology-santa-monica"
+      ],
+      "profileUrl": "https://openhealthcare.org/parrishsadeghi",
+      "portrait": null,
+      "sourceIds": [
+        "pure-about-20270101",
+        "pure-contact-20270101",
+        "providence-sadeghi-20270101"
+      ],
+      "story": "Biographies for Parrish Sadeghi describe helping establish UCLA's first dermatology office in Santa Monica and later pursuing Mohs and reconstructive-surgery training. These are source-published career details, not confirmation of current appointments or credentials.\n\nBiographies for Parrish Sadeghi describe public skin-cancer education, including screenings and Walk with a Doc; the sources do not establish whether those activities continue today.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The source-stated profile lists a Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The shared practice number is listed in the directory's practice-location section, not as a personal provider line.",
+          "sourceIds": [
+            "providence-sadeghi-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "Biographies for Parrish Sadeghi describe public skin-cancer education, including screenings and Walk with a Doc; the sources do not establish whether those activities continue today.",
+          "sourceIds": [
+            "providence-sadeghi-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The biographies describe helping establish UCLA's first dermatology office in Santa Monica and later pursuing Mohs and reconstructive-surgery training.",
+          "sourceIds": [
+            "pure-about-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The Providence profile associates Parrish Sadeghi with the Santa Monica office at 2001 Santa Monica Boulevard, Suite 480W.",
+          "sourceIds": [
+            "providence-sadeghi-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The biographies describe public skin-cancer education, including screenings and Walk with a Doc, without establishing whether those activities continue today.",
+          "sourceIds": [
+            "providence-sadeghi-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "providence-sadeghi-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/parrishsadeghi-source-preview.jpg; local SHA-256 8073e0c3cf73456306a1160b2b8104e1bcd3a4e1a7343b0faafe1ea373188678. The exact source asset is https://cdn-images.kyruus.com/providermatch/phs/photos/orig/sadeghi-parrish-1275567927.jpg. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    },
+    {
+      "id": "adrianaschmidt",
+      "canonicalPath": "adrianaschmidt",
+      "name": {
+        "display": "Adriana N. Schmidt"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "smdg-santa-monica"
+      ],
+      "profileUrl": "https://openhealthcare.org/adrianaschmidt",
+      "portrait": null,
+      "sourceIds": [
+        "smdg-roster-20270101",
+        "smdg-contact-20270101"
+      ],
+      "story": "The group biography describes Adriana N. Schmidt's Los Angeles roots, Brown and Vanderbilt training, and a dermatology leadership role at St. John's Hospital. The current status of that hospital role was not independently confirmed.\n\nThe group biography describes Adriana N. Schmidt as a Los Angeles native; this is a source-stated background detail, not a ranking signal.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The group roster names this clinician and the practice contact page lists a Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The shared practice number is listed at directory level, not as a personal provider line.",
+          "sourceIds": [
+            "smdg-roster-20270101",
+            "smdg-contact-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "The group biography describes Adriana N. Schmidt as a Los Angeles native; this is a source-stated background detail, not a ranking signal.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The group biography describes Los Angeles roots, Brown and Vanderbilt training, and a dermatology leadership role at St. John's Hospital.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The group page lists Adriana N. Schmidt as a Santa Monica Dermatology Group physician.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The practice contact page lists its Santa Monica office and shared practice phone.",
+          "sourceIds": [
+            "smdg-contact-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "smdg-roster-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/adrianaschmidt-source-preview.webp; local SHA-256 0283baf02d1dac9384f1979ddc475c4b2a2ba87e652fd553f0204edc6bf19175. The exact source asset is https://cdcssl.ibsrv.net/ibimg/smb/350x522_80/webmgr/1k/k/g/profile.jpg.webp?b0a5010d2415c5a760e6909bd63ef230. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    },
+    {
+      "id": "elisabethshim",
+      "canonicalPath": "elisabethshim",
+      "name": {
+        "display": "Elisabeth K. Shim"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "providence-shim-office"
+      ],
+      "profileUrl": "https://openhealthcare.org/elisabethshim",
+      "portrait": null,
+      "sourceIds": [
+        "providence-shim-20270101"
+      ],
+      "story": "Providence's profile describes growing up in suburban Chicago, studying at Northwestern and Oxford, and practicing in Santa Monica and Pasadena. Those are statements on the institution's page, not independent verification of current clinical status.\n\nProvidence's profile says Elisabeth K. Shim enjoys cooking and travel.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The Providence profile lists a Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The office-associated number is listed at the directory level, not as a personal provider line.",
+          "sourceIds": [
+            "providence-shim-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "Providence's profile says Elisabeth K. Shim enjoys cooking and travel.",
+          "sourceIds": [
+            "providence-shim-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Providence's profile describes a Chicago upbringing, study at Northwestern and Oxford, and practice locations in Santa Monica and Pasadena.",
+          "sourceIds": [
+            "providence-shim-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Providence's profile says Elisabeth K. Shim enjoys cooking and travel.",
+          "sourceIds": [
+            "providence-shim-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Providence lists the Santa Monica office at 1301 20th Street, Suite 570, with an office-associated phone number.",
+          "sourceIds": [
+            "providence-shim-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "providence-shim-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/elisabethshim-source-preview.jpg; local SHA-256 bcab0a4fdab1485e00f86196c353cfd895d40757a14755ce12aac1401ef177c0. The exact source asset is https://cdn-images.kyruus.com/providermatch/phs/photos/orig/shim-elisabeth-1518013689.jpg. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    },
+    {
+      "id": "tiffanysierro",
+      "canonicalPath": "tiffanysierro",
+      "name": {
+        "display": "Tiffany J. Sierro"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "pure-dermatology-santa-monica"
+      ],
+      "profileUrl": "https://openhealthcare.org/tiffanysierro",
+      "portrait": null,
+      "sourceIds": [
+        "pure-about-20270101",
+        "pure-contact-20270101",
+        "providence-tiffany-20270101"
+      ],
+      "story": "Pure Dermatology's biography describes Tiffany J. Sierro's dermatology training in California and Texas. The pages list Tiffany with Pure Dermatology and a Santa Monica office; those are source statements, not independent confirmation of current practice details.\n\nThe biography lists baking, hiking, and travel among Tiffany J. Sierro's interests; its French-language statement is not treated as a promise of language access at the office.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The source-stated profile lists a Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The shared practice number is listed in the directory's practice-location section, not as a personal provider line.",
+          "sourceIds": [
+            "providence-tiffany-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "The biography lists baking, hiking, and travel among Tiffany J. Sierro's interests; its French-language statement is not treated as a promise of language access at the office.",
+          "sourceIds": [
+            "pure-about-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The practice biography describes dermatology training in California and Texas.",
+          "sourceIds": [
+            "pure-about-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The practice biography lists baking, hiking, and travel among Tiffany J. Sierro's interests; its French-language statement is not evidence that the office offers care in French.",
+          "sourceIds": [
+            "pure-about-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The Providence provider profile lists a Santa Monica office at 2001 Santa Monica Boulevard, Suite 480W.",
+          "sourceIds": [
+            "providence-tiffany-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "pure-about-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/tiffanysierro-source-preview.jpg; local SHA-256 fd3246a6733861021bc3e85b1cbfd952a7013ae5c85a6581bd8e3ed53164c50c. The exact source asset is https://irp.cdn-website.com/82c72e9a/dms3rep/multi/opt/Tiffany-Sierro-534h.jpg. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    },
+    {
+      "id": "laurenreager",
+      "canonicalPath": "laurenreager",
+      "name": {
+        "display": "Lauren L. Reager"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "smdg-santa-monica"
+      ],
+      "profileUrl": "https://openhealthcare.org/laurenreager",
+      "portrait": null,
+      "sourceIds": [
+        "smdg-roster-20270101",
+        "smdg-contact-20270101"
+      ],
+      "story": "The group biography describes Lauren L. Reager as a Santa Monica native and credits Reager with establishing the group in 1968. That is a historical source statement, not evidence of uninterrupted practice, current affiliation, or active licensure.\n\nThe source credits Lauren L. Reager with establishing the group in 1968; that founding detail is not a claim about continuous operation or current license status.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The group roster names this clinician and the practice contact page lists a Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The shared practice number is listed at directory level, not as a personal provider line.",
+          "sourceIds": [
+            "smdg-roster-20270101",
+            "smdg-contact-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "The source credits Lauren L. Reager with establishing the group in 1968; that founding detail is not a claim about continuous operation or current license status.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The group biography describes Lauren L. Reager as a Santa Monica native and says Reager established the group in 1968.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The group page lists Lauren L. Reager as a Santa Monica Dermatology Group physician.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The practice contact page lists its Santa Monica office and shared practice phone.",
+          "sourceIds": [
+            "smdg-contact-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "smdg-roster-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/laurenreager-source-preview.webp; local SHA-256 cc8c97785bd639ecd1ee652b07d8aa4c334f4c1c2249c12455ec709387351fa1. The exact source asset is https://cdcssl.ibsrv.net/ibimg/smb/350x522_80/webmgr/1k/k/g/provider/heatherleven-optmized.jpg.webp?a047e242c22b2649cf2682ab00c9f637. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    },
+    {
+      "id": "soniabatra",
+      "canonicalPath": "soniabatra",
+      "name": {
+        "display": "R. Sonia Batra"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "batra-dermatology-santa-monica"
+      ],
+      "profileUrl": "https://openhealthcare.org/soniabatra",
+      "portrait": null,
+      "sourceIds": [
+        "batra-profile-20270101"
+      ],
+      "story": "The practice biography describes R. Sonia Batra's return to a hometown practice and traces education through Harvard and Oxford followed by Stanford dermatology training. The page also describes former television hosting work; these are source statements, not current credential verification.\n\nThe same biography mentions two Havanese dogs; this personal detail is not a clinical claim.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The source-stated profile lists a Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The practice number is listed at the directory level, not as a personal provider line.",
+          "sourceIds": [
+            "batra-profile-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "The same biography mentions two Havanese dogs; this personal detail is not a clinical claim.",
+          "sourceIds": [
+            "batra-profile-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The Batra Dermatology profile describes R. Sonia Batra's practice in a hometown setting and describes Harvard, Oxford, and Stanford education/training.",
+          "sourceIds": [
+            "batra-profile-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The profile mentions two Havanese dogs and former television hosting work.",
+          "sourceIds": [
+            "batra-profile-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The profile lists the practice office at 2216 Santa Monica Boulevard, Suite 101, and a practice phone number.",
+          "sourceIds": [
+            "batra-profile-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "batra-profile-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/rsoniabatra-source-preview.webp; local SHA-256 d12efc2fd054a193bc793e5a693b89a145bc79c59ae4b4f96a7f5fdc50353d00. The exact source asset is https://sa1s3optim.patientpop.com/1536x/filters:format(webp)/assets/production/practices/2bf424a911acc27c93f7bd6b1eb3e319cc70b3ea/images/2734659.jpg. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    },
+    {
+      "id": "laurencutler",
+      "canonicalPath": "laurencutler",
+      "name": {
+        "display": "Lauren Cutler"
+      },
+      "credentials": [
+        "MD"
+      ],
+      "clinicianType": "dermatologist",
+      "specialties": [
+        "Dermatology"
+      ],
+      "locationIds": [
+        "smdg-santa-monica"
+      ],
+      "profileUrl": "https://openhealthcare.org/laurencutler",
+      "portrait": null,
+      "sourceIds": [
+        "smdg-roster-20270101",
+        "smdg-contact-20270101"
+      ],
+      "story": "The group biography describes Lauren Cutler's Los Angeles roots, training in New York, California, and Minnesota, and research interests in dermatologic technology. Its teledermatology discussion is not evidence that a specific telehealth service is currently available.\n\nThe biography lists Lauren Cutler's research interests in teledermatology and technology intended to improve access; this does not establish current telehealth services.",
+      "profileSections": [
+        {
+          "id": "before-arranging-care-20270101",
+          "heading": "Before arranging care",
+          "text": "The group roster names this clinician and the practice contact page lists a Santa Monica office. Current California licensure, plan-specific coverage, referral requirements, appointment capacity, and building accessibility have not been independently checked. The shared practice number is listed at directory level, not as a personal provider line.",
+          "sourceIds": [
+            "smdg-roster-20270101",
+            "smdg-contact-20270101"
+          ]
+        },
+        {
+          "id": "story-detail-2027-01-01",
+          "heading": "A detail from the biography",
+          "text": "The biography lists Lauren Cutler's research interests in teledermatology and technology intended to improve access; this does not establish current telehealth services.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ]
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The group biography describes Los Angeles roots, training at NYU, USC, and HealthPartners, and research interests in teledermatology and technology.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The group page lists Lauren Cutler as a Santa Monica Dermatology Group physician.",
+          "sourceIds": [
+            "smdg-roster-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "The practice contact page lists its Santa Monica office and shared practice phone.",
+          "sourceIds": [
+            "smdg-contact-20270101"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "verification": {
+        "status": "source-stated",
+        "reviewStatus": "pending-human-review",
+        "researchedOn": "2027-01-01",
+        "licenseLookupStatus": "pending"
+      },
+      "mediaReview": {
+        "status": "unresolved",
+        "checkedOn": "2027-01-01",
+        "sourceIds": [
+          "smdg-roster-20270101"
+        ],
+        "note": "A source-linked preview is retained only in the application worktree at /images/providers/laurencutler-source-preview.webp; local SHA-256 668de1193bae015b23273c1a62bbfa0234b72d9318fa469827e8e1808203360a. The exact source asset is https://cdcssl.ibsrv.net/ibimg/smb/388x543_80/webmgr/1k/k/g/HeatherLevenPhotography-15B-DSC_3119.jpg.webp?c77662e3d51a6c368dd111e025cb6445. The page/photo association is source-stated, not independently identity-confirmed; reuse terms and provider/practice portrayal preference remain unknown. No image bytes are included in this public data packet; structured-data image use is withheld."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "smdg-roster-20270101",
+      "type": "official-practice-team",
+      "publisher": "Santa Monica Dermatology Group",
+      "url": "https://smdermatologygroup.com/your-providers/",
+      "retrievedOn": "2027-01-01",
+      "verificationStatus": "source-stated",
+      "label": "Your Providers — Santa Monica Dermatology Group"
+    },
+    {
+      "id": "smdg-contact-20270101",
+      "type": "official-practice-location",
+      "publisher": "Santa Monica Dermatology Group",
+      "url": "https://smdermatologygroup.com/",
+      "retrievedOn": "2027-01-01",
+      "verificationStatus": "source-stated",
+      "label": "Santa Monica Dermatology Group — practice contact"
+    },
+    {
+      "id": "pure-about-20270101",
+      "type": "official-practice-profile",
+      "publisher": "Pure Dermatology",
+      "url": "https://www.puredermatology.com/about",
+      "retrievedOn": "2027-01-01",
+      "verificationStatus": "source-stated",
+      "label": "About — Pure Dermatology"
+    },
+    {
+      "id": "pure-contact-20270101",
+      "type": "official-practice-location",
+      "publisher": "Pure Dermatology",
+      "url": "https://www.puredermatology.com/contact",
+      "retrievedOn": "2027-01-01",
+      "verificationStatus": "source-stated",
+      "label": "Contact and office details — Pure Dermatology"
+    },
+    {
+      "id": "providence-sadeghi-20270101",
+      "type": "institutional-profile",
+      "publisher": "Providence",
+      "url": "https://www.providence.org/doctors/dermatology/ca/santa-monica/parrish-sadeghi-1275567927",
+      "retrievedOn": "2027-01-01",
+      "verificationStatus": "source-stated",
+      "label": "Parrish Sadeghi — Providence provider profile"
+    },
+    {
+      "id": "providence-tiffany-20270101",
+      "type": "institutional-profile",
+      "publisher": "Providence",
+      "url": "https://www.providence.org/doctors/dermatology/ca/santa-monica/tiffany-sierro-1033744016",
+      "retrievedOn": "2027-01-01",
+      "verificationStatus": "source-stated",
+      "label": "Tiffany J. Sierro — Providence provider profile"
+    },
+    {
+      "id": "providence-shim-20270101",
+      "type": "institutional-profile",
+      "publisher": "Providence",
+      "url": "https://www.providence.org/doctors/dermatology/ca/santa-monica/elisabeth-shim-1518013689",
+      "retrievedOn": "2027-01-01",
+      "verificationStatus": "source-stated",
+      "label": "Elisabeth K. Shim — Providence provider profile"
+    },
+    {
+      "id": "batra-profile-20270101",
+      "type": "official-provider-profile",
+      "publisher": "Batra Dermatology",
+      "url": "https://www.batraskincare.com/provider/r-sonia-batra-md-m-sc-mph",
+      "retrievedOn": "2027-01-01",
+      "verificationStatus": "source-stated",
+      "label": "R. Sonia Batra — Batra Dermatology profile"
+    }
+  ]
+}
