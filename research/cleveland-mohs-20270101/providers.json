@@ -1,0 +1,637 @@
+{
+  "version": 1,
+  "slug": "clevelandmohs",
+  "title": "Mohs surgery in Greater Cleveland",
+  "retrievedDate": "2027-01-01",
+  "scope": "Greater Cleveland convenience sample. No ranking or completeness claim.",
+  "review": "Research draft. No license, board status, insurance or availability verification. No appointment or individual surgery site confirmed.",
+  "officeAreas": {
+    "Avon": "West",
+    "Westlake": "West",
+    "Cleveland": "Central",
+    "Beachwood": "East",
+    "Concord Township": "East",
+    "Mayfield Heights": "East",
+    "Brunswick": "South",
+    "Middleburg Heights": "South"
+  },
+  "providers": [
+    {
+      "id": "c0cf89bd-5c06-4648-9552-bb06b6323617",
+      "canonicalPath": "jenniferdbahner",
+      "name": "Jennifer D. Bahner",
+      "title": "MD",
+      "specialty": "Dermatology",
+      "locations": [
+        {
+          "address": "29111 Cedar Road",
+          "city": "Mayfield Heights",
+          "state": "OH",
+          "zip": "44124",
+          "country": "USA",
+          "sourceIds": [
+            "jenniferdbahner2"
+          ]
+        }
+      ],
+      "languages": null,
+      "sources": [
+        {
+          "id": "jenniferdbahner1",
+          "label": "Jennifer D. Bahner • profile",
+          "url": "https://apexskin.com/our-team/jennifer-d-bahner/",
+          "publisher": "Apex Skin",
+          "sourceType": "official-provider-profile",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        },
+        {
+          "id": "jenniferdbahner2",
+          "label": "Mayfield Heights • services and team",
+          "url": "https://apexskin.com/locations/mayfield-heights-oh-dermatology-office/",
+          "publisher": "Apex Skin",
+          "sourceType": "official-practice-location",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        },
+        {
+          "id": "jenniferdbahner3",
+          "label": "NPI 1952519043",
+          "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1952519043",
+          "publisher": "CMS NPPES",
+          "sourceType": "government-registry",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "Apex describes her work in Mohs surgery and skin cancer care for high-risk patients.",
+          "sourceIds": [
+            "jenniferdbahner1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "She grew up in Hudson and completed a procedural dermatology fellowship at Cleveland Clinic.",
+          "sourceIds": [
+            "jenniferdbahner1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Apex Skin • 440-443-0427",
+          "sourceIds": [
+            "jenniferdbahner2"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Jennifer D. Bahner • NPI 1952519043",
+          "sourceIds": [
+            "jenniferdbahner3"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "locationNote": "The Mayfield Heights center lists Dr. Bahner as a Mohs surgeon. Confirm her surgery dates.",
+      "organization": "Apex Skin",
+      "npi": "1952519043",
+      "languageReview": {
+        "status": "not-found-on-reviewed-pages",
+        "values": null,
+        "codes": null,
+        "scope": "unknown",
+        "sourceIds": [
+          "jenniferdbahner1",
+          "jenniferdbahner2"
+        ],
+        "retrievedDate": "2027-01-01"
+      },
+      "question": "Can I see Dr. Bahner for both the procedure and follow-up at Mayfield Heights?",
+      "phoneEvidence": {
+        "number": "+1-440-443-0427",
+        "scope": "Mayfield Heights office",
+        "sourceId": "jenniferdbahner2",
+        "asListed": "440-443-0427",
+        "observed": "2027-01-01",
+        "callTested": false,
+        "history": [],
+        "historyNote": "No archived samples reviewed. Historical changes unknown."
+      },
+      "portraitEvidence": {
+        "sourceId": "jenniferdbahner1",
+        "url": "https://apexskin.com/wp-content/uploads/2013/08/jenniferbahner.png",
+        "retrievedDate": "2027-01-01",
+        "sha256": "af4db97dc34936b14f1b7e89389e0a59904fcce064245b3c4fcc561a61e74fec",
+        "reuse": "Unknown. No redistribution license asserted."
+      }
+    },
+    {
+      "id": "54d3e2cb-10b6-4ea6-b3a2-a9821f4ff8d4",
+      "canonicalPath": "paolabarrierasilvestrini",
+      "name": "Paola Barriera Silvestrini",
+      "title": "MD",
+      "specialty": "Dermatology",
+      "locations": [
+        {
+          "address": "3609 Park East Drive, North Building",
+          "city": "Beachwood",
+          "state": "OH",
+          "zip": "44122",
+          "country": "USA",
+          "sourceIds": [
+            "paolabarrierasilvestrini1"
+          ]
+        },
+        {
+          "address": "2500 MetroHealth Drive",
+          "city": "Cleveland",
+          "state": "OH",
+          "zip": "44109",
+          "country": "USA",
+          "sourceIds": [
+            "paolabarrierasilvestrini1"
+          ]
+        },
+        {
+          "address": "7800 Pearl Road",
+          "city": "Middleburg Heights",
+          "state": "OH",
+          "zip": "44130",
+          "country": "USA",
+          "sourceIds": [
+            "paolabarrierasilvestrini1"
+          ]
+        },
+        {
+          "address": "38 Main Street, #300",
+          "city": "Westlake",
+          "state": "OH",
+          "zip": "44145",
+          "country": "USA",
+          "sourceIds": [
+            "paolabarrierasilvestrini1"
+          ]
+        }
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "sources": [
+        {
+          "id": "paolabarrierasilvestrini1",
+          "label": "Paola Barriera Silvestrini • profile",
+          "url": "https://www.metrohealth.org/en/providers/paola-barrierasilvestrini-187967/",
+          "publisher": "MetroHealth",
+          "sourceType": "official-provider-profile",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        },
+        {
+          "id": "paolabarrierasilvestrini2",
+          "label": "NPI 1881141448",
+          "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1881141448",
+          "publisher": "CMS NPPES",
+          "sourceType": "government-registry",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "MetroHealth lists skin cancer care and a fellowship in micrographic surgery and dermatologic oncology.",
+          "sourceIds": [
+            "paolabarrierasilvestrini1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "She completed her dermatology residency at MetroHealth and her fellowship at Cleveland Clinic. Her profile lists ages 19 and older.",
+          "sourceIds": [
+            "paolabarrierasilvestrini1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "MetroHealth • 216-778-3376",
+          "sourceIds": [
+            "paolabarrierasilvestrini1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Language listed: Spanish",
+          "sourceIds": [
+            "paolabarrierasilvestrini1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Paola Barriera Silvestrini • NPI 1881141448",
+          "sourceIds": [
+            "paolabarrierasilvestrini2"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "locationNote": "These are practice locations. Ask which one offers Mohs with Dr. Barriera Silvestrini.",
+      "organization": "MetroHealth",
+      "npi": "1881141448",
+      "languageReview": {
+        "status": "source-stated",
+        "values": [
+          "Spanish"
+        ],
+        "codes": [
+          "es"
+        ],
+        "scope": "additional languages",
+        "sourceIds": [
+          "paolabarrierasilvestrini1"
+        ],
+        "retrievedDate": "2027-01-01"
+      },
+      "question": "Can I schedule the consultation and receive wound care instructions in Spanish?",
+      "phoneEvidence": {
+        "number": "+1-216-778-3376",
+        "scope": "New patient line",
+        "sourceId": "paolabarrierasilvestrini1",
+        "asListed": "(216) 778-3376",
+        "observed": "2027-01-01",
+        "callTested": false,
+        "history": [],
+        "historyNote": "No archived samples reviewed. Historical changes unknown."
+      },
+      "portraitEvidence": {
+        "sourceId": "paolabarrierasilvestrini1",
+        "url": "https://www.metrohealth.org/globalassets/provider-photos/profile_paola-barrierasilvestrini-18796726/",
+        "retrievedDate": "2027-01-01",
+        "sha256": "6f8ae255d5ad735d9ec50b35ce85513189484b24fec00db3823666190f2bdeb8",
+        "reuse": "Unknown. No redistribution license asserted."
+      }
+    },
+    {
+      "id": "c20a2cfd-88d9-4410-a2bf-9dfe8ffe38b1",
+      "canonicalPath": "jeremysbordeaux",
+      "name": "Jeremy S. Bordeaux",
+      "title": "MD",
+      "specialty": "Dermatology",
+      "locations": [
+        {
+          "address": "1997 Healthway Dr, Ste 103",
+          "city": "Avon",
+          "state": "OH",
+          "zip": "44011",
+          "country": "USA",
+          "sourceIds": [
+            "jeremysbordeaux1"
+          ]
+        },
+        {
+          "address": "3000 Auburn Dr, Ste 125",
+          "city": "Beachwood",
+          "state": "OH",
+          "zip": "44122",
+          "country": "USA",
+          "sourceIds": [
+            "jeremysbordeaux1"
+          ]
+        },
+        {
+          "address": "4065 Center Rd, Ste 214",
+          "city": "Brunswick",
+          "state": "OH",
+          "zip": "44212",
+          "country": "USA",
+          "sourceIds": [
+            "jeremysbordeaux1"
+          ]
+        },
+        {
+          "address": "7500 Auburn Rd, Ste 2500",
+          "city": "Concord Township",
+          "state": "OH",
+          "zip": "44077",
+          "country": "USA",
+          "sourceIds": [
+            "jeremysbordeaux1"
+          ]
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "sources": [
+        {
+          "id": "jeremysbordeaux1",
+          "label": "Jeremy S. Bordeaux • profile",
+          "url": "https://www.uhhospitals.org/doctors/bordeaux-jeremy-1043242589",
+          "publisher": "University Hospitals",
+          "sourceType": "official-provider-profile",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        },
+        {
+          "id": "jeremysbordeaux2",
+          "label": "NPI 1043242589",
+          "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1043242589",
+          "publisher": "CMS NPPES",
+          "sourceType": "government-registry",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "University Hospitals lists Mohs surgery, high-risk basal and squamous cell cancers and reconstruction after skin cancer surgery.",
+          "sourceIds": [
+            "jeremysbordeaux1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "He directs the micrographic surgery and dermatologic oncology fellowship at UH Cleveland Medical Center.",
+          "sourceIds": [
+            "jeremysbordeaux1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "University Hospitals • 216-844-8200",
+          "sourceIds": [
+            "jeremysbordeaux1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Language listed: English",
+          "sourceIds": [
+            "jeremysbordeaux1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Jeremy S. Bordeaux • NPI 1043242589",
+          "sourceIds": [
+            "jeremysbordeaux2"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "locationNote": "UH lists four offices. Confirm the surgery address before arranging transportation.",
+      "organization": "University Hospitals",
+      "npi": "1043242589",
+      "languageReview": {
+        "status": "source-stated",
+        "values": [
+          "English"
+        ],
+        "codes": [
+          "en"
+        ],
+        "scope": "languages spoken",
+        "sourceIds": [
+          "jeremysbordeaux1"
+        ],
+        "retrievedDate": "2027-01-01"
+      },
+      "question": "If I need reconstruction, who would do it and would it be at the same office?",
+      "phoneEvidence": {
+        "number": "+1-216-844-8200",
+        "scope": "Shared office line",
+        "sourceId": "jeremysbordeaux1",
+        "asListed": "216-844-8200",
+        "observed": "2027-01-01",
+        "callTested": false,
+        "history": [],
+        "historyNote": "No archived samples reviewed. Historical changes unknown."
+      },
+      "portraitEvidence": {
+        "sourceId": "jeremysbordeaux1",
+        "url": "https://cdn.uhhospitals.org/provider-images/1043242589.jpg",
+        "retrievedDate": "2027-01-01",
+        "sha256": "5cdb218ae5e15c646cc4ab4a9dcd156009f446a83f129357109dd1528fa5ac90",
+        "reuse": "Unknown. No redistribution license asserted."
+      }
+    },
+    {
+      "id": "f79048db-6581-4e37-a28c-603178cf616f",
+      "canonicalPath": "jorgegarciazuazaga",
+      "name": "Jorge Garcia-Zuazaga",
+      "title": "MD",
+      "specialty": "Dermatology",
+      "locations": [
+        {
+          "address": "29111 Cedar Road",
+          "city": "Mayfield Heights",
+          "state": "OH",
+          "zip": "44124",
+          "country": "USA",
+          "sourceIds": [
+            "jorgegarciazuazaga2"
+          ]
+        }
+      ],
+      "languages": null,
+      "sources": [
+        {
+          "id": "jorgegarciazuazaga1",
+          "label": "Jorge Garcia-Zuazaga • profile",
+          "url": "https://apexskin.com/our-team/dr-jorge-garcia-zuazaga-md/",
+          "publisher": "Apex Skin",
+          "sourceType": "official-provider-profile",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        },
+        {
+          "id": "jorgegarciazuazaga2",
+          "label": "Mayfield Heights • services and team",
+          "url": "https://apexskin.com/locations/mayfield-heights-oh-dermatology-office/",
+          "publisher": "Apex Skin",
+          "sourceType": "official-practice-location",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        },
+        {
+          "id": "jorgegarciazuazaga3",
+          "label": "NPI 1407979529",
+          "url": "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1407979529",
+          "publisher": "CMS NPPES",
+          "sourceType": "government-registry",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "His Apex biography lists a fellowship in Mohs surgery and cutaneous oncology.",
+          "sourceIds": [
+            "jorgegarciazuazaga1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "He trained as a Navy flight surgeon before founding Apex Skin.",
+          "sourceIds": [
+            "jorgegarciazuazaga1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Apex Skin • 440-443-0427",
+          "sourceIds": [
+            "jorgegarciazuazaga2"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Jorge Garcia-Zuazaga • NPI 1407979529",
+          "sourceIds": [
+            "jorgegarciazuazaga3"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "locationNote": "Mayfield Heights lists him under general dermatology. Ask where he currently performs Mohs.",
+      "organization": "Apex Skin",
+      "npi": "1407979529",
+      "languageReview": {
+        "status": "not-found-on-reviewed-pages",
+        "values": null,
+        "codes": null,
+        "scope": "unknown",
+        "sourceIds": [
+          "jorgegarciazuazaga1",
+          "jorgegarciazuazaga2"
+        ],
+        "retrievedDate": "2027-01-01"
+      },
+      "question": "Does Dr. Garcia-Zuazaga personally perform Mohs here or at another office?",
+      "phoneEvidence": {
+        "number": "+1-440-443-0427",
+        "scope": "Mayfield Heights office",
+        "sourceId": "jorgegarciazuazaga2",
+        "asListed": "440-443-0427",
+        "observed": "2027-01-01",
+        "callTested": false,
+        "history": [],
+        "historyNote": "No archived samples reviewed. Historical changes unknown."
+      },
+      "portraitEvidence": {
+        "sourceId": "jorgegarciazuazaga1",
+        "url": "https://apexskin.com/wp-content/uploads/2016/01/Dr.Garcia-2-Edit-280.jpg",
+        "retrievedDate": "2027-01-01",
+        "sha256": "9f19648357c1494d636b26e4306940109949a2e45ff5fb7bc5c9100e30d25715",
+        "reuse": "Unknown. No redistribution license asserted."
+      }
+    },
+    {
+      "id": "ea303c44-32b8-4ff8-afd1-78087282f9f6",
+      "canonicalPath": "brianmoore",
+      "name": "Brian Moore",
+      "title": "MD",
+      "specialty": "Dermatology",
+      "locations": [
+        {
+          "address": "29111 Cedar Road",
+          "city": "Mayfield Heights",
+          "state": "OH",
+          "zip": "44124",
+          "country": "USA",
+          "sourceIds": [
+            "brianmoore2"
+          ]
+        }
+      ],
+      "languages": null,
+      "sources": [
+        {
+          "id": "brianmoore1",
+          "label": "Brian Moore • profile",
+          "url": "https://apexskin.com/our-team/dr-brian-moore-md/",
+          "publisher": "Apex Skin",
+          "sourceType": "official-provider-profile",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        },
+        {
+          "id": "brianmoore2",
+          "label": "Mayfield Heights • services and team",
+          "url": "https://apexskin.com/locations/mayfield-heights-oh-dermatology-office/",
+          "publisher": "Apex Skin",
+          "sourceType": "official-practice-location",
+          "retrievedDate": "2027-01-01",
+          "retrievalMethod": "web-retrieval",
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "claimEvidence": [
+        {
+          "claim": "The Mayfield Heights office lists him under Mohs surgeons.",
+          "sourceIds": [
+            "brianmoore2"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "He studied English literature before medicine. His profile describes an interest in pigmented lesions.",
+          "sourceIds": [
+            "brianmoore1"
+          ],
+          "verificationStatus": "source-stated"
+        },
+        {
+          "claim": "Apex Skin • 440-443-0427",
+          "sourceIds": [
+            "brianmoore2"
+          ],
+          "verificationStatus": "source-stated"
+        }
+      ],
+      "locationNote": "His biography does not specify Mohs training. Confirm his role with the office.",
+      "organization": "Apex Skin",
+      "npi": null,
+      "languageReview": {
+        "status": "not-found-on-reviewed-pages",
+        "values": null,
+        "codes": null,
+        "scope": "unknown",
+        "sourceIds": [
+          "brianmoore1",
+          "brianmoore2"
+        ],
+        "retrievedDate": "2027-01-01"
+      },
+      "question": "Who performs the Mohs stages and examines the slides at this location?",
+      "phoneEvidence": {
+        "number": "+1-440-443-0427",
+        "scope": "Mayfield Heights office",
+        "sourceId": "brianmoore2",
+        "asListed": "440-443-0427",
+        "observed": "2027-01-01",
+        "callTested": false,
+        "history": [],
+        "historyNote": "No archived samples reviewed. Historical changes unknown."
+      },
+      "portraitEvidence": {
+        "sourceId": "brianmoore1",
+        "url": "https://apexskin.com/wp-content/uploads/2015/09/moore-apex-skin-palmieri-10-26-15-final-approved-white-background-4x5-1.jpg",
+        "retrievedDate": "2027-01-01",
+        "sha256": "fb3d273817a5cc1b2f9e1b8e52a34ce2183e33cda7ed77c67b30b80faf39add7",
+        "reuse": "Unknown. No redistribution license asserted."
+      }
+    }
+  ]
+}
